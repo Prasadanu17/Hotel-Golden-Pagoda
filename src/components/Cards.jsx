@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { P, rooms, districts } from "../data/data";
+import { P, imageSet, rooms, districts } from "../data/data";
 import Icon from "./Icon";
 import { BookLink } from "./Booking";
 
@@ -9,7 +9,7 @@ export function RoomCard({ r, i }) {
     <article className={`room-card reveal d${i + 1}`}>
       <Link className="media zoom" to={url}>
         <span className="tag">{r.tag}</span>
-        <img loading="lazy" src={P(r.photos[0], 900, 680)} alt={`${r.name} at Hotel Golden Pagoda, M.G. Marg Gangtok`} />
+        <img {...imageSet(r.photos[0])} loading="lazy" decoding="async" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 30vw" alt={`${r.name} at Hotel Golden Pagoda, M.G. Marg Gangtok`} />
       </Link>
       <div className="body">
         <div className="meta">
@@ -35,7 +35,7 @@ export const DistrictCards = () => (
   <div className="dest-grid">
     {districts.map((d, i) => (
       <Link key={d.slug} className={`dest reveal d${(i % 2) + 1}`} to={`/explore/${d.slug}`}>
-        <img loading="lazy" src={P(d.photo, 1000)} alt={`${d.name} district, ${d.region}`} />
+        <img {...imageSet(P(d.photo))} loading="lazy" decoding="async" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 30vw" alt={`${d.name} district, ${d.region}`} />
         <span className="arrow"><Icon name="arrow" /></span>
         <div className="in">
           <small>{d.region} · {d.distance}</small>

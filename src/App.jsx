@@ -3,12 +3,12 @@ import { Navigate, Route, Routes } from "react-router-dom";
 import Layout from "./components/Layout";
 import { BookingProvider } from "./components/Booking";
 import Home from "./pages/Home";
+import District from "./pages/District";
 
 const About = lazy(() => import("./pages/About"));
 const Rooms = lazy(() => import("./pages/Rooms"));
 const RoomDetail = lazy(() => import("./pages/RoomDetail"));
 const Explore = lazy(() => import("./pages/Explore"));
-const District = lazy(() => import("./pages/District"));
 const Contact = lazy(() => import("./pages/Contact"));
 const LiveConditions = lazy(() => import("./pages/LiveConditions"));
 

@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
-import { P, districts, places } from "../data/data";
+import { imageSet, districts, places } from "../data/data";
 import PageHero from "../components/PageHero";
 import SectionNav from "../components/SectionNav";
 import Icon, { ArrowFlat } from "../components/Icon";
@@ -39,7 +39,7 @@ function DistrictPage({ d }) {
   return (
     <main id="main">
       <PageHero
-        img={P(d.hero || d.photo, 2000)} alt={`${d.name} district, Sikkim`}
+        img={d.hero || d.photo} alt={`${d.name} district, Sikkim`}
         crumbs={[{ to: "/explore", label: "Explore Sikkim" }, { label: d.name }]}
         eyebrow={d.region} lead={d.intro}
       >{d.name} <em>District</em></PageHero>
@@ -93,25 +93,26 @@ function DistrictPage({ d }) {
             <div><span className="eyebrow">Places to visit · {spots.length} Curated Spots</span><h2>Discover <em className="accent">{d.name}</em></h2></div>
             <Link className="link-arrow" to="/explore#places">Search all {places.length} Sikkim places <ArrowFlat /></Link>
           </div>
-          <div className="chips" style={{ margin: "0 0 60px" }}>
+          <div className="chips" style={{ margin: "0 0 40px" }}>
             <button className={`chip${cat === "" ? " active" : ""}`} onClick={() => setCat("")}>All places <span className="n">{spots.length}</span></button>
             {cats.map(c => <button key={c} className={`chip${cat === c ? " active" : ""}`} onClick={() => setCat(c)}><Icon name={catIcon[c]} />{c}</button>)}
           </div>
-          <div>
+          <div className="places" key={cat}>
             {shown.map((p, i) => (
-              <article className="spot reveal in" key={p.name}>
-                <div className="media zoom"><img loading="lazy" src={P(p.photo, 1200, 960)} alt={`${p.name}, ${d.name}, Sikkim`} /></div>
-                <div>
-                  <span className="idx">{pad2(i + 1)} / {pad2(shown.length)}</span>
-                  <h2 style={{ fontSize: "clamp(2rem,3.4vw,2.8rem)", marginTop: 10 }}>{p.name}</h2>
-                  <div className="cat-row">{p.cats.map(c => <span key={c}>{c}</span>)}</div>
-                  <p className="lead">{p.desc}</p>
-                  <dl>
-                    <dt>Distance</dt><dd>{p.dist}</dd>
-                    <dt>Ideal time</dt><dd>{p.time}</dd>
-                    <dt>District</dt><dd>{d.name}, {d.region}</dd>
-                    {p.permit && <><dt>Permit</dt><dd><span className="pill req">{p.permit}</span></dd></>}
-                  </dl>
+              <article className="place" style={{ animationDelay: `${Math.min(i, 8) * 40}ms` }} key={p.name}>
+                <div className="media zoom">
+                  <div className="cats">{p.cats.slice(0, 2).map(c => <span key={c}>{c}</span>)}</div>
+                  <img {...imageSet(p.photo)} loading="lazy" decoding="async" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 30vw" alt={`${p.name}, ${d.name}, Sikkim`} />
+                </div>
+                <div className="body">
+                  <span className="loc">{pad2(i + 1)} / {pad2(shown.length)}</span>
+                  <h3>{p.name}</h3>
+                  <p>{p.desc}</p>
+                  {p.permit && <span className="pill req" style={{ alignSelf: "flex-start", marginBottom: 12 }}>{p.permit}</span>}
+                  <div className="facts">
+                    <span><Icon name="car" />{p.dist}</span>
+                    <span><Icon name="clock" />{p.time}</span>
+                  </div>
                 </div>
               </article>
             ))}
@@ -184,7 +185,7 @@ function DistrictPage({ d }) {
           <div className="d-switch">
             {districts.map(x => (
               <Link key={x.slug} to={`/explore/${x.slug}`} className={x.slug === d.slug ? "current" : ""}>
-                <img loading="lazy" src={P(x.photo, 400, 400)} alt="" />{x.name}
+                <img {...imageSet(x.photo)} loading="lazy" decoding="async" sizes="(max-width: 700px) 45vw, 160px" alt="" />{x.name}
               </Link>
             ))}
           </div>

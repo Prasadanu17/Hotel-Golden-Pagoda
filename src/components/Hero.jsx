@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { BookLink } from "./Booking";
 import { ArrowFlat } from "./Icon";
+import { imageSet } from "../data/data";
 
 const SLIDES = [
   { src: "/hotel/facade/IMG_6882.webp", sm: "/hotel/facade/IMG_6882-sm.webp", w: 1440, h: 1080, alt: "Hotel Golden Pagoda on the M.G. Marg promenade, Gangtok", priority: true },
@@ -37,14 +38,15 @@ export default function Hero() {
         return (
           <div key={n} className={`hero-slide${n === i ? " active" : ""}`}>
             <img
-              src={s.src}
-              srcSet={`${s.sm} 800w, ${s.src} ${s.w}w`}
+              {...imageSet(s.src)}
+              srcSet={s.sm ? `${s.sm} 400w, ${s.src} 1200w` : imageSet(s.src).srcSet}
               sizes="100vw"
               width={s.w}
               height={s.h}
               alt={s.alt}
-              fetchpriority={s.priority ? "high" : undefined}
-              decoding={s.priority ? "sync" : "async"}
+              fetchPriority={s.priority ? "high" : undefined}
+              loading={s.priority ? "eager" : "lazy"}
+              decoding="async"
             />
           </div>
         );

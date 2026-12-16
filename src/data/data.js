@@ -51,21 +51,64 @@ export const photos = {
   fambongLho: "/eastSikkimPhoto/Fambong-Lho-Sanctuary.webp",
   tashiView: "/eastSikkimPhoto/tashi-view-point.webp",
   banjhakri: "/eastSikkimPhoto/banjhakiri-falls.webp",
+  babaMandir: "/eastSikkimPhoto/baba-mandir.webp",
+  bakthang: "/eastSikkimPhoto/Bakthang-Waterfalls.webp",
+  ganeshTok: "/eastSikkimPhoto/Ganesh-Tok.webp",
+  hanumanTok: "/eastSikkimPhoto/Hanuman-Tok.webp",
+  doDrul: "/eastSikkimPhoto/Do-Drul-Chorten.webp",
+  saramsa: "/eastSikkimPhoto/Saramsa-Garden.webp",
+  lingdum: "/eastSikkimPhoto/Lingdum-Monastery.webp",
+  barChangey: "/eastSikkimPhoto/Bar-Changey-Falls.webp",
+  gonjang: "/eastSikkimPhoto/Gonjang-Monastery.webp",
+  flowerPavilion: "/eastSikkimPhoto/Flower-Pavilion.webp",
+  ropeway: "/eastSikkimPhoto/Ropeway-Ride.webp",
+  himalayanZoo: "/eastSikkimPhoto/Himalayan-Zoological-Park.webp",
+  namnang: "/eastSikkimPhoto/Namnang-Viewpoint.webp",
   zuluk: "/eastSikkimPhoto/Zuluk.webp",
   thambi: "/eastSikkimPhoto/Thambi-Viewpoint.webp",
+  lungthung: "/eastSikkimPhoto/Gnathang-Valley.webp",
   gnathang: "/eastSikkimPhoto/Gnathang-Valley.webp",
   kupupLake: "/eastSikkimPhoto/kupup_lake.webp",
   pastanga: "/eastSikkimPhoto/Pastanga.webp",
   menmecho: "/eastSikkimPhoto/Menmecho-Lake.webp",
+  aritarLake: "/eastSikkimPhoto/aritar-lake.webp",
+  rolep: "/eastSikkimPhoto/Rolep-Village.webp",
+  airport: "/eastSikkimPhoto/Thambi-Viewpoint.webp",
+  aritarGumpa: "/eastSikkimPhoto/aritar-lake.webp",
+  aritarDakBungalow: "/eastSikkimPhoto/aritar-lake.webp",
+  mankhim: "/eastSikkimPhoto/aritar-lake.webp",
+  lingtam: "/eastSikkimPhoto/Rolep-Village.webp",
+  phadamchen: "/eastSikkimPhoto/Pastanga.webp",
+  queKhola: "/eastSikkimPhoto/Bar-Changey-Falls.webp",
 
   // Mangan places
   yumthang: "/northSikkimPhoto/yumthang-valley.webp",
   gurudongmar: "/northSikkimPhoto/gurudongmar-lake.webp",
-  lachung: "/northSikkimPhoto/Lachung-Monastery.webp",
+  lachung: "/northSikkimPhoto/Lachung-Valley-Clean.webp",
   zeroPoint: "/northSikkimPhoto/zero-point.webp",
   singhik: "/northSikkimPhoto/Singhik.webp",
   nagaFalls: "/northSikkimPhoto/Naga-Falls.webp",
   shingba: "/northSikkimPhoto/Shingba-Sanctuary.webp",
+  phodong: "/northSikkimPhoto/phodong-monastery.webp",
+  thangu: "/northSikkimPhoto/Thangu-Valley-Alpine.webp",
+  lachen: "/northSikkimPhoto/Lachen.webp",
+  katao: "/northSikkimPhoto/Mount-Katao.webp",
+  chopta: "/northSikkimPhoto/Chopta-Valley-Scenic.webp",
+  manganTown: "/northSikkimPhoto/Mangan-Town.webp",
+  chungthang: "/northSikkimPhoto/Chungthang.webp",
+  kabi: "/northSikkimPhoto/Kabi-Lungchok.webp",
+  sevenSisters: "/northSikkimPhoto/Seven-Sisters-Falls.webp",
+  greenLake: "/northSikkimPhoto/Green-Lake-Zemu.webp",
+  lachenMonastery: "/northSikkimPhoto/Lachen-Monastery.webp",
+  lachungMonastery: "/northSikkimPhoto/Lachung-Monastery.webp",
+  kalaPattharNorth: "/northSikkimPhoto/Kala-Patthar-North.webp",
+  dzongu: "/northSikkimPhoto/Dzongu-Lingthem.webp",
+  toong: "/northSikkimPhoto/Toong-Naga.webp",
+  bhimNala: "/northSikkimPhoto/Bhim-Nala-Falls.webp",
+  phensang: "/northSikkimPhoto/Phensang-Gompa.webp",
+  donkiala: "/northSikkimPhoto/Donkiala-Ridge.webp",
+  labrang: "/northSikkimPhoto/Labrang-Monastery.webp",
+  crowsLake: "/northSikkimPhoto/Crows-Lake-North.webp",
 
   // Namchi places
   charDham: "/southSikkimPhoto/char-dham.webp",
@@ -74,21 +117,59 @@ export const photos = {
   buddhaPark: "/southSikkimPhoto/ravangla-buddha-park.webp",
   tendong: "/southSikkimPhoto/Damthang.webp",
   maenam: "/southSikkimPhoto/Maenam-Hill.webp",
+  namchiTown: "/southSikkimPhoto/Namchi-View.webp",
+  sirdang: "/southSikkimPhoto/Serdup-Choling.webp",
+  ravangla: "/southSikkimPhoto/Ravangla-Town.webp",
+  borong: "/southSikkimPhoto/Borong-Valley.webp",
+  jorethang: "/southSikkimPhoto/Jorethang.webp",
+  sikip: "/southSikkimPhoto/Sikip-Rangeet.webp",
+  kewzing: "/southSikkimPhoto/Kewzing-Village.webp",
+  maenamHill: "/southSikkimPhoto/Maenam-Ridge.webp",
+  tareyBhir: "/southSikkimPhoto/Tarey-Bhir.webp",
+  borongSprings: "/southSikkimPhoto/Borong-Springs.webp",
+  ralongSprings: "/southSikkimPhoto/Ralong-ChaChu.webp",
+  ralongMonastery: "/southSikkimPhoto/Ralong-Monastery.webp",
+  saiMandir: "/southSikkimPhoto/Sai-Mandir.webp",
+  yangang: "/southSikkimPhoto/Yangang-Gompa.webp",
+  namchiRopeway: "/southSikkimPhoto/Bhalay-Dhunga.webp",
+  rockGarden: "/southSikkimPhoto/Namchi-Rock-Garden.webp",
+  bhalayDhunga: "/southSikkimPhoto/Bhalay-Ridge-View.webp",
+  tigDayCho: "/southSikkimPhoto/Tig-Day-Cho-Lake.webp",
+  neyaKhola: "/southSikkimPhoto/Neya-Khola-Falls.webp",
+  yangangGompa: "/southSikkimPhoto/Yangang-Tashi-Gompa.webp",
+  kitam: "/southSikkimPhoto/Kitam-Sanctuary.webp",
+  damthang: "/southSikkimPhoto/Damthang-Hills.webp",
+  ngadak: "/southSikkimPhoto/Ngadak-Monastery.webp",
+  namchiCentralPark: "/southSikkimPhoto/Namchi-Town.webp",
 
   // Gyalshing & Soreng places
   pemayangtse: "/westSikkimPhoto/pemayangtse-monastery.webp",
   rabdentse: "/westSikkimPhoto/rabdentse-ruins.webp",
+  sidkeongBirdPark: "/westSikkimPhoto/rabdentse-ruins.webp",
   pelling: "/westSikkimPhoto/Sangachoeling-Monastery.webp",
   pellingSkywalk: "/westSikkimPhoto/Pelling.webp",
   khecheopalri: "/westSikkimPhoto/khecheopalri-lake.webp",
   yuksom: "/westSikkimPhoto/Norbugang-Throne.webp",
   kanchenjungaFalls: "/westSikkimPhoto/Kanchenjunga-Falls.webp",
+  rimbiFalls: "/westSikkimPhoto/Changey-Waterfalls.webp",
   barsey: "/westSikkimPhoto/Varsey-Sanctuary.webp",
   hilley: "/westSikkimPhoto/Singalila-Park.webp",
   rinchenpong: "/westSikkimPhoto/Rinchenpong.avif",
   chakung: "/westSikkimPhoto/Chakung-Temple.webp",
   sorengTown: "/westSikkimPhoto/Soreng.webp",
-  kaluk: "/westSikkimPhoto/Kaluk.webp"
+  kaluk: "/westSikkimPhoto/Kaluk.webp",
+  bermiok: "/westSikkimPhoto/Bermiok.webp",
+  heeyangthang: "/westSikkimPhoto/Heeyangthang.webp",
+  chakungMonastery: "/westSikkimPhoto/Chakung-Temple.webp",
+  rinchenpongMonastery: "/westSikkimPhoto/Rinchenpong.avif",
+  poisonLake: "/westSikkimPhoto/Rinchenpong.avif",
+  okhrey: "/westSikkimPhoto/Singalila-Park.webp",
+  daramdin: "/westSikkimPhoto/Dentam-Valley.webp",
+  sombaria: "/westSikkimPhoto/Melli.webp",
+  sribadam: "/westSikkimPhoto/Kaluk.webp",
+  chuliDara: "/westSikkimPhoto/Soreng.webp",
+  deythang: "/westSikkimPhoto/Darap-Village.webp",
+  zoomVillage: "/westSikkimPhoto/Heeyangthang.webp"
 };
 
 /* ---- Rooms (4 categories) ---- */
@@ -174,7 +255,7 @@ export const amenityLabels = {
 };
 
 /* ---- Explore Sikkim: 6 districts ---- */
-export const categories = ["Spiritual", "Heritage", "Wildlife", "Nature", "Alpine", "Adventure", "Village", "Town"];
+export const categories = ["Spiritual", "Heritage", "Wildlife", "Nature", "Alpine", "Adventure", "Village", "Town", "Natural", "Viewpoint", "Historical", "Engineering"];
 
 export const districts = [
   {
@@ -296,9 +377,9 @@ export const districts = [
   },
   {
     slug: "gyalshing",
-    name: "Gyalshing",
+    name: "Geyzing",
     region: "West Sikkim",
-    hq: "Gyalshing",
+    hq: "Geyzing",
     photo: "gyalshingDist",
     hero: "pellingSkywalk",
     distance: "100 – 125 km",
@@ -312,9 +393,9 @@ export const districts = [
     permit: "Indian nationals need no permit for Gyalshing, Pelling, Pemayangtse, Rabdentse or Khecheopalri Lake. Foreign nationals travel with their standard Sikkim RAP/ILP. High-altitude treks into Khangchendzonga National Park (Dzongri / Goecha La from Yuksom) require official trekking permits via a registered agency.",
     stayPlanShort: "2 – 3 Days",
     stayPlan: "Classic 2-night West Sikkim extension paired with Gangtok",
-    howToReach: "Drive west from Gangtok via Singtam, Ravangla and Legship along the Rangit river to Gyalshing (also spelled Geyzing — ≈ 105 km, or up to ≈ 125 km via Jorethang), the district hub for Pelling (≈ 115 km), or approach via Jorethang from NJP / Bagdogra.",
-    intro: "The cradle of Sikkim's history — Yuksom saw the coronation of the first Chogyal in 1642. Today Pelling and Gyalshing offer some of the finest close-up views of Kangchenjunga anywhere.",
-    overview: "No district captures Sikkim's royal and spiritual roots quite like Gyalshing. In historic Yuksom in 1642, three learned lamas crowned Sikkim's first Chogyal beneath towering pines — before the capital moved to Rabdentse beside Pemayangtse Monastery. Modern Pelling places visitors directly across the valley from Mt. Kangchenjunga, surrounded by glacial falls, India's first glass skywalk and sacred Khecheopalri Lake.",
+    howToReach: "Drive west from Gangtok via Singtam, Ravangla and Legship along the Rangit river to Geyzing (also spelled Gyalshing — ≈ 105 km, or up to ≈ 125 km via Jorethang), the district hub for Pelling (≈ 115 km), or approach via Jorethang from NJP / Bagdogra.",
+    intro: "The cradle of Sikkim's history — Yuksom saw the coronation of the first Chogyal in 1642. Today Pelling and Geyzing offer some of the finest close-up views of Kangchenjunga anywhere.",
+    overview: "No district captures Sikkim's royal and spiritual roots quite like Geyzing. In historic Yuksom in 1642, three learned lamas crowned Sikkim's first Chogyal beneath towering pines — before the capital moved to Rabdentse beside Pemayangtse Monastery. Modern Pelling places visitors directly across the valley from Mt. Kangchenjunga, surrounded by glacial falls, India's first glass skywalk and sacred Khecheopalri Lake.",
     highlights: [
       ["building", "Three Royal & Monastic Icons", "Walk Rabdentse's mossy ruins (≈ 112 km), Pemayangtse Monastery (≈ 113 km) and historic Sanga Choeling."],
       ["mountain", "Pelling Skywalk & Kangchenjunga", "Step onto India's first glass skywalk leading to the soaring Chenrezig statue facing the snow range."],
@@ -322,7 +403,7 @@ export const districts = [
       ["compass", "1642 Coronation Site at Yuksom", "Home to Norbugang Coronation Throne (≈ 123 km) and the trailhead for the legendary Goecha La trek."]
     ],
     itinerary: [
-      "Day 1 · Gangtok to Pelling Ridge: Morning scenic drive via Ravangla to Gyalshing, exploring Rabdentse Ruins (≈ 112 km) and Pemayangtse Monastery (≈ 113 km) before dusk.",
+      "Day 1 · Gangtok to Pelling Ridge: Morning scenic drive via Ravangla to Geyzing, exploring Rabdentse Ruins (≈ 112 km) and Pemayangtse Monastery (≈ 113 km) before dusk.",
       "Day 2 · Dawn Peaks, Skywalk & Sacred Lake: Watch sunrise illuminate Kangchenjunga, visit Pelling Skywalk (≈ 117 km), stop at Kanchenjunga Falls (≈ 138 km) and spend a calm afternoon at Khecheopalri Lake (≈ 142 km).",
       "Day 3 · Yuksom Heritage Trail: Visit Sikkim's first capital at Yuksom (≈ 123 km) to see Norbugang Throne before heading back to Gangtok or down toward NJP."
     ],
@@ -345,30 +426,29 @@ export const districts = [
     altitude: "1,400 – 4,115 m",
     bestFor: "Old Silk Route, alpine lakes",
     bestSeasonShort: "Oct – Nov & Jan – Apr",
-    bestSeason: "October to November brings crisp visibility over the Zuluk zig-zags and golden Gnathang plateau; January through April blankets the upper Silk Route in winter snow; April to May brings warm village blooms in Pastanga.",
+    bestSeason: "October to November and spring often offer clear mountain views, but high-route access is seasonal and subject to permits, weather, road status and local restrictions. Lower villages can be visited on their own seasonal schedule.",
     permitTone: "warn",
-    permitBadge: "Pastanga: Free · Zuluk: Rongli Permit",
-    permit: "Pakyong town, Airport (PYG) and Pastanga village require no permits for Indian nationals. Driving the Old Silk Route corridor (Zuluk, Thambi View Point, Gnathang Valley, Kupup and Menmecho) requires a Protected Area Permit issued from Rongli SDM office or via a registered tour operator using original ID & photos (restricted for foreign nationals past Rongli).",
+    permitBadge: "Old Silk Route: PAP required",
+    permit: "Pakyong town, Aritar, Rongli, Lingtam, Phadamchen and the airport are outside the Old Silk Route protected-area checkpoint. Current Sikkim Tourism guidance lists the RN Axis from Lingtam and Zuluk–Kupup as a protected area: Indian nationals need the applicable Protected Area Permit, while foreign visitors must follow current Sikkim RAP/PAP guidance and route-specific restrictions. Confirm the active route and permit process with the Tourism Department or a registered local operator before travel.",
     stayPlanShort: "1 – 2 Days",
     stayPlan: "Half-day eco-village escape (Pastanga) or 2-day Old Silk Route circuit",
-    howToReach: "Pakyong (≈ 30 – 35 km, 1–1.5 hrs) and Pastanga eco-village (≈ 28 km) lie south-east of M.G. Marg via Ranipool. For the Old Silk Route, continue via Rorathang to Rongli permit check-post before climbing Zuluk's hair-pin loops (≈ 92 km) toward Gnathang (≈ 118 km) and Kupup (≈ 64 km via JN Marg).",
-    intro: "A scenic eastern Sikkim district known for its hilltop greenfield airport, quiet eco-villages like Pastanga and the high-altitude Old Silk Route drives through Zuluk, Kupup and Gnathang.",
-    overview: "Formed as a dedicated East Sikkim district, Pakyong offers two contrasting moods within an hour of Gangtok. Its lower hills host welcoming Rai and Lepcha agro-villages such as Pastanga amid terraced rice, ginger and cardamom farms — while its eastern heights preserve the fabled 32 hair-pin bends of the ancient Kalimpong–Tibet Silk Route rising through Zuluk, Thambi View Point, Gnathang and elephant-shaped Kupup Lake.",
+    howToReach: "Pakyong (≈ 30 – 35 km, 1–1.5 hrs) and Pastanga eco-village (≈ 28 km) lie south-east of M.G. Marg via Ranipool. For protected Old Silk Route locations, confirm permit requirements and the active route with Sikkim Tourism or a registered local operator before departure.",
+    intro: "A scenic eastern Sikkim district known for Aritar lake and heritage, green mountain villages, the hilltop airport landmark and access to the high-altitude Old Silk Route.",
+    overview: "Pakyong District spans green river valleys, historic Aritar and the high eastern border region. Around Aritar and Rongli, visitors find Lampokhari Lake, a historic monastery, the British-era dak bungalow and mountain villages such as Lingtam, Phadamchen and Rolep. The district also provides access to the protected Old Silk Route, where permits and current local access conditions apply.",
     highlights: [
       ["car", "32 Bends of Zuluk", "Iconic serpentine mountain tarmac curling up steep ridges along the historic Indo-Tibet trade corridor."],
       ["view", "Thambi View Point & Gnathang", "Sunrise above sea-of-clouds vistas overlooking Zuluk's loops and the high Gnathang plateau (4,115 m)."],
-      ["mountain", "Kupup & Menmecho Lakes", "High alpine lakes near Jelep La — elephant-shaped Kupup (3,962 m) and quiet Menmecho (3,800 m)."],
-      ["leaf", "Pastanga Eco-Tourism", "Calm village homestays, cardamom groves and forest walks only ≈ 28 km from M.G. Marg."]
+      ["leaf", "Aritar Lake & Heritage", "Lampokhari Lake, Aritar Gumpa and the British-era dak bungalow bring together natural and cultural heritage."]
     ],
     itinerary: [
       "Half-Day Eco-Trip · Pastanga Village: Drive 1 hour from M.G. Marg to Pastanga (≈ 28 km) for terraced cardamom walks, rural hospitality and birding.",
-      "2-Day Old Silk Route Loop: Day 1 drive Gangtok → Rongli (permits) → Zuluk (≈ 92 km · 2,895 m) with homestay dinner. Day 2 pre-dawn climb to Thambi View Point (≈ 106 km · 3,410 m), Gnathang Valley (≈ 118 km · 4,115 m) & Kupup Lake (≈ 64 km) returning via JN Marg."
+      "Old Silk Route travel: Plan the route with a registered local operator, obtain the required permit before entry and confirm current access for Zuluk, Thambi viewpoint and Gnathang. High-altitude roads can be restricted; do not assume year-round access."
     ],
     tips: [
-      ["Acclimatise at Zuluk or Padamchen", "Sleeping lower before ascending early morning to Gnathang (4,115 m) helps avoid high-altitude fatigue."],
-      ["Secure Rongli permits before departure", "Ask our travel desk or a registered agent to arrange Rongli paperwork beforehand so you clear check-posts smoothly."],
-      ["Carry cash, fuel & warm windproofs", "Shops, pharmacies and ATMs are scarce beyond Rongli, and ridges above Thambi get bitterly windy before dawn."],
-      ["Reach Thambi early for sunrise", "Clear light over all 32 hair-pin loops and distant peaks lasts briefly around sunrise before clouds gather."]
+      ["Allow time to acclimatise", "The Old Silk Route includes high-altitude locations. Follow local health guidance and avoid rapid ascent if unwell."],
+      ["Confirm permits before departure", "Check current permit rules and route availability with Sikkim Tourism or a registered local operator before travel."],
+      ["Prepare for remote travel", "Confirm available services, transport and clothing needs with your local operator before setting out."],
+      ["Check local access conditions", "Permit, weather, road and security restrictions may affect high-altitude stops and can change without notice."]
     ]
   },
   {
@@ -382,29 +462,29 @@ export const districts = [
     travelTime: "3.5 – 4.5 hrs from M.G. Marg",
     altitude: "1,315 – 3,048 m",
     bestFor: "Rhododendrons, quiet villages",
-    bestSeasonShort: "Late Mar – May & Oct – Dec",
-    bestSeason: "Late March to May transforms Barsey Sanctuary's 4 km forest walk into a blaze of scarlet, pink and white rhododendrons; October to December brings clear autumn sunrises over Kangchenjunga from quiet village balconies in Rinchenpong and Kaluk.",
+    bestSeasonShort: "Mar – Apr & Oct – Dec",
+    bestSeason: "Rhododendron bloom at Varsey is typically strongest in March and April, though timing varies by year. October to December can bring clearer mountain views from Rinchenpong and Kaluk.",
     permitTone: "ok",
-    permitBadge: "No permit (Sanctuary pass at Hilley)",
-    permit: "Indian nationals need no permit anywhere in Soreng district. Only a standard forest entry ticket is required at the Hilley gate to walk the 4 km trail into Barsey Rhododendron Sanctuary. Foreign nationals enter using their Sikkim RAP/ILP.",
+    permitBadge: "Forest entry permit at Hilley",
+    permit: "Visitors must obtain the current forest entry permit at the Hilley check post before entering Varsey Rhododendron Sanctuary. Foreign nationals also need the applicable Sikkim Restricted Area Permit. Confirm current entry conditions and fees with the Forest Department; do not assume sanctuary access is year-round.",
     stayPlanShort: "1 – 2 Days",
     stayPlan: "Peaceful village & rhododendron sanctuary retreat",
-    howToReach: "Drive south-west from Gangtok via Singtam, Melli/Jorethang and Sombaria to reach Soreng Town (≈ 100 km), Chakung (≈ 106 km), Rinchenpong (≈ 118 km), Kaluk (≈ 120 km) or Hilley trailhead for Barsey (≈ 128 km).",
-    intro: "Sikkim's newest district is its gentlest — forested ridges, heritage villages like Rinchenpong and Kaluk, and the rhododendron sanctuary of Barsey, ablaze with colour every spring.",
-    overview: "Carved along Sikkim's quiet western hills bordering the Singalila ridge, Soreng rewards travellers looking to slow down away from busy highways. Mornings in Rinchenpong and Kaluk wake to birdsong, historic 18th-century monasteries and sweeping Kangchenjunga sunrises, while a short drive to Hilley opens onto the easy, car-free 4 km forest footpath into Barsey Rhododendron Sanctuary.",
+    howToReach: "Drive south-west from Gangtok via Singtam, Melli/Jorethang and Sombaria to reach Soreng Town (≈ 100 km), Chakung (≈ 106 km), Rinchenpong (≈ 118 km), Kaluk (≈ 120 km) or Hilley trailhead (≈ 128 km).",
+    intro: "Sikkim's newest district is its gentlest — forested ridges, heritage villages like Rinchenpong and Kaluk, and Varsey Rhododendron Sanctuary, with seasonal blooms in spring.",
+    overview: "Carved along Sikkim's quiet western hills bordering the Singalila ridge, Soreng rewards travellers looking to slow down away from busy highways. Mornings in Rinchenpong and Kaluk wake to birdsong, historic 18th-century monasteries and sweeping Kangchenjunga sunrises, while Hilley is the trailhead for forest walks into Varsey Rhododendron Sanctuary.",
     highlights: [
-      ["leaf", "Barsey Rhododendron Sanctuary", "A gentle 4 km woodland trail from Hilley bursting with multi-hued wild rhododendrons each spring."],
+      ["leaf", "Varsey Rhododendron Sanctuary", "A forest trail from Hilley through rhododendron habitat; bloom timing varies, with March and April often strongest."],
       ["home", "Rinchenpong & Kaluk Ridges", "Slow hill villages overlooking clean valleys, waterfalls and glowing dawn views of Kangchenjunga."],
       ["temple", "1730 Heritage Monastery", "Historic Rinchenpong gompa, traditional Dak Bungalow heritage and serene village monasteries in Chakung."],
       ["compass", "Chakung & Soreng Bazaar", "Welcoming hill markets, cardamom & orange orchards, and homestays beside the Rangit river basin."]
     ],
     itinerary: [
       "Day 1 · Chakung, Rinchenpong & Kaluk: Travel from Gangtok via Singtam and Jorethang past Chakung (≈ 106 km) to Rinchenpong (≈ 118 km) and Kaluk (≈ 120 km) for monastery heritage walks and mountain sunsets.",
-      "Day 2 · Hilley to Barsey Forest Walk: Drive via Soreng Town (≈ 100 km) to Hilley (≈ 128 km), trek the scenic 4 km trail into Barsey Sanctuary (≈ 3,048 m), and return or continue seamlessly toward Pelling."
+      "Day 2 · Hilley and Varsey: Drive to Hilley, obtain the required forest entry permit and follow current sanctuary guidance for the Varsey trail."
     ],
     tips: [
-      ["Plan spring visits for Barsey", "April and early May showcase Barsey at its colourful peak, with cool forest air and vibrant rhododendron tunnels."],
-      ["Pack a light fleece & rain shell", "Even when Soreng bazaar feels mild, the 3,048 m Singalila forest corridor around Barsey can turn misty and chilly."],
+      ["Check bloom timing before visiting", "Rhododendrons often bloom most strongly in March and April, though timing varies by year."],
+      ["Pack a light fleece & rain shell", "Even when Soreng bazaar feels mild, the high Singalila forest corridor around Varsey can turn misty and chilly."],
       ["Pair smoothly with West Sikkim", "Kaluk and Rinchenpong sit close to Pelling across the valley, making Soreng easy to link with Gyalshing."],
       ["Leave room in your daypack", "Village stalls around Kaluk and Rinchenpong sell local farm honey, organic large cardamom and hand-woven woollens."]
     ]
@@ -434,6 +514,34 @@ export const places = [
     desc: "The best spot near the city for a clear-weather sunrise over Kangchenjunga and Siniolchu." },
   { d: "gangtok", name: "Banjhakri Falls", cats: ["Nature"], photo: "banjhakri", time: "2 hrs", dist: "≈ 7 km",
     desc: "A landscaped park and waterfall celebrating the shamanic traditions of Sikkim — great with children." },
+  { d: "gangtok", name: "Baba Mandir", cats: ["Spiritual", "Alpine"], photo: "babaMandir", time: "Full day", dist: "≈ 52 km · 4,000 m", permit: "Protected Area Permit required",
+    desc: "A revered shrine dedicated to Captain Baba Harbhajan Singh of the Indian Army, believed by soldiers and travellers to watch over the border ridge." },
+  { d: "gangtok", name: "Bakthang Waterfalls", cats: ["Nature"], photo: "bakthang", time: "45 mins", dist: "≈ 7 km",
+    desc: "A broad, cascading mountain waterfall fed by streams off Ratey Chu right beside the highway — an easy scenic stop near Gangtok." },
+  { d: "gangtok", name: "Ganesh Tok", cats: ["Spiritual", "Nature"], photo: "ganeshTok", time: "45 mins · Morning", dist: "≈ 6 km",
+    desc: "A hilltop temple dedicated to Lord Ganesh perched above town, offering a sweeping viewing lounge over Gangtok and the snowy ridges." },
+  { d: "gangtok", name: "Hanuman Tok", cats: ["Spiritual", "Nature"], photo: "hanumanTok", time: "1 hr", dist: "≈ 9 km",
+    desc: "A peaceful hilltop temple maintained by the Indian Army at 2,195 m, famed for spotless terraces and clear morning views of Kangchenjunga." },
+  { d: "gangtok", name: "Do Drul Chorten", cats: ["Spiritual", "Heritage"], photo: "doDrul", time: "1 hr", dist: "≈ 2.5 km",
+    desc: "A magnificent white stupa built in 1945 by Trulshik Rinpoche and encircled by 108 prayer wheels beside the Tibetology Institute in Deorali." },
+  { d: "gangtok", name: "Saramsa Garden", cats: ["Nature"], photo: "saramsa", time: "1.5 hrs", dist: "≈ 14 km",
+    desc: "A landscaped botanical garden near Ranipool founded in 1922, celebrated for rare orchids, tall pines and seasonal flower shows." },
+  { d: "gangtok", name: "Lingdum Monastery", cats: ["Spiritual", "Heritage"], photo: "lingdum", time: "2 hrs", dist: "≈ 18 km",
+    desc: "A grand Zurmang Kagyud Buddhist monastery set amid Ranka's forested hills, admired for intricate wall murals and traditional craftsmanship." },
+  { d: "gangtok", name: "Bar-Changey Falls", cats: ["Nature", "Adventure"], photo: "barChangey", time: "2–3 hrs", dist: "≈ 22 km",
+    desc: "A secluded woodland waterfall near Martam village across the Rumtek valley, reached via a pleasant trail surrounded by lush greenery." },
+  { d: "gangtok", name: "Gonjang Monastery", cats: ["Spiritual"], photo: "gonjang", time: "1 hr", dist: "≈ 7 km",
+    desc: "A calm hilltop monastery established in 1981 near Tashi View Point, offering peaceful prayer halls, monastic scholarship and valley vistas." },
+  { d: "gangtok", name: "Pastanga", cats: ["Heritage", "Village", "Nature"], photo: "pastanga", time: "Half day", dist: "≈ 28 km",
+    desc: "A traditional village near Gangtok preserving Sikkim's agro-heritage — bamboo crafts, organic cardamom terraces and warm local hospitality." },
+  { d: "gangtok", name: "Flower Pavilion", cats: ["Nature", "Heritage"], photo: "flowerPavilion", time: "1 hr", dist: "≈ 1 km",
+    desc: "The Flower Exhibition Centre below Ridge Park beside White Hall, showcasing seasonal Sikkimese flora, dahlias and Himalayan blooms." },
+  { d: "gangtok", name: "Ropeway Ride", cats: ["Adventure", "Town"], photo: "ropeway", time: "45 mins", dist: "≈ 2 km",
+    desc: "Gangtok's scenic double-cable gondola linking Deorali, Namnang and Tashiling — gliding above rooftops for bird's-eye views of the city." },
+  { d: "gangtok", name: "Himalayan Zoological Park", cats: ["Wildlife"], photo: "himalayanZoo", time: "2–3 hrs", dist: "≈ 6 km",
+    desc: "A scenic wildlife park known for red pandas, Himalayan black bears, snow leopards and diverse Himalayan wildlife." },
+  { d: "gangtok", name: "Namnang Viewpoint", cats: ["Nature"], photo: "namnang", time: "1 hr", dist: "≈ 1 km",
+    desc: "A peaceful viewpoint offering panoramic views of lush green valleys and surrounding mountains." },
 
   // Mangan
   { d: "mangan", name: "Yumthang Valley", cats: ["Alpine", "Nature"], photo: "yumthang", time: "2 days", dist: "≈ 144 km · 3,564 m", permit: "Protected Area Permit required",
@@ -450,6 +558,46 @@ export const places = [
     desc: "A multi-tiered waterfall cascading right beside the North Sikkim Highway between Mangan and Chungthang, framed by prayer flags." },
   { d: "mangan", name: "Shingba Rhododendron Sanctuary", cats: ["Wildlife", "Nature"], photo: "shingba", time: "2 hrs", dist: "≈ 138 km", permit: "Protected Area Permit required",
     desc: "Home to dozens of rhododendron species near Yumthang — a riot of colour in April and May." },
+  { d: "mangan", name: "Phodong Monastery", cats: ["Spiritual", "Heritage"], photo: "phodong", time: "1.5 hrs", dist: "≈ 38 km",
+    desc: "A historic Karma Kagyu monastery built around 1740 near Mangan, prized for ancient murals, tranquil pine grounds and annual masked Chaam dances." },
+  { d: "mangan", name: "Thangu Valley", cats: ["Alpine", "Nature"], photo: "thangu", time: "2–3 days", dist: "≈ 150 km · 3,900 m", permit: "Protected Area Permit required",
+    desc: "A broad high-altitude valley beyond Lachen (subject to North Sikkim permits and weather), dotted with summer alpine wildflowers and yak grazing meadows." },
+  { d: "mangan", name: "Lachen", cats: ["Village", "Alpine"], photo: "lachen", time: "Overnight", dist: "≈ 120 km · 2,750 m", permit: "Protected Area Permit required",
+    desc: "A tranquil stone-and-timber mountain village governed by its traditional Dzumsa council, serving as the acclimatisation base for Gurudongmar Lake." },
+  { d: "mangan", name: "Mount Katao", cats: ["Adventure", "Alpine"], photo: "katao", time: "Half day", dist: "≈ 144 km · 4,570 m", permit: "PAP + Army Clearance (Seasonal)",
+    desc: "A high snow-covered mountain zone beyond Lachung; civilian visits depend on Protected Area Permits, military checkpost clearance and clear roads." },
+  { d: "mangan", name: "Chopta Valley", cats: ["Alpine", "Nature"], photo: "chopta", time: "Half day", dist: "≈ 155 km · 4,023 m", permit: "Protected Area Permit required",
+    desc: "A scenic alpine valley above Thangu where frozen streams glisten in winter and colourful seasonal flowers carpet pastures in summer (permit & road conditions apply)." },
+  { d: "mangan", name: "Mangan", cats: ["Town", "Nature"], photo: "manganTown", time: "Stop-over", dist: "≈ 68 km · 956 m",
+    desc: "The headquarters of Mangan District (North Sikkim), overlooking Teesta river gorges, surrounding hill ridges and historic Ringhim Monastery." },
+  { d: "mangan", name: "Chungthang (Tsunthang)", cats: ["Heritage", "Village"], photo: "chungthang", time: "Transit / 1 hr", dist: "≈ 95 km · 1,790 m", permit: "Permit Checkpoint Gate",
+    desc: "Also spelled historically as Tsunthang — the sacred confluence of the Lachen and Lachung rivers forming the Teesta, and the gateway fork to North Sikkim's valleys." },
+  { d: "mangan", name: "Kabi Lungchok", cats: ["Heritage", "Spiritual"], photo: "kabi", time: "45 mins", dist: "≈ 17 km",
+    desc: "The revered forested landmark beside the North Sikkim Highway where the historic Blood Brotherhood treaty between the Lepcha and Bhutia communities was sealed." },
+  { d: "mangan", name: "Seven Sisters Waterfalls", cats: ["Nature"], photo: "sevenSisters", time: "30 mins", dist: "≈ 32 km",
+    desc: "A seven-tiered cascade tumbling down rocky hillside cliffs along the North Sikkim Highway, complete with a roadside footbridge and viewing shelter." },
+  { d: "mangan", name: "Green Lake", cats: ["Adventure", "Alpine"], photo: "greenLake", time: "Multi-day trek", dist: "Zemu Trek · ≈ 5,050 m", permit: "Special Trekking & MHA/PAP Permits",
+    desc: "A remote glacial-basin trekking campsite beneath Kangchenjunga's eastern face; accessible strictly via guided treks requiring special MHA and state permits." },
+  { d: "mangan", name: "Lachen Monastery", cats: ["Spiritual", "Heritage"], photo: "lachenMonastery", time: "1 hr", dist: "≈ 122 km · 2,750 m", permit: "Protected Area Permit required",
+    desc: "Founded in 1858 as Ngodrub Choling above Lachen village, offering peaceful prayer halls, painted murals and sweeping views over the mountain valley (PAP required)." },
+  { d: "mangan", name: "Lachung Monastery", cats: ["Spiritual", "Heritage"], photo: "lachungMonastery", time: "1 hr", dist: "≈ 120 km", permit: "Protected Area Permit required",
+    desc: "Built around 1880 as Samten Choling overlooking Lachung Chu, renowned for antique thankas, wooden architecture and festive masked dances (PAP required)." },
+  { d: "mangan", name: "Kala Patthar", cats: ["Adventure", "Alpine"], photo: "kalaPattharNorth", time: "Morning excursion", dist: "≈ 168 km · 4,526 m", permit: "Special Vehicle & PAP (Weather Dependent)",
+    desc: "A rugged snow-dusted rocky viewpoint above Thangu Valley; supplementary permit clearance is subject to strict Army rules and daily snow conditions." },
+  { d: "mangan", name: "Dzongu Valley", cats: ["Heritage", "Village"], photo: "dzongu", time: "1–2 days", dist: "≈ 75 km", permit: "Special Dzongu Permit Required",
+    desc: "A protected indigenous Lepcha cultural reserve across the Teesta River from Mangan, preserving dense forests, hot springs and traditional monasteries like Lingthem." },
+  { d: "mangan", name: "Toong Village", cats: ["Village", "Heritage"], photo: "toong", time: "Stop-over", dist: "≈ 85 km", permit: "North Sikkim Checkpost",
+    desc: "A quiet Teesta-side settlement and vital security checkpost south of Chungthang (4:00 pm entry cutoff enforced), home to a serene roadside Manilakhang shrine." },
+  { d: "mangan", name: "Bhim Nala Falls", cats: ["Nature"], photo: "bhimNala", time: "30 mins", dist: "≈ 106 km", permit: "Protected Area Permit required",
+    desc: "One of Sikkim's tallest highway waterfalls plunging cleanly past rocky cliffs along the Chungthang–Lachung road, locally nicknamed Amitabh Bachchan Falls." },
+  { d: "mangan", name: "Phensang Gompa", cats: ["Spiritual", "Heritage"], photo: "phensang", time: "1 hr", dist: "≈ 31 km",
+    desc: "Established in 1721 on a gentle slope near Kabi, this historic Nyingma monastery hosts vibrant annual Chaam rituals just before the Sikkimese New Year." },
+  { d: "mangan", name: "Donkiala Pass", cats: ["Adventure", "Alpine"], photo: "donkiala", time: "Restricted sector", dist: "Border Ridge · 5,540+ m", permit: "Restricted Military Zone · Permit Only",
+    desc: "An extreme high-altitude border pass near Tibet above Gurudongmar; standard tourist sightseeing is generally not permitted and requires special military clearance." },
+  { d: "mangan", name: "Labrang Monastery", cats: ["Spiritual", "Heritage"], photo: "labrang", time: "1 hr", dist: "≈ 40 km",
+    desc: "An 1844 Nyingma monastery perched two kilometres above Phodong honoring Lhatsun Chenpo, noted for its distinct octagonal stone sanctuary and mountain calm." },
+  { d: "mangan", name: "Crow's Lake", cats: ["Alpine", "Nature"], photo: "crowsLake", time: "Excursion", dist: "Upper Lachen Sector · ≈ 4,300 m", permit: "PAP + Local Checkpost Clearance",
+    desc: "A secluded high-altitude glacial tarn nestled below Mount Chomo Yummo in upper Mangan, accessible only via Lachen-sector tracks when permits and weather allow." },
 
   // Namchi
   { d: "namchi", name: "Char Dham (Siddhesvara Dham)", cats: ["Spiritual"], photo: "charDham", time: "Half day", dist: "≈ 78 km",
@@ -464,6 +612,54 @@ export const places = [
     desc: "A sacred Lepcha summit above Damthang — drive through misty hills to the base trailhead, then hike through quiet forest to the 360° viewpoint." },
   { d: "namchi", name: "Maenam Wildlife Sanctuary", cats: ["Wildlife", "Adventure"], photo: "maenam", time: "Full day", dist: "≈ 65 km + 12 km trek",
     desc: "Dense oak and rhododendron forest rising above Ravangla, home to red pandas, barking deer and over 200 bird species." },
+  { d: "namchi", name: "Namchi", cats: ["Town"], photo: "namchiTown", time: "Half day", dist: "≈ 78 km",
+    desc: "The headquarters of Namchi District set amid forested southern hills, anchored by Central Park's lively plaza and views towards Kangchenjunga." },
+  { d: "namchi", name: "Serdup Choling (Sirdang Monastery)", cats: ["Spiritual", "Heritage"], photo: "sirdang", time: "1 hr", dist: "≈ 79 km",
+    desc: "Locally referred to as Sirdang Monastery or Alley Goompa, this 1967 Nyingma monastery above Bhaichung Stadium houses sacred murals and faces Kangchenjunga." },
+  { d: "namchi", name: "Ravangla", cats: ["Town", "Viewpoint"], photo: "ravangla", time: "Overnight", dist: "≈ 65 km · 2,100 m",
+    desc: "A scenic ridge town between Gangtok and Pelling known for crisp mountain air, cardamom hills, monasteries and wide Himalayan panoramas." },
+  { d: "namchi", name: "Borong", cats: ["Heritage", "Village"], photo: "borong", time: "Overnight", dist: "≈ 82 km · 1,768 m",
+    desc: "A charming, unhurried valley settlement beyond Ravangla famed for traditional village life, birding forests, hot springs and snowy peak vistas." },
+  { d: "namchi", name: "Jorethang", cats: ["Town"], photo: "jorethang", time: "2–3 hrs", dist: "≈ 88 km",
+    desc: "A bustling riverside town beside the Rangeet River in southern Sikkim, famed for its winter Maghe Sankranti fair and routes connecting the south and west." },
+  { d: "namchi", name: "Sikip", cats: ["Adventure", "Nature"], photo: "sikip", time: "Half day", dist: "≈ 95 km",
+    desc: "A serene Rangeet riverbank destination in Namchi District popular for pebble-beach camping, freshwater angling and seasonal river rafting." },
+  { d: "namchi", name: "Kewzing", cats: ["Heritage", "Village"], photo: "kewzing", time: "Half day", dist: "≈ 75 km",
+    desc: "A peaceful Bhutia heritage village near Ravangla prized for community homestays, its hillside monastery and rich Himalayan birdwatching trails." },
+  { d: "namchi", name: "Maenam Hill", cats: ["Adventure", "Viewpoint"], photo: "maenamHill", time: "Full day", dist: "≈ 65 km + 12 km trek",
+    desc: "A rewarding summit climb above the sanctuary forest canopy to Maenam Top (3,266 m) and its hilltop gompa for sweeping 360° Kangchenjunga views." },
+  { d: "namchi", name: "Tarey Bhir", cats: ["Viewpoint", "Nature"], photo: "tareyBhir", time: "2 hrs", dist: "≈ 88 km",
+    desc: "A dramatic 10,000-ft cliff ridge at Sadam with stone-stepped walkways overlooking deep forests and the Teesta–Rangeet river valley below." },
+  { d: "namchi", name: "Borong Hot Springs", cats: ["Natural"], photo: "borongSprings", time: "Half day", dist: "≈ 82 km + 3 km trek",
+    desc: "Natural sulfur-rich thermal pools (Borong Cha-Chu) beside the icy Rangeet River, reached via a steep 45-minute downhill forest trek." },
+  { d: "namchi", name: "Ralong Hot Springs", cats: ["Natural"], photo: "ralongSprings", time: "Half day", dist: "≈ 72 km + 1.5 km trail",
+    desc: "Geothermal mineral pools (Ralong Cha-Chu) nestled in a scenic river valley near sacred caves, reached via a downhill path below Ralong Monastery." },
+  { d: "namchi", name: "Ralong Monastery", cats: ["Spiritual", "Heritage"], photo: "ralongMonastery", time: "1.5 hrs", dist: "≈ 72 km",
+    desc: "Palchen Choling — an important Karma Kagyu monastery complex preserving the 1730 lineage, prized for murals, golden stupas and Pang Lhabsol dances." },
+  { d: "namchi", name: "Sai Mandir", cats: ["Spiritual"], photo: "saiMandir", time: "1 hr", dist: "≈ 80 km",
+    desc: "A distinctive two-tiered temple at Assangthang near Namchi dedicated to Shirdi Sai Baba, set amid peaceful gardens facing the Himalayan skyline." },
+  { d: "namchi", name: "Yangang", cats: ["Heritage", "Village"], photo: "yangang", time: "Half day", dist: "≈ 55 km",
+    desc: "A serene eco-tourism settlement nestled along the Maenam–Tendong foothills between Temi and Ravangla, home to Sog Yungdrung Ling Bon Monastery." },
+  { d: "namchi", name: "Namchi Ropeway", cats: ["Adventure"], photo: "namchiRopeway", time: "1 hr", dist: "≈ 76 km (Namchi) / 55 km (Yangang)", permit: "Check operational status locally",
+    desc: "Namchi's older Samdruptse–Rock Garden cable car has experienced extended closures; verify local operations or ride the newer Dhapper–Bhaleydhunga Ropeway near Yangang." },
+  { d: "namchi", name: "Rock Garden", cats: ["Nature", "Viewpoint"], photo: "rockGarden", time: "1.5 hrs", dist: "≈ 76 km",
+    desc: "A landscaped terraced hillside garden below Samdruptse Hill with winding paved paths, gazebos, ornamental flora and scenic southern valley views." },
+  { d: "namchi", name: "Bhalay Dhunga", cats: ["Viewpoint", "Adventure"], photo: "bhalayDhunga", time: "Half day", dist: "≈ 55 km + 5 km trek · 3,300 m",
+    desc: "A dramatic jutting rock spur along the Maenam ridge above Yangang offering commanding mountain vistas via forest trek or the Dhapper ropeway." },
+  { d: "namchi", name: "Tig-Day Cho", cats: ["Natural"], photo: "tigDayCho", time: "2 hrs", dist: "≈ 56 km + hike",
+    desc: "Also called Tikde Cho or Yangang Pokhari — a quiet, sacred forest-ringed lake near Yangang surrounded by tranquil nature trails and prayer flags." },
+  { d: "namchi", name: "Neya Khola Falls", cats: ["Nature"], photo: "neyaKhola", time: "1–2 hrs", dist: "≈ 57 km",
+    desc: "A striking high-drop forest waterfall (Neya Waterfalls) tucked along the Yangang–Lingmoo road among Namchi District's lush southern valleys." },
+  { d: "namchi", name: "Yangang Gompa", cats: ["Spiritual", "Heritage"], photo: "yangangGompa", time: "1 hr", dist: "≈ 56 km",
+    desc: "Officially Tashi Palding Monastery in Upper Yangang, a historic Nyingma monastery founded in 1787 perched peacefully above the Yangang hills." },
+  { d: "namchi", name: "Kitam Bird Sanctuary", cats: ["Wildlife", "Nature"], photo: "kitam", time: "Half day", dist: "≈ 75 km · 370–980 m",
+    desc: "A warm-valley reserve between Namchi and Jorethang protecting sal and deciduous forests, home to hornbills, peafowl, pheasants and over 200 bird species." },
+  { d: "namchi", name: "Damthang", cats: ["Town", "Nature"], photo: "damthang", time: "Stop-over", dist: "≈ 64 km · 1,852 m",
+    desc: "A peaceful forest-lined hill settlement 13 km north of Namchi overlooking misty ridges, serving as the quiet gateway village to Tendong Hill." },
+  { d: "namchi", name: "Ngadak Monastery", cats: ["Spiritual", "Heritage"], photo: "ngadak", time: "1 hr", dist: "≈ 82 km",
+    desc: "Officially Ngadak Thupten Shedup Dhargey Choeling — Namchi's oldest 17th-century monastery complex perched above town, renowned for its traditional Nyingma architecture and tranquil hill setting." },
+  { d: "namchi", name: "Namchi Central Park", cats: ["Urban"], photo: "namchiCentralPark", time: "1–2 hrs", dist: "≈ 78 km",
+    desc: "A vibrant public plaza and fountain square integrated with Namchi Bazar — framed by local shops, cafés, bakeries and cultural life in the heart of town." },
 
   // Gyalshing
   { d: "gyalshing", name: "Pemayangtse Monastery", cats: ["Spiritual", "Heritage"], photo: "pemayangtse", time: "2 hrs", dist: "≈ 113 km",
@@ -480,34 +676,83 @@ export const places = [
     desc: "Sikkim's first capital, home to the Norbugang coronation throne and the starting point of the Goecha La trek." },
   { d: "gyalshing", name: "Kanchenjunga Falls", cats: ["Nature"], photo: "kanchenjungaFalls", time: "1 hr", dist: "≈ 138 km",
     desc: "A powerful, glacier-fed waterfall on the Pelling–Yuksom road." },
+  { d: "gyalshing", name: "Sidkeong Tulku Bird Park", cats: ["Wildlife"], photo: "sidkeongBirdPark", time: "1–2 hrs", dist: "Rabdentse, near Geyzing",
+    desc: "A bird park at Rabdentse beside the historic ruins, with landscaped natural surroundings and bird exhibits. Recent district and state reports confirm visitor facilities and park activity; check locally for current hours." },
+  { d: "gyalshing", name: "Rimbi Waterfalls", cats: ["Nature"], photo: "rimbiFalls", time: "Short stop", dist: "Rimbi, Pelling–Yuksom road",
+    desc: "A roadside waterfall on the Rimbi river near Darap, before Sewaro Rock Garden on the Pelling–Yuksom route. It is a separate stop from the riverside garden; take care around fast water, especially during monsoon." },
 
-  // Pakyong
-  { d: "pakyong", name: "Zuluk & the Old Silk Route", cats: ["Adventure", "Heritage", "Alpine"], photo: "zuluk", time: "2 days", dist: "≈ 92 km · 2,895 m", permit: "Rongli Permit required",
-    desc: "The famed 32 hair-pin bends of an ancient trade route between Tibet and Bengal — a photographer's and biker's dream. Permit required." },
-  { d: "pakyong", name: "Thambi View Point", cats: ["Alpine", "Nature"], photo: "thambi", time: "Sunrise", dist: "≈ 106 km · 3,410 m", permit: "Rongli Permit required",
-    desc: "The best place to see the Zuluk zig-zags laid out below with Kangchenjunga on the horizon." },
-  { d: "pakyong", name: "Gnathang Valley", cats: ["Alpine"], photo: "gnathang", time: "Half day", dist: "≈ 118 km · 4,115 m", permit: "Rongli Permit required",
-    desc: "A high-altitude plateau that turns pure white in winter and green-gold in summer." },
-  { d: "pakyong", name: "Kupup (Elephant) Lake", cats: ["Alpine", "Nature"], photo: "kupupLake", time: "Half day", dist: "≈ 64 km · 3,962 m", permit: "Permit required",
-    desc: "A high-altitude lake shaped like a reclining elephant along the Old Silk Route near Jelep La, visited via Tsomgo or Zuluk." },
-  { d: "pakyong", name: "Pastanga Village", cats: ["Village", "Nature"], photo: "pastanga", time: "Half day", dist: "≈ 28 km",
-    desc: "A serene eco-tourism village of terraced slopes, cardamom groves and warm Rai and Lepcha homestays near Pakyong." },
-  { d: "pakyong", name: "Menmecho Lake", cats: ["Alpine", "Nature"], photo: "menmecho", time: "Half day", dist: "≈ 60 km · 3,800 m", permit: "Permit required",
-    desc: "A secluded glacial mountain lake nestled beneath snow-dusted ridges about 20 km past Tsomgo along the Silk Route corridor." },
+  // Pakyong — district locations confirmed against current state and district sources.
+  { d: "pakyong", name: "Aritar Lake", cats: ["Natural"], photo: "aritarLake", time: "Half day", dist: "Rongli Subdivision",
+    desc: "Lampokhari, also called Aritar Lake, is a boot-shaped lake ringed by pine and broadleaf forest. It is one lake, not two separate attractions." },
+  { d: "pakyong", name: "Kupup Lake", cats: ["Natural"], photo: "kupupLake", time: "Access restricted", dist: "Kupup sector", permit: "Restricted border area; confirm current district and access with authorities", desc: "A high-altitude lake popularly called Elephant Lake for its distinctive outline. The site is sometimes grouped with the RN Silk Route, but current state mapping also places Kupup in Gangtok District; confirm jurisdiction and access before travel." },
+  { d: "pakyong", name: "Zuluk", cats: ["Adventure"], photo: "zuluk", time: "2 days", dist: "Old Silk Route",
+    permit: "Protected-area permit and access restrictions apply",
+    desc: "An offbeat Himalayan destination known for its winding historic Silk Route road and wide mountain scenery. Entry is permit and route-status dependent." },
+  { d: "pakyong", name: "Gnathang Valley", cats: ["Natural"], photo: "gnathang", time: "Half day", dist: "Old Silk Route",
+    permit: "Protected-area permit and access restrictions apply",
+    desc: "A high-altitude valley on the Old Silk Route, often called the Ladakh of the East. Access depends on current permits and local conditions." },
+  { d: "pakyong", name: "Thambi Viewpoint", cats: ["Viewpoint"], photo: "thambi", time: "Sunrise stop", dist: "Old Silk Route",
+    permit: "Protected-area permit and access restrictions apply",
+    desc: "A high pass viewpoint with a sweeping view over the historic Silk Route’s winding Zuluk road. Access depends on permits and route status." },
+  { d: "pakyong", name: "Rolep Village", cats: ["Heritage"], photo: "rolep", time: "Half day", dist: "Pakyong District",
+    desc: "A quiet riverside village for birdwatching, nature walks and learning about local village life." },
+  { d: "pakyong", name: "Mankhim Viewpoint", cats: ["Viewpoint"], photo: "mankhim", time: "Half day", dist: "Aritar",
+    desc: "A hilltop above Aritar with expansive views across Lampokhari Lake and the surrounding mountains." },
+  { d: "pakyong", name: "Aritar Gumpa", cats: ["Spiritual"], photo: "aritarGumpa", time: "Half day", dist: "Aritar",
+    desc: "A historic Karma Kagyu Buddhist monastery with traditional religious architecture and a quiet setting." },
+  { d: "pakyong", name: "British Dak Bungalow", cats: ["Historical"], photo: "aritarDakBungalow", time: "Half day", dist: "Aritar",
+    desc: "A colonial-era dak bungalow, also known locally as Ari Bangla, preserving part of Aritar’s architectural history." },
+  { d: "pakyong", name: "Pakyong Airport", cats: ["Engineering"], photo: "airport", time: "Landmark", dist: "Pakyong",
+    desc: "A striking hilltop airport and engineering landmark set among Himalayan ridges. Airport access is subject to operational and security rules; this is not an unrestricted visitor attraction." },
+  { d: "pakyong", name: "Rorathang", cats: ["Town"], photo: "pakyongDist", time: "Half day", dist: "Pakyong District",
+    desc: "A riverside settlement framed by green hills and the surrounding river valley." },
+  { d: "pakyong", name: "Rongli", cats: ["Town"], photo: "pakyongDist", time: "Half day", dist: "Pakyong District",
+    desc: "A scenic market town and gateway to the Old Silk Route. Protected-area travel beyond the permit point requires prior authorization." },
+  { d: "pakyong", name: "Lingtam Village", cats: ["Heritage"], photo: "lingtam", time: "Half day", dist: "Rongli Subdivision",
+    desc: "A green mountain village recognized in district tourism planning, with a traditional Himalayan way of life and local Buddhist heritage." },
+  { d: "pakyong", name: "Phadamchen", cats: ["Heritage"], photo: "phadamchen", time: "Half day", dist: "Rongli Subdivision",
+    desc: "A forested mountain village with rich birdlife and Himalayan scenery, identified by the district as a tourism village." },
+  { d: "pakyong", name: "Que Khola Falls", cats: ["Nature"], photo: "queKhola", time: "Roadside stop", dist: "Near Phadamchen",
+    desc: "A waterfall in the Silk Route region recognized by the state as a tourism site at Phadamchen. Stop only where local access and conditions allow." },
+  { d: "pakyong", name: "Pastanga Village", cats: ["Heritage"], photo: "pastanga", time: "Half day", dist: "Pakyong District",
+    desc: "A peaceful village with terraced slopes, cardamom groves and Rai and Lepcha homestays." },
+  { d: "pakyong", name: "Rhenock", cats: ["Heritage"], photo: "aritarLake", time: "Half day", dist: "Pakyong District",
+    desc: "A historic settlement in Pakyong District, near Aritar and the Old Silk Route. The surrounding green hills reflect the region’s rural Himalayan character." },
+  { d: "pakyong", name: "Lungthung Viewpoint", cats: ["Viewpoint"], photo: "lungthung", time: "Sunrise stop", dist: "Old Silk Route",
+    permit: "Protected-area permit required for the Old Silk Route; confirm current road access and restrictions before travel.",
+    desc: "A high ridge viewpoint beyond Thambi on the Old Silk Route, distinct from Thambi’s lookout over Zuluk’s loops. On clear mornings it offers broad Himalayan views and sunrise scenery; access depends on permits, weather and road conditions." },
 
-  // Soreng
-  { d: "soreng", name: "Barsey Rhododendron Sanctuary", cats: ["Wildlife", "Nature", "Adventure"], photo: "barsey", time: "Full day", dist: "≈ 128 km + 4 km trek",
-    desc: "A gentle 4 km forest trail from Hilley into a sanctuary blazing with crimson and pink rhododendrons each spring." },
-  { d: "soreng", name: "Hilley", cats: ["Village", "Nature"], photo: "hilley", time: "Overnight", dist: "≈ 128 km",
-    desc: "The quiet motorable trailhead village for Barsey and the Singalila ridge, with forest lodges and starry skies." },
-  { d: "soreng", name: "Rinchenpong", cats: ["Village", "Heritage", "Nature"], photo: "rinchenpong", time: "Overnight", dist: "≈ 118 km",
-    desc: "A peaceful ridge village in Soreng district famed for its 1730 monastery, historic Dak Bungalow and Kangchenjunga views." },
-  { d: "soreng", name: "Chakung", cats: ["Village", "Spiritual"], photo: "chakung", time: "Half day", dist: "≈ 106 km",
-    desc: "A quiet hill settlement with vibrant monasteries overlooking the Rangit river valley and the hills across the border." },
-  { d: "soreng", name: "Soreng Town", cats: ["Town"], photo: "sorengTown", time: "2 hrs", dist: "≈ 100 km",
-    desc: "The young district headquarters — a friendly hill bazaar surrounded by misty rhododendron trails and valley views." },
-  { d: "soreng", name: "Kaluk", cats: ["Village", "Nature"], photo: "kaluk", time: "Overnight", dist: "≈ 120 km",
-    desc: "An unhurried hillside village beside Rinchenpong, prized for green valley walks, waterfalls and panoramic Kangchenjunga sunrises." }
+  // Soreng — current district locations and distinct experiences.
+  { d: "soreng", name: "Soreng", cats: ["Town"], photo: "sorengTown", time: "Half day", dist: "District headquarters",
+    desc: "A hill town and district headquarters set among agricultural slopes, orange-growing areas and mountain views." },
+  { d: "soreng", name: "Rinchenpong", cats: ["Spiritual"], photo: "rinchenpong", time: "Overnight", dist: "Soreng District",
+    desc: "A peaceful Himalayan town with Buddhist heritage, village walks and expansive mountain views." },
+  { d: "soreng", name: "Varsey Rhododendron Sanctuary", cats: ["Wildlife"], photo: "barsey", time: "Full day", dist: "Hilley trailhead", permit: "Forest entry permit at Hilley; RAP applies to foreign visitors",
+    desc: "A protected forest known for rhododendron diversity and trekking trails. Bloom is typically strongest in March and April, but varies by year; entry requires a current forest permit." },
+  { d: "soreng", name: "Hilley", cats: ["Nature"], photo: "hilley", time: "Stop or overnight", dist: "Varsey trailhead",
+    desc: "A mountain settlement and trailhead for Varsey Rhododendron Sanctuary; the forest entry check post is at Hilley." },
+  { d: "soreng", name: "Kaluk", cats: ["Nature", "Natural"], photo: "kaluk", time: "Overnight", dist: "Soreng District",
+    desc: "A scenic mountain settlement near Rinchenpong with views toward the Himalayan range." },
+  { d: "soreng", name: "Chakung Monastery", cats: ["Spiritual"], photo: "chakungMonastery", time: "Half day", dist: "Chakung",
+    desc: "A Buddhist monastery in Chakung, a Soreng district village, offering a quiet place for prayer and reflection. Follow local monastery customs." },
+  { d: "soreng", name: "Rinchenpong Monastery", cats: ["Spiritual"], photo: "rinchenpongMonastery", time: "Half day", dist: "Rinchenpong",
+    desc: "Sang Ngag Yangtse Monastery, founded around 1730, is known for its rare Ati Buddha statue and tranquil setting above Rinchenpong." },
+  { d: "soreng", name: "Poison Lake (Bikh Pokhari)", cats: ["Historical"], photo: "poisonLake", time: "Short walk", dist: "Rinchenpong",
+    desc: "A small pond associated with a local story about resistance to British forces. Treat the poisoning account as local tradition; do not drink or enter the water." },
+  { d: "soreng", name: "Okhrey Village", cats: ["Heritage"], photo: "okhrey", time: "Overnight", dist: "Soreng District",
+    desc: "A traditional mountain village and base for local homestays and nature walks near the Varsey route." },
+  { d: "soreng", name: "Daramdin", cats: ["Heritage"], photo: "daramdin", time: "Half day", dist: "Soreng District",
+    desc: "A culturally significant settlement in the district with local traditions and rural heritage." },
+  { d: "soreng", name: "Sombaria", cats: ["Town"], photo: "sombaria", time: "Half day", dist: "Soreng District",
+    desc: "A small town surrounded by agricultural slopes, green hills and rural landscapes." },
+  { d: "soreng", name: "Sribadam Village", cats: ["Heritage"], photo: "sribadam", time: "Overnight", dist: "Soreng District",
+    desc: "A peaceful agrarian village with Buddhist monasteries, streams, forest and mountain scenery." },
+  { d: "soreng", name: "Chuli Dara Viewpoint", cats: ["Viewpoint"], photo: "chuliDara", time: "Half day", dist: "Soreng",
+    desc: "A hilltop viewpoint reached by a walk from Soreng, identified by the district administration as a local scenic spot." },
+  { d: "soreng", name: "Deythang Village", cats: ["Heritage"], photo: "deythang", time: "Half day", dist: "Soreng District",
+    desc: "A rural village in the Mangalbarey area of Soreng District, offering a glimpse of local village life and Sikkimese culture." },
+  { d: "soreng", name: "Zoom Village", cats: ["Nature"], photo: "zoomVillage", time: "Half day", dist: "Soreng District",
+    desc: "A village in Soreng District’s Zoom revenue block, near Rock Garden Zoom, a local sightseeing spot. Soreng’s terraced slopes and countryside landscapes frame the area." },
 ];
 
 /* ---- Festivals & Events ---- */
@@ -566,11 +811,11 @@ export const roads = {
     { route: "North Sikkim Highway · Gangtok – Mangan – Lachung", via: "Kabi, Phodong, Chungthang", status: "caution", note: "Permits issued subject to road condition after Chungthang." },
     { route: "Gangtok – Pakyong – Rongli – Zuluk", via: "Rorathang, Rongli", status: "open", note: "Old Silk Route. Permit from Rongli; snow beyond Gnathang in winter." },
     { route: "Gangtok – Namchi – Ravangla", via: "Singtam, Temi / Melli", status: "open", note: "Generally good condition." },
-    { route: "Gangtok – Gyalshing – Pelling – Yuksom", via: "Ravangla / Jorethang", status: "open", note: "Long drive (5–6 hrs); start early." }
+    { route: "Gangtok – Geyzing – Pelling – Yuksom", via: "Ravangla / Jorethang", status: "open", note: "Long drive (5–6 hrs); start early." }
   ]
 };
 
-/* ---- Home page dining feature background carousel (exterior + hotel rooms) ---- */
+/* ---- Home page dining feature background carousel (exterior slides; add restaurant photos here when supplied) ---- */
 export const diningSlides = [
   {
     src: photos.hotelExterior,
@@ -578,21 +823,54 @@ export const diningSlides = [
     alt: "Exterior facade of Hotel Golden Pagoda on M.G. Marg, Gangtok"
   },
   {
-    src: "/hotel/king-large/IMG_4827.webp",
-    sm: "/hotel/king-large/IMG_4827-sm.webp",
-    alt: "King Large guest room at Hotel Golden Pagoda, M.G. Marg"
-  },
-  {
-    src: "/hotel/queen/IMG_7222.webp",
-    sm: "/hotel/queen/IMG_7222-sm.webp",
-    alt: "Queen guest room overlooking Gangtok rooftops and hills"
-  },
-  {
-    src: "/hotel/king-large/IMG_4832.webp",
-    alt: "King Large room seating corner at Hotel Golden Pagoda"
+    src: photos.hotelExterior,
+    sm: "/hotel/facade/IMG_6854-sm.webp",
+    alt: "Exterior facade of Hotel Golden Pagoda on M.G. Marg, Gangtok"
   }
 ];
 
 /* ---- Helpers ---- */
-export const P = (k, w, h) => img(photos[k] || k, w, h);
+import { optimizedImageFiles } from "./optimizedImages.js";
+const imageAssetPaths = new Set(optimizedImageFiles);
+const resolveImagePath = (value) => {
+  if (typeof value !== "string" || !value.trim()) return null;
+  if (Object.hasOwn(photos, value)) return photos[value];
+  if (value.startsWith("/")) return value;
+  if (/^(?:https?:|data:|blob:)/i.test(value)) return value;
+  return null;
+};
+const responsiveCandidates = (source) => {
+  if (!source || !/^\/(?!\/)/.test(source)) return [];
+  if (/\.(?:jpe?g|png)$/i.test(source)) {
+    const stem = source.replace(/\.(?:jpe?g|png)$/i, "");
+    return [400, 800, 1200, 1920].map(width => `${stem}-${width}.webp`).filter(path => imageAssetPaths.has(path)).map(path => ({ path, width: Number(path.match(/-(\d+)\.webp$/)[1]) }));
+  }
+  const stem = source.replace(/\.(?:webp|avif)$/i, "");
+  return [400, 800, 1200, 1920].map(width => `${stem}-${width}.webp`).filter(path => imageAssetPaths.has(path)).map(path => ({ path, width: Number(path.match(/-(\d+)\.webp$/)[1]) }));
+};
+export const P = (key, w, h) => {
+  const source = resolveImagePath(key);
+  if (!source) {
+    if (import.meta.env.DEV) console.warn(`[images] Unresolved image reference:`, key);
+    return "";
+  }
+  const candidates = responsiveCandidates(source);
+  const candidate = candidates.find(item => item.width >= (w || 800)) || candidates.at(-1);
+  return img(candidate?.path || source, w, h);
+};
+// Accept photo keys and URLs in all image components; emit only candidates present in public/.
+export const imageSet = (value) => {
+  const source = resolveImagePath(value);
+  if (!source) {
+    if (import.meta.env.DEV) console.warn(`[images] Unresolved image reference:`, value);
+    return { src: "", srcSet: undefined };
+  }
+  const candidates = responsiveCandidates(source);
+  if (!candidates.length) return { src: source, srcSet: undefined };
+  const preferred = candidates.find(item => item.width >= 800) || candidates.at(-1);
+  return {
+    src: preferred.path,
+    srcSet: candidates.map(item => `${item.path} ${item.width}w`).join(", "),
+  };
+};
 export const distOf = slug => districts.find(d => d.slug === slug);

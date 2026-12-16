@@ -203,15 +203,10 @@ export default function Carousel({ images, className = "", index, onChange }) {
         <div className="track" style={{ transform: `translateX(-${i * 100}%)` }}>
           {images.map((im, k) => (
             <div className="c-slide" key={k}>
-              <img className="c-ambient" loading={k ? "lazy" : undefined} src={im.src} alt="" aria-hidden="true" />
-              <img
-                className="c-img"
-                loading={k ? "lazy" : undefined}
-                src={im.src}
-                alt={im.alt}
-                onLoad={e => recordRatio(k, e.currentTarget)}
-                onClick={openViewer}
-              />
+              {k === i && <>
+                <img className="c-ambient" loading="lazy" decoding="async" src={im.src} alt="" aria-hidden="true" />
+                <img className="c-img" loading="eager" decoding="async" src={im.src} alt={im.alt} onLoad={e => recordRatio(k, e.currentTarget)} onClick={openViewer} />
+              </>}
             </div>
           ))}
         </div>

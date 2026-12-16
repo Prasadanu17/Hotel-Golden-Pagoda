@@ -1,6 +1,6 @@
 import { Suspense, useEffect, useRef, useState } from "react";
 import { Link, Outlet, useLocation, useNavigationType } from "react-router-dom";
-import { config as C, rooms, districts } from "../data/data";
+import { config as C, rooms, districts, imageSet } from "../data/data";
 import Icon from "./Icon";
 import { BookLink } from "./Booking";
 import { ToastProvider } from "./Toast";
@@ -81,6 +81,32 @@ export default function Layout() {
   useRevealOnScroll(pathname);
   useImageFallback();
 
+  // Add a responsive image hint as soon as the route changes. The district
+  // route chunk is lazy-loaded, so its hero <img> otherwise appears too late
+  // for the browser to discover the LCP resource from the document shell.
+  useEffect(() => {
+    const slug = pathname.match(/^\/explore\/([^/]+)$/)?.[1];
+    const district = districts.find(item => item.slug === slug);
+    const hero = district && imageSet(district.hero || district.photo);
+    if (!hero?.src) return;
+    const preloadHref = new URL(hero.src, document.baseURI).href;
+    const alreadyPreloaded = [...document.querySelectorAll('link[rel="preload"][as="image"]')]
+      .some(link => link.href === preloadHref && link.imageSrcset === (hero.srcSet || "") && link.imageSizes === (hero.srcSet ? "100vw" : ""));
+    if (alreadyPreloaded) return;
+
+    const preload = document.createElement("link");
+    preload.rel = "preload";
+    preload.as = "image";
+    preload.href = hero.src;
+    preload.setAttribute("fetchpriority", "high");
+    if (hero.srcSet) {
+      preload.imageSrcset = hero.srcSet;
+      preload.imageSizes = "100vw";
+    }
+    document.head.append(preload);
+    return () => preload.remove();
+  }, [pathname]);
+
   useEffect(() => { setMenu(false); }, [pathname]);
   useEffect(() => {
     document.body.classList.toggle("menu-open", menu);
@@ -134,7 +160,7 @@ export default function Layout() {
         <BookLink className="btn btn-gold" style={{ marginTop: 30, alignSelf: "flex-start" }}>Book Your Stay <Icon name="arrow" /></BookLink>
       </div>
 
-      <Suspense fallback={<main id="main" style={{ minHeight: "70vh" }} />}>
+      <Suspense fallback={<main id="main" style={{ minHeight: "100vh" }} />}>
         <Outlet />
       </Suspense>
 

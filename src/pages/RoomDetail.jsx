@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
-import { P, config as C, rooms, amenityLabels } from "../data/data";
+import { P, imageSet, config as C, rooms, amenityLabels } from "../data/data";
 import PageHero from "../components/PageHero";
 import Carousel from "../components/Carousel";
 import Icon from "../components/Icon";
@@ -39,7 +39,7 @@ function Room({ r }) {
             <div className="thumbs" style={{ gridTemplateColumns: `repeat(${r.photos.length}, 1fr)` }}>
               {r.photos.map((p, k) => (
                 <button key={k} className={k === idx ? "active" : ""} aria-label={`Show photo ${k + 1}`} onClick={() => setIdx(k)}>
-                  <img loading="lazy" src={P(p, 240, 180)} alt="" />
+                  <img {...imageSet(p)} loading="lazy" decoding="async" sizes="80px" alt="" />
                 </button>
               ))}
             </div>

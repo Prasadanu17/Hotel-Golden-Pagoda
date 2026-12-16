@@ -7,10 +7,10 @@ import Count from "../components/Count";
 import Testimonials from "../components/Testimonials";
 import { BookingBar, BookLink } from "../components/Booking";
 import { RoomCards, DistrictCards } from "../components/Cards";
-import { config as C } from "../data/data";
+import { config as C, imageSet } from "../data/data";
 import usePageMeta from "../hooks/usePageMeta";
 
-const OG_IMAGE = "/hotel/facade/IMG_6882.jpg";
+const OG_IMAGE = "/hotel/facade/IMG_6882-1200.webp";
 
 const JSON_LD = {
   "@context": "https://schema.org",
@@ -63,8 +63,8 @@ export default function Home() {
       <section className="section">
         <div className="container split">
           <div className="collage reveal">
-            <div className="media main"><img loading="lazy" src="/hotel/king/IMG_7059.webp" srcSet="/hotel/king/IMG_7059-sm.webp 720w, /hotel/king/IMG_7059.webp 1080w" sizes="(max-width: 600px) 85vw, 480px" alt="King guest room at Hotel Golden Pagoda" /></div>
-            <div className="media sub"><img loading="lazy" src="/eastSikkimPhoto/mg-marg.webp" srcSet="/eastSikkimPhoto/mg-marg-sm.webp 540w, /eastSikkimPhoto/mg-marg.webp 736w" sizes="(max-width: 600px) 48vw, 280px" alt="M.G. Marg pedestrian promenade in Gangtok" /></div>
+            <div className="media main"><img {...imageSet("/hotel/king/IMG_7059.webp")} loading="lazy" decoding="async" sizes="(max-width: 600px) 85vw, 480px" alt="King guest room at Hotel Golden Pagoda" /></div>
+            <div className="media sub"><img {...imageSet("/eastSikkimPhoto/mg-marg.webp")} loading="lazy" decoding="async" sizes="(max-width: 600px) 48vw, 280px" alt="M.G. Marg pedestrian promenade in Gangtok" /></div>
             <BadgeCircle text="ON M.G. MARG · GANGTOK · SIKKIM ·" />
           </div>
           <div className="reveal d2">
@@ -72,9 +72,10 @@ export default function Home() {
             <h2>The address everyone in Gangtok <em className="accent">already knows.</em></h2>
             <p className="lead">Hotel Golden Pagoda sits on M.G. Marg — Gangtok's beloved, pedestrian-only boulevard. Step out for coffee, souvenirs and evening strolls; step back in to calm rooms, unhurried service and the flavours of Sikkim.</p>
             <p>We are a family-run hotel built on old-fashioned Himalayan hospitality: we remember your name, arrange your permits and point you to the momo stall the locals love.</p>
-            <div className="stats two">
+            <div className="stats">
               <div className="stat"><b>On</b><span>M.G. Marg itself</span></div>
               <div className="stat"><Count end={4} /><span>room categories</span></div>
+              <div className="stat"><b>Dining</b><span>rooftop &amp; all-day</span></div>
             </div>
             <p style={{ marginTop: 30 }}><Link className="link-arrow" to="/about">Discover our story <ArrowFlat /></Link></p>
           </div>
@@ -142,7 +143,7 @@ export default function Home() {
       <section className="section tight">
         <div className="container">
           <div className="cta-band reveal">
-            <img loading="lazy" src="/eastSikkimPhoto/nathula-pass.webp" alt="" />
+            <img {...imageSet("/eastSikkimPhoto/nathula-pass.webp")} loading="lazy" decoding="async" alt="" />
             <div className="row">
               <div>
                 <span className="eyebrow" style={{ color: "var(--gold-l)" }}>Plan with confidence</span>

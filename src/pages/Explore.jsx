@@ -1,102 +1,14 @@
-import { useEffect, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
-import { P, districts, places, categories, festivals, distOf } from "../data/data";
+import { Link } from "react-router-dom";
+import { P, districts, places, festivals, distOf } from "../data/data";
 import PageHero from "../components/PageHero";
 import SectionNav from "../components/SectionNav";
 import Icon, { ArrowFlat } from "../components/Icon";
 import Faq from "../components/Faq";
 import { DistrictCards } from "../components/Cards";
-import catIcon from "../components/catIcon";
 import usePageMeta from "../hooks/usePageMeta";
-
-/* Wrap case-insensitive matches of q in <mark> */
-function Highlight({ text, q }) {
-  if (!q) return text;
-  const re = new RegExp(`(${q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})`, "ig");
-  return text.split(re).map((part, i) => (i % 2 ? <mark key={i}>{part}</mark> : part));
-}
-
-function PlaceCard({ p, q }) {
-  const d = distOf(p.d);
-  return (
-    <article className="place">
-      <div className="media">
-        <div className="cats">{p.cats.slice(0, 2).map(c => <span key={c}>{c}</span>)}</div>
-        <img loading="lazy" src={P(p.photo, 800, 560)} alt={`${p.name}, ${d.name} district, Sikkim`} />
-      </div>
-      <div className="body">
-        <Link className="loc" to={`/explore/${d.slug}`}><Icon name="pin" />{d.name} · {d.region}</Link>
-        <h3><Highlight text={p.name} q={q} /></h3>
-        <p><Highlight text={p.desc} q={q} /></p>
-        <div className="facts"><span><Icon name="car" />{p.dist}</span><span><Icon name="clock" />{p.time}</span></div>
-      </div>
-    </article>
-  );
-}
-
-/* Search box + district select + category chips + results */
-function PlaceSearch() {
-  const [params] = useSearchParams();
-  const [input, setInput] = useState(params.get("q") || "");
-  const [district, setDistrict] = useState("");
-  const [cat, setCat] = useState(params.get("cat") || "");
-
-  useEffect(() => {
-    if (params.get("q") || params.get("cat")) {
-      document.getElementById("places")?.scrollIntoView({ behavior: "smooth" });
-    }
-  }, [params]);
-
-  const q = input.trim().toLowerCase();
-  const res = places.filter(p => (!cat || p.cats.includes(cat)) && (!district || p.d === district) &&
-    (!q || (p.name + " " + p.desc + " " + p.cats.join(" ") + " " + distOf(p.d).name).toLowerCase().includes(q)));
-  const count = c => places.filter(p => p.cats.includes(c)).length;
-  const reset = () => { setInput(""); setDistrict(""); setCat(""); };
-  const runKey = `${cat}|${district}|${q}`; // cards fade in again whenever the filter changes
-
-  return (
-    <section className="section bg-sand" id="places" style={{ scrollMarginTop: 136 }}>
-      <div className="container">
-        <div className="sec-head split">
-          <div><span className="eyebrow">Places to Visit</span><h2>Explore across <em className="accent">all of Sikkim.</em></h2></div>
-          <p className="lead">Filter by district, interest or keyword — from high-altitude lakes to quiet monastery trails.</p>
-        </div>
-        <div className="search-panel" style={{ marginTop: 0 }}>
-          <div className="search-input">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><circle cx="11" cy="11" r="7" /><path d="M21 21l-4.3-4.3" /></svg>
-            <input type="search" placeholder="Search places — e.g. lake, monastery, Pelling…" aria-label="Search places in Sikkim" value={input} onChange={e => setInput(e.target.value)} />
-            <select aria-label="Filter by district" value={district} onChange={e => setDistrict(e.target.value)}>
-              <option value="">All 6 districts</option>
-              {districts.map(d => <option key={d.slug} value={d.slug}>{d.name}</option>)}
-            </select>
-          </div>
-          <div className="chips" role="group" aria-label="Filter by category">
-            <button className={`chip${cat === "" ? " active" : ""}`} onClick={() => setCat("")}>All <span className="n">{places.length}</span></button>
-            {categories.map(c => (
-              <button key={c} className={`chip${cat === c ? " active" : ""}`} onClick={() => setCat(c)}>
-                <Icon name={catIcon[c]} />{c} <span className="n">{count(c)}</span>
-              </button>
-            ))}
-          </div>
-        </div>
-        <div className="result-meta">
-          <span>Showing <b style={{ color: "var(--ink)" }}>{res.length}</b> of {places.length} places
-            {cat && <> in <b style={{ color: "var(--maroon)" }}>{cat}</b></>}{district && ` · ${distOf(district).name}`}</span>
-          {(q || cat || district) && <button className="chip" onClick={reset}>Clear filters ✕</button>}
-        </div>
-        <div className="places">
-          {res.length
-            ? res.map(p => <PlaceCard key={`${runKey}-${p.d}-${p.name}`} p={p} q={input.trim()} />)
-            : <div className="empty"><Icon name="search" /><h3>No places found</h3><p>Try a different keyword or clear the filters.</p></div>}
-        </div>
-      </div>
-    </section>
-  );
-}
 
 const SUBNAV = [
   ["districts", "6 Districts"],
-  ["places", "Places"],
   ["seasons", "Seasons"],
   ["festivals", "Festivals"],
   ["itineraries", "Itineraries"],
@@ -331,8 +243,6 @@ export default function Explore() {
           </div>
         </div>
       </section>
-
-      <PlaceSearch />
 
       <section className="section" id="seasons" style={{ scrollMarginTop: 136 }}>
         <div className="container">

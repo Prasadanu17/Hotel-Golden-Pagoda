@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { diningSlides } from "../data/data";
+import { imageSet } from "../data/data";
 
 const SLIDE_INTERVAL_MS = 5000;
 
@@ -32,10 +33,11 @@ export default function DiningFeature() {
         return (
           <div key={n} className={`feature-bg${n === i ? " active" : ""}`}>
             <img
-              loading="lazy"
-              src={s.src}
-              srcSet={s.sm ? `${s.sm} 800w, ${s.src} 1440w` : undefined}
-              sizes={s.sm ? "100vw" : undefined}
+              loading={n === 0 ? "lazy" : "eager"}
+              decoding="async"
+              {...imageSet(s.src)}
+              srcSet={s.sm ? `${s.sm} 800w, ${s.src} 1440w` : imageSet(s.src).srcSet}
+              sizes="100vw"
               alt={s.alt}
             />
           </div>

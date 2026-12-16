@@ -7,10 +7,12 @@
 <meta name="theme-color" content="#7B1E2B">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap"></noscript>
+<script>
+(()=>{const heroes={gangtok:{src:"/eastSikkimPhoto/tsomgo-lake-800.webp",set:"/eastSikkimPhoto/tsomgo-lake-400.webp 400w, /eastSikkimPhoto/tsomgo-lake-800.webp 800w"},mangan:{src:"/northSikkimPhoto/zero-point-800.webp",set:"/northSikkimPhoto/zero-point-400.webp 400w, /northSikkimPhoto/zero-point-800.webp 800w"},namchi:{src:"/southSikkimPhoto/char-dham-800.webp",set:"/southSikkimPhoto/char-dham-400.webp 400w, /southSikkimPhoto/char-dham-800.webp 800w, /southSikkimPhoto/char-dham-1200.webp 1200w"},gyalshing:{src:"/westSikkimPhoto/Pelling-800.webp",set:"/westSikkimPhoto/Pelling-400.webp 400w, /westSikkimPhoto/Pelling-800.webp 800w, /westSikkimPhoto/Pelling-1200.webp 1200w"},pakyong:{src:"/eastSikkimPhoto/Thambi-Viewpoint-800.webp",set:"/eastSikkimPhoto/Thambi-Viewpoint-400.webp 400w, /eastSikkimPhoto/Thambi-Viewpoint-800.webp 800w"},soreng:{src:"/westSikkimPhoto/Varsey-Sanctuary-800.webp",set:"/westSikkimPhoto/Varsey-Sanctuary-400.webp 400w, /westSikkimPhoto/Varsey-Sanctuary-800.webp 800w"}};const slug=location.pathname.split('/')[2],hero=location.pathname.split('/')[1]==='explore'?heroes[slug]:null;if(!hero)return;const link=document.createElement("link");link.rel="preload";link.as="image";link.href=hero.src;link.fetchPriority="high";if(hero.set){link.imageSrcset=hero.set;link.imageSizes="100vw"}document.head.append(link)})();
+</script>
+<link rel="preload" href="/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cormorant-garamond-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body class="has-hero">
 <div id="root"></div>
