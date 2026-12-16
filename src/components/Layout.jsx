@@ -15,6 +15,20 @@ const NAV = [
   { k: "live", t: "Live Conditions", to: "/live-conditions", live: true },
 ];
 
+const prefetched = new Set();
+const ROUTE_PREFETCH = {
+  "/about": () => import("../pages/About"),
+  "/rooms": () => import("../pages/Rooms"),
+  "/explore": () => import("../pages/Explore"),
+  "/contact": () => import("../pages/Contact"),
+  "/live-conditions": () => import("../pages/LiveConditions"),
+};
+const prefetchRoute = to => {
+  if (prefetched.has(to) || !ROUTE_PREFETCH[to]) return;
+  prefetched.add(to);
+  ROUTE_PREFETCH[to]().catch(() => prefetched.delete(to));
+};
+
 const sectionOf = path => {
   if (path === "/") return "home";
   if (path.startsWith("/live")) return "live";
@@ -130,7 +144,13 @@ export default function Layout() {
           <Link className="brand" to="/" aria-label="Hotel Golden Pagoda — Home"><Brand /></Link>
           <nav className="nav" aria-label="Primary">
             {NAV.map(n => (
-              <Link key={n.k} className={`nav-link ${section === n.k ? "active" : ""}`} to={n.to}>
+              <Link
+                key={n.k}
+                className={`nav-link ${section === n.k ? "active" : ""}`}
+                to={n.to}
+                onMouseEnter={() => prefetchRoute(n.to)}
+                onFocus={() => prefetchRoute(n.to)}
+              >
                 {n.live && <i className="live-dot" />}{n.t}
               </Link>
             ))}

@@ -68,10 +68,10 @@ export default function Carousel({ images, className = "", index, onChange }) {
   // Match the active photo's exact aspect ratio so portrait and landscape rooms never crop or show sidebars
   const frameStyle = ratio
     ? {
-        aspectRatio: String(ratio),
-        width: `min(100%, calc(74vh * ${ratio}), ${Math.round(620 * ratio)}px)`,
-        marginInline: "auto",
-      }
+      aspectRatio: String(ratio),
+      width: `min(100%, calc(74vh * ${ratio}), ${Math.round(620 * ratio)}px)`,
+      marginInline: "auto",
+    }
     : undefined;
 
   const recordRatio = (k, img) => {
@@ -82,109 +82,109 @@ export default function Carousel({ images, className = "", index, onChange }) {
 
   const lightbox = open
     ? createPortal(
+      <div
+        className="lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label={images[i]?.alt || "Room photo viewer"}
+        onClick={() => {
+          if (!dragged.current) setOpen(false);
+          dragged.current = false;
+        }}
+      >
+        <div className="lb-bar" onClick={e => e.stopPropagation()}>
+          <span className="lb-count">{i + 1} / {n}</span>
+          <div className="lb-controls">
+            <button
+              type="button"
+              className="lb-btn"
+              aria-label="Zoom out"
+              disabled={zoom <= MIN_ZOOM}
+              onClick={() => changeZoom(zoom - ZOOM_STEP)}
+            >
+              <Icon name="zoomOut" />
+            </button>
+            <button
+              type="button"
+              className="lb-pct"
+              aria-label="Reset zoom to 100%"
+              onClick={() => changeZoom(1)}
+            >
+              {Math.round(zoom * 100)}%
+            </button>
+            <button
+              type="button"
+              className="lb-btn"
+              aria-label="Zoom in"
+              disabled={zoom >= MAX_ZOOM}
+              onClick={() => changeZoom(zoom + ZOOM_STEP)}
+            >
+              <Icon name="zoomIn" />
+            </button>
+            <button
+              type="button"
+              className="lb-btn lb-close"
+              aria-label="Close photo viewer"
+              onClick={() => setOpen(false)}
+            >
+              <Icon name="close" />
+            </button>
+          </div>
+        </div>
+
         <div
-          className="lightbox"
-          role="dialog"
-          aria-modal="true"
-          aria-label={images[i]?.alt || "Room photo viewer"}
-          onClick={() => {
-            if (!dragged.current) setOpen(false);
+          className={`lb-stage${zoom > 1 ? " zoomable" : ""}${dragging ? " dragging" : ""}`}
+          onClick={e => {
+            e.stopPropagation();
+            if (e.target === e.currentTarget && !dragged.current) setOpen(false);
             dragged.current = false;
           }}
+          onWheel={e => changeZoom(zoom + (e.deltaY < 0 ? ZOOM_STEP : -ZOOM_STEP))}
+          onDoubleClick={() => changeZoom(zoom === 1 ? 2 : 1)}
+          onPointerDown={e => {
+            dragged.current = false;
+            if (zoom <= 1) return;
+            setDragging(true);
+            dragOrigin.current = { x: e.clientX - pan.x, y: e.clientY - pan.y };
+            e.currentTarget.setPointerCapture(e.pointerId);
+          }}
+          onPointerMove={e => {
+            if (!dragging || !dragOrigin.current) return;
+            dragged.current = true;
+            setPan({ x: e.clientX - dragOrigin.current.x, y: e.clientY - dragOrigin.current.y });
+          }}
+          onPointerUp={() => {
+            setDragging(false);
+            dragOrigin.current = null;
+          }}
         >
-          <div className="lb-bar" onClick={e => e.stopPropagation()}>
-            <span className="lb-count">{i + 1} / {n}</span>
-            <div className="lb-controls">
-              <button
-                type="button"
-                className="lb-btn"
-                aria-label="Zoom out"
-                disabled={zoom <= MIN_ZOOM}
-                onClick={() => changeZoom(zoom - ZOOM_STEP)}
-              >
-                <Icon name="zoomOut" />
-              </button>
-              <button
-                type="button"
-                className="lb-pct"
-                aria-label="Reset zoom to 100%"
-                onClick={() => changeZoom(1)}
-              >
-                {Math.round(zoom * 100)}%
-              </button>
-              <button
-                type="button"
-                className="lb-btn"
-                aria-label="Zoom in"
-                disabled={zoom >= MAX_ZOOM}
-                onClick={() => changeZoom(zoom + ZOOM_STEP)}
-              >
-                <Icon name="zoomIn" />
-              </button>
-              <button
-                type="button"
-                className="lb-btn lb-close"
-                aria-label="Close photo viewer"
-                onClick={() => setOpen(false)}
-              >
-                <Icon name="close" />
-              </button>
-            </div>
-          </div>
+          <img
+            src={images[i]?.src}
+            alt={images[i]?.alt}
+            draggable={false}
+            style={{ transform: `translate(${pan.x}px, ${pan.y}px) scale(${zoom})` }}
+          />
+        </div>
 
-          <div
-            className={`lb-stage${zoom > 1 ? " zoomable" : ""}${dragging ? " dragging" : ""}`}
-            onClick={e => {
-              e.stopPropagation();
-              if (e.target === e.currentTarget && !dragged.current) setOpen(false);
-              dragged.current = false;
-            }}
-            onWheel={e => changeZoom(zoom + (e.deltaY < 0 ? ZOOM_STEP : -ZOOM_STEP))}
-            onDoubleClick={() => changeZoom(zoom === 1 ? 2 : 1)}
-            onPointerDown={e => {
-              dragged.current = false;
-              if (zoom <= 1) return;
-              setDragging(true);
-              dragOrigin.current = { x: e.clientX - pan.x, y: e.clientY - pan.y };
-              e.currentTarget.setPointerCapture(e.pointerId);
-            }}
-            onPointerMove={e => {
-              if (!dragging || !dragOrigin.current) return;
-              dragged.current = true;
-              setPan({ x: e.clientX - dragOrigin.current.x, y: e.clientY - dragOrigin.current.y });
-            }}
-            onPointerUp={() => {
-              setDragging(false);
-              dragOrigin.current = null;
-            }}
-          >
-            <img
-              src={images[i]?.src}
-              alt={images[i]?.alt}
-              draggable={false}
-              style={{ transform: `translate(${pan.x}px, ${pan.y}px) scale(${zoom})` }}
-            />
-          </div>
-
-          <button
-            type="button"
-            className="lb-nav lb-prev"
-            aria-label="Previous photo"
-            onClick={e => { e.stopPropagation(); go(i - 1); }}
-          >
-            <Icon name="left" />
-          </button>
-          <button
-            type="button"
-            className="lb-nav lb-next"
-            aria-label="Next photo"
-            onClick={e => { e.stopPropagation(); go(i + 1); }}
-          >
-            <Icon name="right" />
-          </button>
-        </div>,
-        document.body
-      )
+        <button
+          type="button"
+          className="lb-nav lb-prev"
+          aria-label="Previous photo"
+          onClick={e => { e.stopPropagation(); go(i - 1); }}
+        >
+          <Icon name="left" />
+        </button>
+        <button
+          type="button"
+          className="lb-nav lb-next"
+          aria-label="Next photo"
+          onClick={e => { e.stopPropagation(); go(i + 1); }}
+        >
+          <Icon name="right" />
+        </button>
+      </div>,
+      document.body
+    )
     : null;
 
   return (

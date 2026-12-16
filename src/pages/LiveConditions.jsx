@@ -136,6 +136,22 @@ const SOURCES = [
 ];
 const HELPLINES = [["112", "National emergency"], ["108", "Ambulance"], ["1070", "State disaster control room"], ["1077", "District disaster control room"]];
 
+const CACHE_KEY = "hgp_live_wx_v1";
+const CACHE_TTL_MS = 5 * 60 * 1000;
+const FETCH_TIMEOUT_MS = 8000;
+
+function readWeatherCache() {
+  try {
+    const raw = sessionStorage.getItem(CACHE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (!parsed || Date.now() - parsed.ts > CACHE_TTL_MS || !Array.isArray(parsed.data)) return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
 export default function LiveConditions() {
   usePageMeta({
     title: "Live Weather, Disaster Alerts & Road Conditions in Sikkim | Hotel Golden Pagoda",
@@ -147,7 +163,16 @@ export default function LiveConditions() {
   const [data, setData] = useState(null);
   const [updated, setUpdated] = useState("Fetching live data…");
 
-  const load = useCallback(async signal => {
+  const load = useCallback(async (signal, force = false) => {
+    if (!force) {
+      const cached = readWeatherCache();
+      if (cached) {
+        setData(cached.data);
+        setState("ok");
+        setUpdated("Live · updated " + new Date(cached.ts).toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit" }) + " IST");
+        return;
+      }
+    }
     const url = "https://api.open-meteo.com/v1/forecast?" + new URLSearchParams({
       latitude: L.map(l => l.lat).join(","), longitude: L.map(l => l.lon).join(","),
       current: "temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,precipitation",
@@ -155,24 +180,33 @@ export default function LiveConditions() {
       timezone: "Asia/Kolkata", forecast_days: "5",
     });
     setUpdated("Fetching live data…");
+    const timeoutCtrl = new AbortController();
+    const timer = setTimeout(() => timeoutCtrl.abort(), FETCH_TIMEOUT_MS);
+    const onParentAbort = () => timeoutCtrl.abort();
+    signal?.addEventListener("abort", onParentAbort, { once: true });
     try {
-      const res = await fetch(url, { signal });
+      const res = await fetch(url, { signal: timeoutCtrl.signal });
       if (!res.ok) throw new Error(res.status);
       let json = await res.json();
       if (!Array.isArray(json)) json = [json];
+      const ts = Date.now();
+      try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts, data: json })); } catch {}
       setData(json); setState("ok");
-      setUpdated("Live · updated " + new Date().toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit" }) + " IST");
+      setUpdated("Live · updated " + new Date(ts).toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit" }) + " IST");
     } catch (e) {
       if (signal?.aborted) return;
       setState("error"); setData(null);
       setUpdated("Live data unavailable");
+    } finally {
+      clearTimeout(timer);
+      signal?.removeEventListener("abort", onParentAbort);
     }
   }, []);
 
   useEffect(() => {
     const ctrl = new AbortController();
     load(ctrl.signal);
-    const t = setInterval(() => load(ctrl.signal), 15 * 60 * 1000);
+    const t = setInterval(() => load(ctrl.signal, true), 15 * 60 * 1000);
     return () => { ctrl.abort(); clearInterval(t); };
   }, [load]);
 
@@ -192,7 +226,7 @@ export default function LiveConditions() {
           <div className="live-head">
             <div><span className="eyebrow">Disaster &amp; Weather Alerts</span><h2 style={{ margin: 0 }}>Today's advisory</h2></div>
             <div className="live-status"><i /><span>{updated}</span>
-              <button className="chip" style={{ padding: "6px 12px", marginLeft: 6 }} aria-label="Refresh data" onClick={() => load()}>
+              <button className="chip" style={{ padding: "6px 12px", marginLeft: 6 }} aria-label="Refresh data" onClick={() => load(undefined, true)}>
                 <span style={{ width: 14, display: "inline-flex" }}><Icon name="refresh" /></span>Refresh
               </button>
             </div>

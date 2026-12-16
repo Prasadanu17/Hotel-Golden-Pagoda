@@ -3,7 +3,7 @@ import fs from 'node:fs';
 
 const districts = [
   ['gangtok', 24], ['mangan', 27], ['namchi', 30],
-  ['gyalshing', 9], ['pakyong', 18], ['soreng', 15],
+  ['gyalshing', 22], ['pakyong', 18], ['soreng', 15],
 ];
 const routes = ['/', '/about', '/rooms', '/explore', '/contact', '/live-conditions', ...districts.map(([slug]) => `/explore/${slug}`), '/rooms/king-large', '/rooms/king', '/rooms/queen', '/rooms/standard'];
 const errors = [];
