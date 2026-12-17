@@ -6,11 +6,10 @@ const MIN_ZOOM = 0.5;
 const MAX_ZOOM = 3;
 const ZOOM_STEP = 0.25;
 
-/* Image carousel with adaptive uncropped framing and full-screen zoom lightbox. */
+/* Image carousel with fixed 4/3 framing, uncropped images, and full-screen zoom lightbox. */
 export default function Carousel({ images, className = "", index, onChange }) {
   const n = images.length;
   const [inner, setInner] = useState(0);
-  const [ratios, setRatios] = useState({});
   const [open, setOpen] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [pan, setPan] = useState({ x: 0, y: 0 });
@@ -63,23 +62,6 @@ export default function Carousel({ images, className = "", index, onChange }) {
       removeEventListener("keydown", onKey);
     };
   }, [open, i, zoom]); // eslint-disable-line react-hooks/exhaustive-deps
-
-  const ratio = ratios[i];
-  // Match the active photo's exact aspect ratio so portrait and landscape rooms never crop or show sidebars
-  const frameStyle = ratio
-    ? {
-      aspectRatio: String(ratio),
-      width: `min(100%, calc(74vh * ${ratio}), ${Math.round(620 * ratio)}px)`,
-      marginInline: "auto",
-    }
-    : undefined;
-
-  const recordRatio = (k, img) => {
-    if (!img.naturalWidth || !img.naturalHeight) return;
-    const r = img.naturalWidth / img.naturalHeight;
-    setRatios(prev => (prev[k] === r ? prev : { ...prev, [k]: r }));
-  };
-
   const lightbox = open
     ? createPortal(
       <div
@@ -191,7 +173,6 @@ export default function Carousel({ images, className = "", index, onChange }) {
     <>
       <div
         className={`carousel ${className}`}
-        style={frameStyle}
         onTouchStart={e => { x0.current = e.touches[0].clientX; }}
         onTouchEnd={e => {
           if (x0.current === null) return;
@@ -205,7 +186,7 @@ export default function Carousel({ images, className = "", index, onChange }) {
             <div className="c-slide" key={k}>
               {k === i && <>
                 <img className="c-ambient" loading="lazy" decoding="async" src={im.src} alt="" aria-hidden="true" />
-                <img className="c-img" loading="eager" decoding="async" src={im.src} alt={im.alt} onLoad={e => recordRatio(k, e.currentTarget)} onClick={openViewer} />
+                <img className="c-img" loading="eager" decoding="async" src={im.src} alt={im.alt} onClick={openViewer} />
               </>}
             </div>
           ))}
