@@ -195,7 +195,7 @@ function DistrictPage({ d }) {
       <section className="section tight">
         <div className="container">
           <div className="cta-band reveal">
-            <img loading="lazy" src="/hotel/facade/IMG_6882.webp" alt="" />
+            <img {...imageSet("/hotel/facade/IMG_6882.webp")} loading="lazy" decoding="async" sizes="100vw" alt="" />
             <div className="row">
               <div><span className="eyebrow" style={{ color: "var(--gold-l)" }}>Start from M.G. Marg</span><h2>Make Gangtok your base camp.</h2><p>Our travel desk plans permits, cabs and day trips across all six districts.</p></div>
               <div className="actions"><BookLink className="btn btn-gold">Book Your Stay</BookLink><Link className="btn btn-light" to="/contact">Plan a Trip</Link></div>

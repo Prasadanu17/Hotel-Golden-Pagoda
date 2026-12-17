@@ -8,7 +8,7 @@ const SLIDES = [
   { src: "/hotel/facade/IMG_6882.webp", sm: "/hotel/facade/IMG_6882-sm.webp", w: 1440, h: 1080, alt: "Hotel Golden Pagoda on the M.G. Marg promenade, Gangtok", priority: true },
   { src: "/hotel/king-large/IMG_4827.webp", sm: "/hotel/king-large/IMG_4827-sm.webp", w: 1440, h: 1080, alt: "King Large guest room at Hotel Golden Pagoda" },
   { src: "/hotel/queen/IMG_7222.webp", sm: "/hotel/queen/IMG_7222-sm.webp", w: 1440, h: 1080, alt: "Queen guest room overlooking Gangtok hills" },
-  { src: "/northSikkimPhoto/Kala-Patthar.webp", sm: "/northSikkimPhoto/Kala-Patthar-sm.webp", w: 1200, h: 841, alt: "Snow-capped Himalayan peaks above the clouds in Sikkim" },
+  { src: "/mangan/Kala-Patthar.webp", sm: "/mangan/Kala-Patthar-sm.webp", w: 1200, h: 841, alt: "Snow-capped Himalayan peaks above the clouds in Sikkim" },
 ];
 
 export default function Hero() {
@@ -39,7 +39,6 @@ export default function Hero() {
           <div key={n} className={`hero-slide${n === i ? " active" : ""}`}>
             <img
               {...imageSet(s.src)}
-              srcSet={s.sm ? `${s.sm} 400w, ${s.src} 1200w` : imageSet(s.src).srcSet}
               sizes="100vw"
               width={s.w}
               height={s.h}

@@ -35,7 +35,7 @@ function Room({ r }) {
         <div className="container room-detail">
           <div>
             <Carousel className="gallery-main" index={idx} onChange={setIdx}
-              images={r.photos.map((p, k) => ({ src: P(p, 800, 600), alt: `${r.name} — high resolution photo ${k + 1}` }))} />
+              images={r.photos.map((p, k) => ({ ...imageSet(p), alt: `${r.name} — high resolution photo ${k + 1}` }))} />
             <div className="thumbs" style={{ gridTemplateColumns: `repeat(${r.photos.length}, 1fr)` }}>
               {r.photos.map((p, k) => (
                 <button key={k} className={k === idx ? "active" : ""} aria-label={`Show photo ${k + 1}`} onClick={() => setIdx(k)}>

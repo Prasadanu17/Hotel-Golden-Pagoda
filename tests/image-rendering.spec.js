@@ -3,7 +3,7 @@ import fs from 'node:fs';
 
 const districts = [
   ['gangtok', 24], ['mangan', 27], ['namchi', 30],
-  ['gyalshing', 22], ['pakyong', 18], ['soreng', 15],
+  ['geyzing', 24], ['pakyong', 15], ['soreng', 15],
 ];
 const routes = ['/', '/about', '/rooms', '/explore', '/contact', '/live-conditions', ...districts.map(([slug]) => `/explore/${slug}`), '/rooms/king-large', '/rooms/king', '/rooms/queen', '/rooms/standard'];
 const errors = [];
@@ -50,7 +50,7 @@ for (const route of routes) {
     if (route === '/') {
       const cardLinks = page.locator('.dest');
       await expect(cardLinks).toHaveCount(6);
-      const expectedLinks = ['/explore/gangtok','/explore/mangan','/explore/namchi','/explore/gyalshing','/explore/pakyong','/explore/soreng'];
+      const expectedLinks = ['/explore/gangtok','/explore/mangan','/explore/namchi','/explore/geyzing','/explore/pakyong','/explore/soreng'];
       for (let i = 0; i < 6; i++) {
         await expect(cardLinks.nth(i)).toHaveAttribute('href', expectedLinks[i]);
         await expect.poll(() => cardLinks.nth(i).locator('img').evaluate(el => el.naturalWidth)).toBeGreaterThan(0);

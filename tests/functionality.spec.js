@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-const sixDistricts = ['/explore/gangtok','/explore/mangan','/explore/namchi','/explore/gyalshing','/explore/pakyong','/explore/soreng'];
+const sixDistricts = ['/explore/gangtok','/explore/mangan','/explore/namchi','/explore/geyzing','/explore/pakyong','/explore/soreng'];
 
 test('navigation and district links work on desktop and mobile', async ({ page }) => {
   await page.addInitScript(() => { window.open = (url) => { window.__openedUrl = url; }; });

@@ -10,6 +10,7 @@ const ZOOM_STEP = 0.25;
 export default function Carousel({ images, className = "", index, onChange }) {
   const n = images.length;
   const [inner, setInner] = useState(0);
+  const [portrait, setPortrait] = useState({});
   const [open, setOpen] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [pan, setPan] = useState({ x: 0, y: 0 });
@@ -182,14 +183,34 @@ export default function Carousel({ images, className = "", index, onChange }) {
         }}
       >
         <div className="track" style={{ transform: `translateX(-${i * 100}%)` }}>
-          {images.map((im, k) => (
-            <div className="c-slide" key={k}>
-              {k === i && <>
-                <img className="c-ambient" loading="lazy" decoding="async" src={im.src} alt="" aria-hidden="true" />
-                <img className="c-img" loading="eager" decoding="async" src={im.src} alt={im.alt} onClick={openViewer} />
-              </>}
-            </div>
-          ))}
+          {images.map((im, k) => {
+            const isContain = k > 0 && portrait[k];
+            return (
+              <div className="c-slide" key={k}>
+                {k === i && <>
+                  {isContain && <img className="c-ambient" loading="lazy" decoding="async" src={im.src} alt="" aria-hidden="true" />}
+                  <img
+                    className="c-img"
+                    loading={k === 0 ? "eager" : "lazy"}
+                    decoding="async"
+                    src={im.src}
+                    srcSet={im.srcSet}
+                    sizes="(max-width: 900px) 94vw, 680px"
+                    alt={im.alt}
+                    style={{
+                      objectFit: isContain ? "contain" : "cover",
+                      objectPosition: !isContain && portrait[k] ? "center 55%" : "center",
+                    }}
+                    onLoad={e => {
+                      const el = e.currentTarget;
+                      if (el.naturalHeight > el.naturalWidth) setPortrait(p => (p[k] ? p : { ...p, [k]: true }));
+                    }}
+                    onClick={openViewer}
+                  />
+                </>}
+              </div>
+            );
+          })}
         </div>
         <button
           type="button"

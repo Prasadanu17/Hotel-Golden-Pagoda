@@ -36,7 +36,6 @@ export default function DiningFeature() {
               loading={n === 0 ? "lazy" : "eager"}
               decoding="async"
               {...imageSet(s.src)}
-              srcSet={s.sm ? `${s.sm} 800w, ${s.src} 1440w` : imageSet(s.src).srcSet}
               sizes="100vw"
               alt={s.alt}
             />

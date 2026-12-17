@@ -213,7 +213,7 @@ export default function LiveConditions() {
   return (
     <main id="main">
       <PageHero
-        img="/northSikkimPhoto/Kala-Patthar.webp"
+        img="/mangan/Kala-Patthar.webp"
         alt="Snow-capped Himalayan peaks above the clouds in Sikkim"
         style={{ minHeight: "clamp(400px,58vh,560px)" }}
         crumbs={[{ label: "Live Conditions" }]}

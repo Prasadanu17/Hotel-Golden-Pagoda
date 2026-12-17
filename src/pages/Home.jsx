@@ -10,7 +10,7 @@ import { RoomCards, DistrictCards } from "../components/Cards";
 import { config as C, imageSet } from "../data/data";
 import usePageMeta from "../hooks/usePageMeta";
 
-const OG_IMAGE = "/hotel/facade/IMG_6882-1200.webp";
+const OG_IMAGE = "/hotel/facade/IMG_6882-1920.webp";
 
 const JSON_LD = {
   "@context": "https://schema.org",
@@ -64,7 +64,7 @@ export default function Home() {
         <div className="container split">
           <div className="collage reveal">
             <div className="media main"><img {...imageSet("/hotel/king/IMG_7059.webp")} loading="lazy" decoding="async" sizes="(max-width: 600px) 85vw, 480px" alt="King guest room at Hotel Golden Pagoda" /></div>
-            <div className="media sub"><img {...imageSet("/eastSikkimPhoto/mg-marg.webp")} loading="lazy" decoding="async" sizes="(max-width: 600px) 48vw, 280px" alt="M.G. Marg pedestrian promenade in Gangtok" /></div>
+            <div className="media sub"><img {...imageSet("/gangtok/mg-marg.webp")} loading="lazy" decoding="async" sizes="(max-width: 600px) 48vw, 280px" alt="M.G. Marg pedestrian promenade in Gangtok" /></div>
             <BadgeCircle text="ON M.G. MARG · GANGTOK · SIKKIM ·" />
           </div>
           <div className="reveal d2">
@@ -116,7 +116,10 @@ export default function Home() {
         <div className="container">
           <div className="sec-head split">
             <div><span className="eyebrow">Explore Sikkim</span><h2>Six districts.<br /><em className="accent">Endless stories.</em></h2></div>
-            <p className="lead">Monasteries, glacial lakes, tea gardens and the Old Silk Route — our guide to every corner of Sikkim begins at your hotel door.</p>
+            <div style={{ display: "flex", flexDirection: "column" }}>
+              <Link className="btn btn-ghost" to="/explore" style={{ marginBottom: 18, alignSelf: "flex-end" }}>Explore Sikkim <ArrowFlat /></Link>
+              <p className="lead">Monasteries, glacial lakes, tea gardens and the Old Silk Route — our guide to every corner of Sikkim begins at your hotel door.</p>
+            </div>
           </div>
           <DistrictCards />
           <div className="center" style={{ marginTop: 50 }}><Link className="btn" to="/explore">Open the Sikkim Guide <ArrowFlat /></Link></div>
@@ -143,7 +146,7 @@ export default function Home() {
       <section className="section tight">
         <div className="container">
           <div className="cta-band reveal">
-            <img {...imageSet("/eastSikkimPhoto/nathula-pass.webp")} loading="lazy" decoding="async" alt="" />
+            <img {...imageSet("/gangtok/nathula-pass.webp")} loading="lazy" decoding="async" alt="" />
             <div className="row">
               <div>
                 <span className="eyebrow" style={{ color: "var(--gold-l)" }}>Plan with confidence</span>

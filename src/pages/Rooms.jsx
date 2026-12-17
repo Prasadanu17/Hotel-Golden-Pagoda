@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { P, rooms } from "../data/data";
+import { imageSet, rooms } from "../data/data";
 import PageHero from "../components/PageHero";
 import Carousel from "../components/Carousel";
 import Icon from "../components/Icon";
@@ -9,7 +9,7 @@ import usePageMeta from "../hooks/usePageMeta";
 function RoomShowcase({ r, i }) {
   return (
     <article className={`room-show ${i % 2 ? "rev" : ""}`} id={r.slug}>
-      <Carousel className="reveal" images={r.photos.map((p, k) => ({ src: P(p, 800, 600), alt: `${r.name} photo ${k + 1}` }))} />
+      <Carousel className="reveal" images={r.photos.map((p, k) => ({ ...imageSet(p), alt: `${r.name} photo ${k + 1}` }))} />
       <div className="reveal d1">
         <span className="num">0{i + 1}</span>
         <span className="eyebrow">{r.tag}</span>
@@ -72,7 +72,7 @@ export default function Rooms() {
       <section className="section tight">
         <div className="container">
           <div className="cta-band reveal">
-            <img loading="lazy" src="/hotel/queen/IMG_7029.webp" alt="" />
+            <img {...imageSet("/hotel/queen/IMG_7029.webp")} loading="lazy" decoding="async" sizes="100vw" alt="" />
             <div className="row">
               <div><span className="eyebrow" style={{ color: "var(--gold-l)" }}>Group or long stay?</span><h2>Let us tailor your stay.</h2><p>Families, groups, corporate stays and honeymoon packages — talk to our reservations team.</p></div>
               <div className="actions"><Link className="btn btn-gold" to="/contact">Send an Enquiry</Link></div>

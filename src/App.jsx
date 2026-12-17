@@ -3,11 +3,11 @@ import { Navigate, Route, Routes } from "react-router-dom";
 import Layout from "./components/Layout";
 import { BookingProvider } from "./components/Booking";
 import Home from "./pages/Home";
-import District from "./pages/District";
-import Explore from "./pages/Explore";
-import Rooms from "./pages/Rooms";
-import RoomDetail from "./pages/RoomDetail";
 
+const District = lazy(() => import("./pages/District"));
+const Explore = lazy(() => import("./pages/Explore"));
+const Rooms = lazy(() => import("./pages/Rooms"));
+const RoomDetail = lazy(() => import("./pages/RoomDetail"));
 const About = lazy(() => import("./pages/About"));
 const Contact = lazy(() => import("./pages/Contact"));
 const LiveConditions = lazy(() => import("./pages/LiveConditions"));
@@ -22,6 +22,7 @@ export default function App() {
           <Route path="rooms" element={<Rooms />} />
           <Route path="rooms/:slug" element={<RoomDetail />} />
           <Route path="explore" element={<Explore />} />
+          <Route path="explore/gyalshing" element={<Navigate to="/explore/geyzing" replace />} />
           <Route path="explore/:slug" element={<District />} />
           <Route path="contact" element={<Contact />} />
           <Route path="live-conditions" element={<LiveConditions />} />

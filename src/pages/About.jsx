@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { config as C } from "../data/data";
+import { config as C, imageSet } from "../data/data";
 import PageHero from "../components/PageHero";
 import BadgeCircle from "../components/BadgeCircle";
 import Icon from "../components/Icon";
@@ -97,8 +97,8 @@ export default function About() {
             </div>
           </div>
           <div className="collage reveal d2">
-            <div className="media main"><img loading="lazy" src="/hotel/facade/IMG_6863.webp" alt="Hotel Golden Pagoda facade on M.G. Marg, Gangtok" /></div>
-            <div className="media sub"><img loading="lazy" src="/hotel/king/IMG_7078.webp" alt="Sunlit seating corner and tea station in a King room" /></div>
+            <div className="media main"><img {...imageSet("/hotel/facade/IMG_6863.webp")} loading="lazy" decoding="async" sizes="(max-width: 768px) 92vw, 560px" alt="Hotel Golden Pagoda facade on M.G. Marg, Gangtok" /></div>
+            <div className="media sub"><img {...imageSet("/hotel/king/IMG_7078.webp")} loading="lazy" decoding="async" sizes="(max-width: 768px) 70vw, 320px" alt="Sunlit seating corner and tea station in a King room" /></div>
             <BadgeCircle text="FAMILY RUN · SIKKIMESE HOSPITALITY ·" />
           </div>
         </div>
@@ -140,7 +140,7 @@ export default function About() {
       <section className="section tight">
         <div className="container">
           <div className="cta-band reveal">
-            <img loading="lazy" src="/hotel/facade/IMG_6885.webp" alt="" />
+            <img {...imageSet("/hotel/facade/IMG_6866.webp")} loading="lazy" decoding="async" sizes="100vw" alt="" />
             <div className="row">
               <div><span className="eyebrow" style={{ color: "var(--gold-l)" }}>Your stay awaits</span><h2>Stay at the centre of it all.</h2><p>Book direct for our best available rates and a little extra Sikkimese warmth.</p></div>
               <div className="actions"><BookLink className="btn btn-gold">Book Now</BookLink><Link className="btn btn-light" to="/rooms">View Rooms</Link></div>

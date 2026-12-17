@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { P, districts, places, festivals, distOf } from "../data/data";
+import { P, imageSet, districts, places, festivals, distOf } from "../data/data";
 import PageHero from "../components/PageHero";
 import SectionNav from "../components/SectionNav";
 import Icon, { ArrowFlat } from "../components/Icon";
@@ -172,8 +172,8 @@ export default function Explore() {
   return (
     <main id="main">
       <PageHero
-        img="/westSikkimPhoto/Base-Camp.webp"
-        alt="Prayer flags against snow-capped peaks in Sikkim"
+        img="/namchi/ravangla-buddha-park.webp"
+        alt="Himalayan peaks and Buddha Park in Ravangla, Sikkim"
         crumbs={[{ label: "Explore Sikkim" }]}
         eyebrow="The Golden Pagoda Guide"
         lead="Six districts, one small Himalayan state — from sacred lakes at 5,000 m to tea gardens, orchid conservatories and Lepcha villages. Start your journey on M.G. Marg."
@@ -194,9 +194,10 @@ export default function Explore() {
 
       <section className="section" id="districts" style={{ scrollMarginTop: 136 }}>
         <div className="container">
-          <div className="sec-head split">
-            <div><span className="eyebrow">All 6 Districts</span><h2>Choose your <em className="accent">corner of Sikkim.</em></h2></div>
-            <p className="lead">Each district has its own landscapes, people and festivals. Tap a district card or read the full district-wise breakdown below for distances, seasons, routes and permits.</p>
+          <div className="sec-head center">
+            <span className="eyebrow">All 6 Districts</span>
+            <h2>Choose your <em className="accent">corner of Sikkim.</em></h2>
+            <p className="lead" style={{ maxWidth: "none" }}>Each district has its own landscapes, people and festivals. Tap a district card or read the full district-wise breakdown below for distances, seasons, routes and permits.</p>
           </div>
           <DistrictCards />
 
@@ -313,7 +314,7 @@ export default function Explore() {
             ))}
           </div>
           <div className="split" style={{ marginTop: 80 }}>
-            <div className="media reveal" style={{ aspectRatio: "16/11", borderRadius: "var(--r-l)" }}><img loading="lazy" src="/hotel/queen/IMG_7222.webp" alt="Sunny guest room overlooking Gangtok at Hotel Golden Pagoda" /></div>
+            <div className="media reveal" style={{ aspectRatio: "16/11", borderRadius: "var(--r-l)" }}><img {...imageSet("/hotel/queen/IMG_7222.webp")} loading="lazy" decoding="async" sizes="(max-width: 768px) 92vw, 560px" alt="Sunny guest room overlooking Gangtok at Hotel Golden Pagoda" /></div>
             <div className="reveal d2">
               <span className="eyebrow">Where to stay</span>
               <h3 style={{ fontSize: "clamp(1.8rem,3vw,2.4rem)" }}>Base yourself in Gangtok, branch out from there.</h3>

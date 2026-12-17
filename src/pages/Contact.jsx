@@ -106,7 +106,7 @@ export default function Contact() {
   return (
     <main id="main">
       <PageHero
-        img="/hotel/facade/IMG_6885.webp"
+        img="/hotel/facade/IMG_6866.webp"
         alt="Hotel Golden Pagoda on M.G. Marg, Gangtok"
         containerStyle={{ paddingBottom: 130 }}
         crumbs={[{ label: "Contact Us" }]}

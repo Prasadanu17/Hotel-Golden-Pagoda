@@ -18,6 +18,8 @@ const NAV = [
 const prefetched = new Set();
 const ROUTE_PREFETCH = {
   "/about": () => import("../pages/About"),
+  "/rooms": () => import("../pages/Rooms"),
+  "/explore": () => import("../pages/Explore"),
   "/contact": () => import("../pages/Contact"),
   "/live-conditions": () => import("../pages/LiveConditions"),
 };
@@ -66,9 +68,14 @@ function useRevealOnScroll(dep) {
       if (!e.isIntersecting) return;
       e.target.classList.add("in");
       io.unobserve(e.target);
-    }), { threshold: .12, rootMargin: "0px 0px -40px 0px" });
-    document.querySelectorAll(".reveal:not(.in)").forEach(el => io.observe(el));
-    return () => io.disconnect();
+    }), { threshold: .08, rootMargin: "0px 0px -20px 0px" });
+    const observeAll = () => {
+      document.querySelectorAll(".reveal:not(.in)").forEach(el => io.observe(el));
+    };
+    observeAll();
+    const mo = new MutationObserver(observeAll);
+    mo.observe(document.body, { childList: true, subtree: true });
+    return () => { io.disconnect(); mo.disconnect(); };
   }, [dep]);
 }
 
