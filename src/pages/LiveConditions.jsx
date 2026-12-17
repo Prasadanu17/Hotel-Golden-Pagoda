@@ -239,7 +239,7 @@ export default function LiveConditions() {
           </div>
           <div className="wx-grid">{state === "ok" && data.map((d, i) => <WeatherCard key={L[i].name} l={L[i]} d={d} />)}</div>
           {state === "ok" && data?.[0]?.daily && <FiveDayOutlook dl={data[0].daily} />}
-          <p style={{ fontSize: ".8rem", color: "var(--muted)", marginTop: 18 }}>Forecast data: Open-Meteo (national weather-model blend). For official warnings always refer to the <a href="https://mausam.imd.gov.in/gangtok/" target="_blank" rel="noopener noreferrer" style={{ color: "var(--maroon)" }}>IMD Meteorological Centre, Gangtok</a>.</p>
+          <p style={{ fontSize: ".8rem", color: "var(--muted)", marginTop: 18 }}>Forecast data: Open-Meteo (national weather-model blend). For official warnings always refer to the <a href="https://mausam.imd.gov.in/gangtok/" target="_blank" rel="noopener noreferrer" style={{ color: "var(--maroon)", textDecoration: "underline", textUnderlineOffset: "3px" }}>IMD Meteorological Centre, Gangtok</a>.</p>
         </div>
       </section>
 

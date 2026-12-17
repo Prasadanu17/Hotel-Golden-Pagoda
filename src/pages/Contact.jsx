@@ -79,7 +79,7 @@ function Policies() {
           <h3>Sharing &amp; security</h3>
           <p>We do not sell your personal data. We share it only with service providers who help us operate (such as our booking engine) or where required by law. This website is served over an encrypted HTTPS (SSL/TLS) connection.</p>
           <h3>Your rights</h3>
-          <p>You may ask us to access, correct or delete your personal information at any time by writing to <a href={`mailto:${C.email}`} style={{ color: "var(--maroon)" }}>{C.email}</a>.</p>
+          <p>You may ask us to access, correct or delete your personal information at any time by writing to <a href={`mailto:${C.email}`} style={{ color: "var(--maroon)", textDecoration: "underline", textUnderlineOffset: "3px" }}>{C.email}</a>.</p>
         </div>
         <div className={`legal tab-panel${tab === "terms" ? " active" : ""}`} id="terms">
           <h3>Terms &amp; Conditions</h3>

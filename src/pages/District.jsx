@@ -99,7 +99,7 @@ function DistrictPage({ d }) {
           </div>
           <div className="places" key={cat}>
             {shown.map((p, i) => (
-              <article className="place" style={{ animationDelay: `${Math.min(i, 8) * 40}ms` }} key={p.name}>
+              <article className="place" style={{ animationDelay: `${Math.min(i, 8) * 40}ms`, ...(i >= 6 ? { contentVisibility: "auto", containIntrinsicSize: "360px 420px" } : {}) }} key={p.name}>
                 <div className="media zoom">
                   <div className="cats">{p.cats.slice(0, 2).map(c => <span key={c}>{c}</span>)}</div>
                   <img {...imageSet(p.photo)} loading="lazy" decoding="async" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 30vw" alt={`${p.name}, ${d.name}, Sikkim`} />

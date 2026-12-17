@@ -25,7 +25,7 @@ function Room({ r }) {
   return (
     <main id="main">
       <PageHero
-        img={P(r.photos[0], 2000)} alt={r.name}
+        img={r.photos[0]} alt={r.name}
         style={{ minHeight: "clamp(400px,58vh,560px)" }}
         crumbs={[{ to: "/rooms", label: "Rooms" }, { label: r.name }]}
         eyebrow={r.tag}

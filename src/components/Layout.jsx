@@ -150,6 +150,7 @@ export default function Layout() {
                 to={n.to}
                 onMouseEnter={() => prefetchRoute(n.to)}
                 onFocus={() => prefetchRoute(n.to)}
+                onTouchStart={() => prefetchRoute(n.to)}
               >
                 {n.live && <i className="live-dot" />}{n.t}
               </Link>
@@ -167,7 +168,7 @@ export default function Layout() {
 
       <div className="drawer" ref={drawerRef}>
         {NAV.map((n, i) => (
-          <Link key={n.k} className="d-link" style={{ transitionDelay: `${.15 + i * .06}s` }} to={n.to}>
+          <Link key={n.k} className="d-link" style={{ transitionDelay: `${.15 + i * .06}s` }} to={n.to} onTouchStart={() => prefetchRoute(n.to)} onFocus={() => prefetchRoute(n.to)}>
             <small>0{i + 1}</small>{n.t}
           </Link>
         ))}

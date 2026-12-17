@@ -32,5 +32,14 @@ export default defineConfig({
       add(publicRoot);
     },
   }],
-  build: { copyPublicDir: false },
+  build: {
+    copyPublicDir: false,
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          "react-vendor": ["react", "react-dom", "react-router-dom"],
+        },
+      },
+    },
+  },
 });
