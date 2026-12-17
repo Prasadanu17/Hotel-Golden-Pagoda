@@ -51,8 +51,8 @@ export default function Hero() {
         );
       })}
       <div className="container hero-content">
-        <span className="eyebrow">Welcome to Gangtok · Sikkim</span>
-        <h1>Wake up on <em>M.G. Marg</em>,<br />beneath the Himalaya.</h1>
+        <span className="eyebrow">Welcome to Gangtok, Sikkim</span>
+        <h1><span className="hero-line">Wake up on <em>M.G. Marg</em>,</span><br />with the Himalayas.</h1>
         <p className="lead">A warm Sikkimese welcome at the very heart of Gangtok — where mountain mornings, monastery bells and the city's favourite promenade are just outside your door.</p>
         <div className="hero-actions">
           <BookLink className="btn btn-gold">Book Now <ArrowFlat /></BookLink>
