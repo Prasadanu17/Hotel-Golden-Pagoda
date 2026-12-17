@@ -6,7 +6,7 @@ import Icon, { ArrowFlat } from "../components/Icon";
 import Count from "../components/Count";
 import Testimonials from "../components/Testimonials";
 import { BookingBar, BookLink } from "../components/Booking";
-import { RoomCards, DistrictCards } from "../components/Cards";
+import { RoomSlider, DistrictCards } from "../components/Cards";
 import { config as C, imageSet } from "../data/data";
 import usePageMeta from "../hooks/usePageMeta";
 
@@ -104,7 +104,7 @@ export default function Home() {
             <div><span className="eyebrow">Rooms &amp; Suites</span><h2>Rest well, <em className="accent">wake inspired.</em></h2></div>
             <Link className="btn btn-ghost" to="/rooms">View All Rooms</Link>
           </div>
-          <div className="grid g2"><RoomCards /></div>
+          <RoomSlider />
         </div>
       </section>
 
@@ -133,12 +133,6 @@ export default function Home() {
           <h2 style={{ marginBottom: 50 }}>Words from our guests</h2>
           {/* Placeholder reviews: replace with genuine guest reviews supplied by the hotel (src/data/data.js) */}
           <Testimonials />
-          {/* Placeholder ratings: update with the hotel's current published scores */}
-          <div className="rating-row">
-            <div><Count end={4.6} suffix="/5" /><span>Google Reviews</span></div>
-            <div><Count end={4.5} suffix="/5" /><span>Tripadvisor</span></div>
-            <div><Count end={8.7} suffix="/10" /><span>Booking.com</span></div>
-          </div>
         </div>
       </section>
 

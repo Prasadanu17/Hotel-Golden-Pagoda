@@ -47,11 +47,6 @@ export default function DiningFeature() {
           <span className="eyebrow">Rooftop Restaurant &amp; Bar</span>
           <h2>Dinner with a view of the <em style={{ color: "var(--gold-l)" }}>whole of Gangtok.</em></h2>
           <p>From steaming thukpa and hand-folded momos to tandoor classics and continental plates — paired with local brews and the city lights beneath you.</p>
-          <div className="hours">
-            <div><b>7 – 10:30 am</b><span>Breakfast</span></div>
-            <div><b>12 – 3 pm</b><span>Lunch</span></div>
-            <div><b>7 – 10:30 pm</b><span>Dinner &amp; Bar</span></div>
-          </div>
           <Link className="btn btn-gold" to="/contact">Reserve a Table</Link>
         </div>
       </div>

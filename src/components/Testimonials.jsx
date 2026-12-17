@@ -16,7 +16,6 @@ export default function Testimonials() {
         <div className="testi-track" style={{ transform: `translateX(-${i * 100}%)` }}>
           {T.map((t, k) => (
             <div className="testi" key={k}>
-              <div className="stars">{Array.from({ length: t.r }, (_, s) => <Icon key={s} name="star" />)}</div>
               <blockquote>“{t.q}”</blockquote>
               <div className="who"><div className="av">{t.s[0]}</div><div><b>{t.n}</b><span>{t.s}</span></div></div>
             </div>

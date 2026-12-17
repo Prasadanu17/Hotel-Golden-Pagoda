@@ -779,6 +779,18 @@ body.menu-open {
   color: var(--gold-l)
 }
 
+.hero-content .eyebrow::after {
+  content: "";
+  width: 34px;
+  height: 1px;
+  background: currentColor;
+  opacity: .6
+}
+
+.hero h1 .hero-line {
+  white-space: nowrap
+}
+
 .hero h1 {
   color: #fff;
   max-width: 900px;
@@ -1423,6 +1435,105 @@ img.broken {
   justify-content: space-between;
   align-items: center;
   gap: 10px
+}
+
+/* Rooms horizontal slider (Home) */
+.rooms-slider {
+  position: relative
+}
+
+.rooms-track {
+  display: flex;
+  gap: 28px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
+  scrollbar-width: none;
+  padding: 10px 4px 26px;
+  margin: -10px -4px -26px
+}
+
+.rooms-track::-webkit-scrollbar {
+  display: none
+}
+
+.rooms-track .room-card {
+  flex: 0 0 calc((100% - 28px) / 2.15);
+  scroll-snap-align: start
+}
+
+.rooms-slider .room-card.reveal {
+  opacity: 1;
+  transform: none;
+  transition: transform .5s var(--ease), box-shadow .5s
+}
+
+.rooms-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin-top: 30px
+}
+
+.rooms-arr {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background .25s, border-color .25s, color .25s, opacity .25s
+}
+
+.rooms-arr:hover:not(:disabled) {
+  background: var(--maroon);
+  border-color: var(--maroon);
+  color: #fff
+}
+
+.rooms-arr:disabled {
+  opacity: .35;
+  cursor: default
+}
+
+.rooms-arr svg {
+  width: 18px
+}
+
+.rooms-dots {
+  display: flex;
+  gap: 2px
+}
+
+.rooms-dots button {
+  width: 28px;
+  height: 28px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  display: grid;
+  place-items: center
+}
+
+.rooms-dots button::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 99px;
+  background: rgba(42, 28, 25, .24);
+  transition: width .4s, background .3s
+}
+
+.rooms-dots button.active::before {
+  width: 24px;
+  background: var(--maroon)
 }
 
 /* Room showcase (rooms page) */
@@ -4579,6 +4690,14 @@ mark {
     display: none
   }
 
+  .rooms-track {
+    gap: 20px
+  }
+
+  .rooms-track .room-card {
+    flex: 0 0 calc((100% - 20px) / 1.45)
+  }
+
   .split,
   .room-show,
   .spot {
@@ -4887,7 +5006,7 @@ mark {
   }
 
   .brand-name {
-    font-size: 1.15rem
+    font-size: clamp(1.25rem, 5.3vw, 1.42rem)
   }
 
   .brand-mark,
@@ -4897,7 +5016,14 @@ mark {
     border-radius: 9px
   }
 
-  body.has-hero .site-header:not(.scrolled) .brand-mark,
+  body.has-hero .site-header:not(.scrolled) .brand-mark {
+    background: transparent;
+    border-color: transparent;
+    box-shadow: none;
+    padding: 0;
+    overflow: visible
+  }
+
   body.menu-open .site-header .brand-mark {
     padding: 4px
   }
@@ -4978,8 +5104,41 @@ mark {
     padding: 10px 14px
   }
 
+  .hero-content .eyebrow {
+    font-size: .68rem;
+    letter-spacing: .16em;
+    gap: 8px;
+    white-space: nowrap
+  }
+
+  .hero-content .eyebrow::before,
+  .hero-content .eyebrow::after {
+    width: 20px;
+    flex: none
+  }
+
   .hero h1 {
-    font-size: 2.6rem
+    font-size: clamp(1.75rem, 8.5vw, 2.6rem)
+  }
+
+  .hero-actions {
+    flex-wrap: nowrap;
+    gap: 10px
+  }
+
+  .hero-actions .btn {
+    flex: 0 1 auto;
+    min-width: 0;
+    padding: 13px 16px;
+    font-size: .74rem;
+    letter-spacing: .1em;
+    gap: 7px
+  }
+
+  .hero-actions .btn svg {
+    width: 14px;
+    height: 14px;
+    flex: none
   }
 
   .page-hero::after {
@@ -5008,6 +5167,30 @@ mark {
 
   .spec {
     padding: 16px 8px
+  }
+
+  .rooms-track {
+    gap: 14px;
+    padding: 8px 2px 22px;
+    margin: -8px -2px -22px
+  }
+
+  .rooms-track .room-card {
+    flex: 0 0 85%
+  }
+
+  .rooms-track .room-card .body {
+    padding: 20px 18px 22px
+  }
+
+  .rooms-nav {
+    margin-top: 22px;
+    gap: 14px
+  }
+
+  .rooms-arr {
+    width: 42px;
+    height: 42px
   }
 
   .collage .badge-circle {
