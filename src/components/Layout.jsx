@@ -18,8 +18,6 @@ const NAV = [
 const prefetched = new Set();
 const ROUTE_PREFETCH = {
   "/about": () => import("../pages/About"),
-  "/rooms": () => import("../pages/Rooms"),
-  "/explore": () => import("../pages/Explore"),
   "/contact": () => import("../pages/Contact"),
   "/live-conditions": () => import("../pages/LiveConditions"),
 };

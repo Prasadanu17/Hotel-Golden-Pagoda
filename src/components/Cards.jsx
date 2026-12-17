@@ -35,7 +35,7 @@ export const DistrictCards = () => (
   <div className="dest-grid">
     {districts.map((d, i) => (
       <Link key={d.slug} className={`dest reveal d${(i % 2) + 1}`} to={`/explore/${d.slug}`}>
-        <img {...imageSet(P(d.photo))} loading="lazy" decoding="async" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 30vw" alt={`${d.name} district, ${d.region}`} />
+        <img {...imageSet(d.photo)} loading="lazy" decoding="async" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 30vw" alt={`${d.name} district, ${d.region}`} />
         <span className="arrow"><Icon name="arrow" /></span>
         <div className="in">
           <small>{d.region} · {d.distance}</small>

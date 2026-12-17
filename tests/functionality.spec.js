@@ -22,11 +22,11 @@ test('navigation and district links work on desktop and mobile', async ({ page }
   }
 });
 
-test('booking link calls the configured engine without opening an external page', async ({ page }) => {
-  await page.addInitScript(() => { window.open = (url) => { window.__openedUrl = url; }; });
+test('booking link redirects to the contact page', async ({ page }) => {
   await page.goto('/');
   await page.locator('.hero-actions .btn-gold').click();
-  await expect.poll(() => page.evaluate(() => window.__openedUrl || '')).toContain('live.ipms247.com/booking/book-rooms-hotelgoldenpagoda');
+  await expect(page).toHaveURL(/\/contact$/);
+  await expect(page.locator('main h1')).toBeVisible();
 });
 
 test('contact form rejects empty fields without sending an enquiry', async ({ page }) => {

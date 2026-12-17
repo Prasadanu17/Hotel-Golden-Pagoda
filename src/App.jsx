@@ -4,11 +4,11 @@ import Layout from "./components/Layout";
 import { BookingProvider } from "./components/Booking";
 import Home from "./pages/Home";
 import District from "./pages/District";
+import Explore from "./pages/Explore";
+import Rooms from "./pages/Rooms";
+import RoomDetail from "./pages/RoomDetail";
 
 const About = lazy(() => import("./pages/About"));
-const Rooms = lazy(() => import("./pages/Rooms"));
-const RoomDetail = lazy(() => import("./pages/RoomDetail"));
-const Explore = lazy(() => import("./pages/Explore"));
 const Contact = lazy(() => import("./pages/Contact"));
 const LiveConditions = lazy(() => import("./pages/LiveConditions"));
 

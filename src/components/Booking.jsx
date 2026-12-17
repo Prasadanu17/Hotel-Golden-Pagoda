@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import { config as C } from "../data/data";
 import Icon from "./Icon";
 
@@ -34,8 +35,7 @@ export function BookingProvider({ children }) {
 }
 
 export function BookLink({ children, ...props }) {
-  const { book } = useContext(BookingCtx);
-  return <a href="#" {...props} onClick={e => { e.preventDefault(); book(); }}>{children}</a>;
+  return <Link to="/contact" {...props}>{children}</Link>;
 }
 
 /* ---------- form state shared by the booking bar and the room "Reserve" box ---------- */

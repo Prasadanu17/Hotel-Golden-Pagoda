@@ -9,7 +9,7 @@ import usePageMeta from "../hooks/usePageMeta";
 function RoomShowcase({ r, i }) {
   return (
     <article className={`room-show ${i % 2 ? "rev" : ""}`} id={r.slug}>
-      <Carousel className="reveal" images={r.photos.map((p, k) => ({ src: P(p, 1200, 900), alt: `${r.name} photo ${k + 1}` }))} />
+      <Carousel className="reveal" images={r.photos.map((p, k) => ({ src: P(p, 800, 600), alt: `${r.name} photo ${k + 1}` }))} />
       <div className="reveal d1">
         <span className="num">0{i + 1}</span>
         <span className="eyebrow">{r.tag}</span>
