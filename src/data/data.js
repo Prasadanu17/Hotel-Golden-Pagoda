@@ -876,7 +876,7 @@ export const diningSlides = [
 
 /* ---- Helpers ---- */
 import { optimizedImageFiles } from "./optimizedImages.js";
-const imageAssetPaths = new Set(optimizedImageFiles);
+const imageAssetPaths = new Set(optimizedImageFiles.map(p => p.replaceAll("\\", "/")));
 const resolveImagePath = (value) => {
   if (typeof value !== "string" || !value.trim()) return null;
   if (Object.hasOwn(photos, value)) return photos[value];
@@ -915,7 +915,7 @@ export const imageSet = (value) => {
   const preferred = candidates.find(item => item.width >= 800) || candidates.at(-1);
   return {
     src: preferred.path,
-    srcSet: candidates.map(item => `${item.path} ${item.width}w`).join(", "),
+    srcSet: candidates.map(item => `${encodeURI(item.path)} ${item.width}w`).join(", "),
   };
 };
 export const distOf = slug => districts.find(d => d.slug === slug);
