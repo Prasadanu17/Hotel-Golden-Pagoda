@@ -214,10 +214,16 @@ function Footer() {
             <Link className="brand" to="/" aria-label="Hotel Golden Pagoda — Home"><Brand /></Link>
             <p style={{ maxWidth: 340 }}>A warm Sikkimese welcome in the heart of Gangtok — steps from M.G. Marg's cafés, monasteries and mountain views.</p>
             <div className="socials">
-              <a href={C.socials.instagram} aria-label="Instagram"><Icon name="insta" /></a>
-              <a href={C.socials.facebook} aria-label="Facebook"><Icon name="fb" /></a>
-              <a href={C.socials.tripadvisor} aria-label="Tripadvisor"><Icon name="ta" /></a>
-              <a href={C.socials.google} aria-label="Google reviews"><Icon name="g" /></a>
+              {[
+                [C.socials.instagram, "Instagram", "insta"],
+                [C.socials.facebook, "Facebook", "fb"],
+                [C.socials.tripadvisor, "Tripadvisor", "ta"],
+                [C.socials.google, "Google reviews", "g"],
+              ].map(([url, label, ic]) => (
+                url && url !== "#"
+                  ? <a key={ic} href={url} target="_blank" rel="noopener noreferrer" aria-label={label}><Icon name={ic} /></a>
+                  : <span key={ic} aria-label={label} title={`${label} — coming soon`} style={{ opacity: 0.7 }}><Icon name={ic} /></span>
+              ))}
             </div>
           </div>
           <div><h3>The Hotel</h3><ul>

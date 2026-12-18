@@ -157,6 +157,8 @@ export default function LiveConditions() {
     title: "Live Weather, Disaster Alerts & Road Conditions in Sikkim | Hotel Golden Pagoda",
     description: "Live weather forecasts for Gangtok, Tsomgo, Nathu La, Lachung and all 6 Sikkim districts, plus disaster alerts and road conditions from official sources.",
     path: "/live-conditions",
+    og: { image: "/mangan/Kala-Patthar-1200.webp" },
+    breadcrumbs: [{ name: "Home", path: "/" }, { name: "Live Conditions" }],
   });
 
   const [state, setState] = useState("loading"); // loading | ok | error

@@ -1,57 +1,12 @@
-import { useState } from "react";
 import { Link } from "react-router-dom";
-import { config as C, imageSet } from "../data/data";
+import { imageSet } from "../data/data";
 import PageHero from "../components/PageHero";
 import BadgeCircle from "../components/BadgeCircle";
 import Icon from "../components/Icon";
 import Count from "../components/Count";
 import { BookLink } from "../components/Booking";
+import { LocationSection } from "../components/LocationMap";
 import usePageMeta from "../hooks/usePageMeta";
-
-const SPOTS = [
-  { n: "Hotel Golden Pagoda", s: "Our home on M.G. Marg", km: "0", mode: "", q: C.mapQuery },
-  { n: "M.G. Marg Promenade", s: "Shopping · cafés · evening walks", km: "0 min", mode: "By walk", q: "MG Marg, Gangtok" },
-  { n: "Lal Bazaar", s: "Local market & handicrafts", km: "5 min", mode: "By walk", q: "Lal Bazaar, Gangtok" },
-  { n: "Ropeway (Deorali)", s: "Aerial views of Gangtok", km: "2 km", mode: "By taxi", q: "Gangtok Ropeway Deorali" },
-  { n: "Namgyal Institute of Tibetology", s: "Museum & library", km: "2.5 km", mode: "By taxi", q: "Namgyal Institute of Tibetology" },
-  { n: "Enchey Monastery", s: "200-year-old monastery", km: "3 km", mode: "By taxi", q: "Enchey Monastery Gangtok" },
-  { n: "Hanuman Tok", s: "Temple & viewpoint", km: "9 km", mode: "By taxi", q: "Hanuman Tok Gangtok" },
-  { n: "Tashi View Point", s: "Kangchenjunga sunrise", km: "8 km", mode: "By taxi", q: "Tashi View Point Gangtok" },
-  { n: "Rumtek Monastery", s: "Seat of the Karmapa", km: "24 km", mode: "By taxi", q: "Rumtek Monastery" },
-  { n: "Pakyong Airport", s: "Nearest airport", km: "30 km", mode: "By taxi", q: "Pakyong Airport" },
-  { n: "Bagdogra Airport", s: "Major airport", km: "124 km", mode: "By taxi", q: "Bagdogra Airport" },
-  { n: "NJP Railway Station", s: "Nearest railhead", km: "120 km", mode: "By taxi", q: "New Jalpaiguri Railway Station" },
-];
-
-const mapSrc = k => k === 0
-  ? `https://maps.google.com/maps?q=${encodeURIComponent(C.mapQuery)}&z=16&output=embed`
-  : `https://maps.google.com/maps?saddr=${encodeURIComponent(C.mapQuery)}&daddr=${encodeURIComponent(SPOTS[k].q + ", Sikkim")}&output=embed`;
-
-/* Interactive location map: pick a landmark to see the route from the hotel */
-function LocationMap() {
-  const [active, setActive] = useState(0);
-  return (
-    <div className="map-wrap reveal">
-      <div className="map-side">
-        <h3>Hotel Golden Pagoda</h3>
-        <p className="hint">M.G. Marg, Gangtok 737101 · Walk &amp; taxi distances</p>
-        <div className="map-list">
-          {SPOTS.map((s, k) => (
-            <button key={s.n} className={`place-btn ${k === active ? "active" : ""}`} onClick={() => setActive(k)}>
-              <span><b>{s.n}</b><small>{s.s}</small></span>
-              <span className="km">
-                {s.km === "0" ? "★" : <>{s.km}<small className="km-mode">{s.mode}</small></>}
-              </span>
-            </button>
-          ))}
-        </div>
-      </div>
-      <div className="map-frame">
-        <iframe title="Map showing Hotel Golden Pagoda on M.G. Marg, Gangtok" loading="lazy" referrerPolicy="no-referrer-when-downgrade" src={mapSrc(active)} />
-      </div>
-    </div>
-  );
-}
 
 const VALUES = [
   ["pin", "Prime location", "Right on the promenade — the most walkable address in Gangtok, close to the taxi stands and ropeway."],
@@ -71,6 +26,8 @@ export default function About() {
     title: "About Us | Hotel Golden Pagoda — Hotel on MG Marg, Gangtok",
     description: "Discover Hotel Golden Pagoda — a family-run hotel in a prime location on M.G. Marg, Gangtok. Explore our story and our interactive location map of nearby attractions.",
     path: "/about",
+    og: { image: "/hotel/facade/IMG_6854-1200.webp" },
+    breadcrumbs: [{ name: "Home", path: "/" }, { name: "About Us" }],
   });
   return (
     <main id="main">
@@ -88,8 +45,8 @@ export default function About() {
             <span className="eyebrow">Our Story</span>
             <h2>A golden welcome at the <em className="accent">heart of the city.</em></h2>
             <p className="lead">Hotel Golden Pagoda was born from a simple idea — that the best way to discover Gangtok is to live in the middle of it.</p>
-            <p>Set directly on M.G. Marg, Gangtok's elegant, pedestrian-only promenade, our hotel puts the city's cafés, bookshops, boutiques and evening buzz at your doorstep — while our rooms remain a quiet, comfortable retreat when the day is done.</p>
-            <p>Our name pays tribute to the pagoda-roofed monasteries that crown Sikkim's hills, and to the golden light that falls on Kangchenjunga at dawn. Our team — many of them born and raised in Sikkim — share that heritage with every guest: from the khada scarf welcome to insider tips on the best sunrise point.</p>
+            <p>Set directly on M.G. Marg, Gangtok's elegant, pedestrian-only promenade, our hotel puts the city's cafés, bookshops, boutiques and evening buzz at your doorstep — while our <Link to="/rooms" style={{ color: "var(--maroon)", textDecoration: "underline" }}>rooms and suites</Link> remain a quiet, comfortable retreat when the day is done.</p>
+            <p>Our name pays tribute to the pagoda-roofed monasteries that crown Sikkim's hills, and to the golden light that falls on Kangchenjunga at dawn. Our team — many of them born and raised in Sikkim — share that heritage with every guest: from the khada scarf welcome to insider tips in our <Link to="/explore" style={{ color: "var(--maroon)", textDecoration: "underline" }}>Explore Sikkim travel guide</Link>.</p>
             <div className="stats">
               <div className="stat"><b>0 m</b><span>from M.G. Marg</span></div>
               <div className="stat"><Count end={124} suffix=" km" /><span>from Bagdogra</span></div>
@@ -116,15 +73,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="section" id="location">
-        <div className="container">
-          <div className="sec-head split">
-            <div><span className="eyebrow">Interactive Location Map</span><h2>Everything is <em className="accent">close by.</em></h2></div>
-            <p className="lead">Tap a landmark to see the route from our hotel. Time estimates are on foot (by walk), and km distances are by taxi / road.</p>
-          </div>
-          <LocationMap />
-        </div>
-      </section>
+      <LocationSection id="location" />
 
       <section className="section bg-ink">
         <div className="container">

@@ -6,9 +6,9 @@ import { imageSet } from "../data/data";
 
 const SLIDES = [
   { src: "/hotel/facade/IMG_6882.webp", sm: "/hotel/facade/IMG_6882-sm.webp", w: 1440, h: 1080, alt: "Hotel Golden Pagoda on the M.G. Marg promenade, Gangtok", priority: true },
-  { src: "/hotel/king-large/IMG_4827.webp", sm: "/hotel/king-large/IMG_4827-sm.webp", w: 1440, h: 1080, alt: "King Large guest room at Hotel Golden Pagoda" },
-  { src: "/hotel/queen/IMG_7222.webp", sm: "/hotel/queen/IMG_7222-sm.webp", w: 1440, h: 1080, alt: "Queen guest room overlooking Gangtok hills" },
   { src: "/mangan/Kala-Patthar.webp", sm: "/mangan/Kala-Patthar-sm.webp", w: 1200, h: 841, alt: "Snow-capped Himalayan peaks above the clouds in Sikkim" },
+  { src: "/hotel/king-large/IMG_4827.webp", sm: "/hotel/king-large/IMG_4827-sm.webp", w: 1440, h: 1080, alt: "King Large guest room at Hotel Golden Pagoda" },
+  { src: "/hotel/king-large/IMG_4832.webp", sm: "/hotel/king-large/IMG_4832-400.webp", w: 1440, h: 1080, alt: "Sunlit King Large guest room at Hotel Golden Pagoda" },
 ];
 
 export default function Hero() {
@@ -43,7 +43,7 @@ export default function Hero() {
               width={s.w}
               height={s.h}
               alt={s.alt}
-              fetchPriority={s.priority ? "high" : undefined}
+              fetchpriority={s.priority ? "high" : undefined}
               loading={s.priority ? "eager" : "lazy"}
               decoding="async"
             />

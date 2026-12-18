@@ -5,6 +5,7 @@ import DiningFeature from "../components/DiningFeature";
 import Icon, { ArrowFlat } from "../components/Icon";
 import Count from "../components/Count";
 import Testimonials from "../components/Testimonials";
+import { LocationSection } from "../components/LocationMap";
 import { BookingBar, BookLink } from "../components/Booking";
 import { RoomSlider, DistrictCards } from "../components/Cards";
 import { config as C, imageSet } from "../data/data";
@@ -18,6 +19,7 @@ const JSON_LD = {
   name: "Hotel Golden Pagoda",
   description: "Boutique hotel located on M.G. Marg in the heart of Gangtok, Sikkim.",
   url: "https://www.hotelgoldenpagoda.com/",
+  image: "https://www.hotelgoldenpagoda.com/hotel/facade/IMG_6882-1920.webp",
   telephone: C.phone,
   email: C.email,
   address: { "@type": "PostalAddress", streetAddress: "M.G. Marg", addressLocality: "Gangtok", addressRegion: "Sikkim", postalCode: "737101", addressCountry: "IN" },
@@ -36,7 +38,14 @@ const AMENITIES = [
   ["desk", "Travel Desk", "Permits, taxis and sightseeing for Tsomgo, Nathu La & North Sikkim."],
   ["heater", "Heated Comfort", "Room heaters, thick duvets and hot water for cosy winter nights."],
   ["power", "Power Backup", "Uninterrupted power so your stay never skips a beat."],
-  ["laundry", "Laundry & Porter", "Same-day laundry and luggage help along the pedestrian promenade."],
+  ["laundry", "Laundry & Porter", "Laundry and luggage help along the pedestrian promenade."],
+];
+
+const WHY_MG_MARG = [
+  ["pin", "Prime location", "Right on the promenade — the most walkable address in Gangtok, close to the taxi stands and ropeway."],
+  ["leaf", "Clean & green", "M.G. Marg is a litter-free, spit-free and smoke-free zone — a calm, pedestrian-friendly place to stay."],
+  ["dining", "Food at your door", "From our rooftop to the cafés below, the city's best momos, thukpa and bakeries are minutes away."],
+  ["desk", "Local know-how", "Our travel desk handles permits, cabs and day trips to Tsomgo, Nathu La, Rumtek and the north."],
 ];
 
 export default function Home() {
@@ -82,8 +91,21 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ===== WHY M.G. MARG ===== */}
+      <section className="section bg-sand">
+        <div className="container">
+          <div className="sec-head center"><span className="eyebrow">Why M.G. Marg</span><h2>The perfect base for <em className="accent">every Gangtok story.</em></h2>
+            <p className="lead">M.G. Marg is more than a street — it's Gangtok's living room. Staying here means you never need a taxi for an evening out.</p></div>
+          <div className="grid g4">
+            {WHY_MG_MARG.map(([ic, h, p], i) => (
+              <div className={`value reveal d${i + 1}`} key={h}><div className="ic"><Icon name={ic} /></div><h3>{h}</h3><p>{p}</p></div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ===== AMENITIES ===== */}
-      <section className="section bg-sand" id="amenities">
+      <section className="section" id="amenities">
         <div className="container">
           <div className="sec-head split">
             <div><span className="eyebrow">Amenities</span><h2>Everything you need,<br /><em className="accent">nothing you don't.</em></h2></div>
@@ -125,6 +147,9 @@ export default function Home() {
           <div className="center" style={{ marginTop: 50 }}><Link className="btn" to="/explore">Open the Sikkim Guide <ArrowFlat /></Link></div>
         </div>
       </section>
+
+      {/* ===== LOCATION MAP ===== */}
+      <LocationSection className="section bg-sand" />
 
       {/* ===== TESTIMONIALS ===== */}
       <section className="section bg-ink">

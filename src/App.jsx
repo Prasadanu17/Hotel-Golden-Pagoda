@@ -11,6 +11,7 @@ const RoomDetail = lazy(() => import("./pages/RoomDetail"));
 const About = lazy(() => import("./pages/About"));
 const Contact = lazy(() => import("./pages/Contact"));
 const LiveConditions = lazy(() => import("./pages/LiveConditions"));
+const NotFound = lazy(() => import("./pages/NotFound"));
 
 export default function App() {
   return (
@@ -26,7 +27,7 @@ export default function App() {
           <Route path="explore/:slug" element={<District />} />
           <Route path="contact" element={<Contact />} />
           <Route path="live-conditions" element={<LiveConditions />} />
-          <Route path="*" element={<Navigate to="/" replace />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </BookingProvider>

@@ -102,6 +102,21 @@ export default function Contact() {
     title: "Contact Us | Hotel Golden Pagoda, MG Marg Gangtok",
     description: "Contact Hotel Golden Pagoda on M.G. Marg, Gangtok — address, phone, email, WhatsApp, map and enquiry form. Read our Privacy Policy and Terms.",
     path: "/contact",
+    og: { image: "/hotel/facade/IMG_6866-1200.webp" },
+    breadcrumbs: [{ name: "Home", path: "/" }, { name: "Contact Us" }],
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      name: "Contact Hotel Golden Pagoda",
+      url: "https://www.hotelgoldenpagoda.com/contact",
+      mainEntity: {
+        "@type": "Hotel",
+        name: C.name,
+        telephone: C.phone,
+        email: C.email,
+        address: { "@type": "PostalAddress", streetAddress: "M.G. Marg", addressLocality: "Gangtok", addressRegion: "Sikkim", postalCode: "737101", addressCountry: "IN" },
+      },
+    },
   });
   return (
     <main id="main">

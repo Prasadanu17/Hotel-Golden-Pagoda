@@ -43,6 +43,19 @@ export default function Rooms() {
     title: "Rooms & Suites | Hotel Golden Pagoda, MG Marg Gangtok",
     description: "Explore the King Large, King, Queen and Standard rooms at Hotel Golden Pagoda on M.G. Marg, Gangtok. Book direct for the best rates.",
     path: "/rooms",
+    og: { image: "/hotel/king-large/IMG_4832-1200.webp" },
+    breadcrumbs: [{ name: "Home", path: "/" }, { name: "Rooms & Suites" }],
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      name: "Rooms & Suites at Hotel Golden Pagoda",
+      itemListElement: rooms.map((rm, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        name: rm.name,
+        url: `https://www.hotelgoldenpagoda.com/rooms/${rm.slug}`,
+      })),
+    },
   });
   return (
     <main id="main">

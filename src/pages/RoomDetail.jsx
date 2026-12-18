@@ -21,6 +21,21 @@ function Room({ r }) {
     title: `${r.name} | Hotel Golden Pagoda, MG Marg Gangtok`,
     description: `${r.name} at Hotel Golden Pagoda on M.G. Marg, Gangtok — room size, facilities, amenities and high-resolution photos. Book direct for the best rate.`,
     path: `/rooms/${r.slug}`,
+    og: { image: imageSet(r.photos[0]).src },
+    breadcrumbs: [{ name: "Home", path: "/" }, { name: "Rooms", path: "/rooms" }, { name: r.name }],
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "HotelRoom",
+      name: r.name,
+      description: r.long,
+      url: `https://www.hotelgoldenpagoda.com/rooms/${r.slug}`,
+      bed: { "@type": "BedDetails", typeOfBed: r.bed },
+      amenityFeature: r.amenities.map(a => ({
+        "@type": "LocationFeatureSpecification",
+        name: amenityLabels[a],
+        value: true,
+      })),
+    },
   });
   return (
     <main id="main">

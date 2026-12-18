@@ -198,7 +198,7 @@ export const rooms = [
     tag: "Most Spacious",
     short: "Generously proportioned interiors with parquet floors, a lounge seating corner and wide curtained windows just above M.G. Marg.",
     long: "Our King Large Rooms offer the most floor space in the house — pairing warm parquet wood flooring and handcrafted detailing with a dedicated seating corner, coffee table, tea kettle station and modern glass-enclosed shower bathroom. Ideal for couples and families wanting extra room to relax after exploring Sikkim.",
-    size: "Spacious", bed: "King Bed", guests: "2 Adults + 1 Child", view: "City / Promenade",
+    size: "Spacious", bed: "King Bed", guests: "2 Adults + 1 Child", view: "MG Marg View",
     photos: [
       "/hotel/king-large/IMG_4827.webp",
       "/hotel/king-large/IMG_4832.webp",
@@ -216,7 +216,7 @@ export const rooms = [
     tag: "Most Booked",
     short: "Warm wooden wainscoting, a sunlit lattice-window armchair corner and a plush king bed for restful mountain nights.",
     long: "Designed around rich timber accents and soft natural light, our King Rooms feature a comfortable king bed, an inviting window-side lounge chair with coffee table, wardrobe storage and a crisp en-suite bathroom with hot-water geyser and glass shower enclosure.",
-    size: "Generous", bed: "King Bed", guests: "2 Adults + 1 Child", view: "City / Hills",
+    size: "Generous", bed: "King Bed", guests: "2 Adults + 1 Child", view: "MG Marg View",
     photos: [
       "/hotel/king/IMG_7059.webp",
       "/hotel/king/IMG_7078.webp",
@@ -234,7 +234,7 @@ export const rooms = [
     tag: "Bright & Airy",
     short: "Sun-filled corners with wooden ceiling beams, a cosy café-table nook and windows looking out over Gangtok's rooftops.",
     long: "Our Queen Rooms combine bright Himalayan daylight with warm timber beams and tailored furnishings. Enjoy morning tea at your window-side café table overlooking Gangtok's hillside architecture before stepping down to M.G. Marg.",
-    size: "Classic", bed: "Queen Bed", guests: "2 Adults", view: "Town / Rooftops",
+    size: "Classic", bed: "Queen Bed", guests: "2 Adults", view: "Kanchenjunga View",
     photos: [
       "/hotel/queen/IMG_7215.webp",
       "/hotel/queen/IMG_7029.webp",
@@ -251,7 +251,7 @@ export const rooms = [
     tag: "Cosy Stay",
     short: "Warm timber-paneled charm, bright morning sun and every essential comfort right at the heart of M.G. Marg.",
     long: "Compact, sunlit and thoughtfully laid out, our Standard Rooms are ideal for solo travellers and couples who spend their days out in Gangtok and Sikkim. Features warm timber-paneled walls, a window seating nook, dressing mirror and a fresh modern shower room.",
-    size: "Cosy", bed: "Double Bed", guests: "2 Adults", view: "City / Courtyard",
+    size: "Cosy", bed: "Double Bed", guests: "2 Adults", view: "Kanchenjunga View",
     photos: [
       "/hotel/standard/IMG_7180.webp",
       "/hotel/standard/IMG_7154.webp",

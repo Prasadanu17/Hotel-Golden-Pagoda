@@ -1404,9 +1404,9 @@ img.broken {
 
 .room-card .meta {
   display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
-  font-size: .82rem;
+  gap: clamp(8px, 1.5vw, 14px);
+  flex-wrap: nowrap;
+  font-size: clamp(.72rem, 1.1vw, .82rem);
   color: var(--muted);
   margin-bottom: 12px
 }
@@ -1414,11 +1414,13 @@ img.broken {
 .room-card .meta span {
   display: inline-flex;
   align-items: center;
-  gap: 6px
+  gap: 5px;
+  white-space: nowrap
 }
 
 .room-card .meta svg {
   width: 15px;
+  flex-shrink: 0;
   color: var(--gold)
 }
 
@@ -2818,6 +2820,10 @@ img.broken {
   height: 100%;
   border: 0;
   filter: sepia(.25) saturate(.9)
+}
+
+.map-inline-frame {
+  display: none
 }
 
 /* ---------- Room detail ---------- */
@@ -4653,7 +4659,46 @@ mark {
   }
 
   .map-frame {
-    min-height: 420px
+    display: none
+  }
+
+  .map-inline-frame {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 320px;
+    border-radius: var(--r);
+    overflow: hidden;
+    margin: 6px 0 10px;
+    border: 1px solid var(--line);
+    background: var(--beige);
+    touch-action: pan-x pan-y pinch-zoom
+  }
+
+  .map-inline-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+    touch-action: pan-x pan-y pinch-zoom
+  }
+
+  .map-open-btn {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    z-index: 2;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .95);
+    color: var(--maroon);
+    border: 1px solid var(--line);
+    font-size: .72rem;
+    font-weight: 600;
+    letter-spacing: .04em;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .12)
   }
 
   .map-side {

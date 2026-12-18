@@ -34,6 +34,15 @@ function DistrictPage({ d }) {
     title: `${d.name} District, ${d.region} — Complete Guide & Places to Visit | Hotel Golden Pagoda`,
     description: `Complete guide to ${d.name} district (${d.region}) from M.G. Marg, Gangtok: ${spots.length} attractions, road distances, best seasons, itineraries, permit rules and travel tips.`,
     path: `/explore/${d.slug}`,
+    og: { image: imageSet(d.hero || d.photo).src },
+    breadcrumbs: [{ name: "Home", path: "/" }, { name: "Explore Sikkim", path: "/explore" }, { name: d.name }],
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "TouristDestination",
+      name: `${d.name} District, Sikkim`,
+      description: d.intro,
+      url: `https://www.hotelgoldenpagoda.com/explore/${d.slug}`,
+    },
   });
 
   return (

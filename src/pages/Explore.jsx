@@ -166,8 +166,10 @@ const STAY_TICKS = [
 export default function Explore() {
   usePageMeta({
     title: "Explore Sikkim — Gangtok & 6 Districts Travel Guide | Hotel Golden Pagoda",
-    description: "A complete guide to Gangtok and Sikkim from M.G. Marg: 6 districts, 42 places to visit, best seasons, itineraries, festivals, permits, local food, transport and FAQs.",
+    description: `A complete guide to Gangtok and Sikkim from M.G. Marg: 6 districts, ${places.length} places to visit, best seasons, itineraries, festivals, permits, local food, transport and FAQs.`,
     path: "/explore",
+    og: { image: "/namchi/ravangla-buddha-park-1200.webp" },
+    breadcrumbs: [{ name: "Home", path: "/" }, { name: "Explore Sikkim" }],
   });
   return (
     <main id="main">

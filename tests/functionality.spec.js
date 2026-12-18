@@ -46,7 +46,7 @@ test('homepage hero slider changes the active photograph', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('.hero-slide.active img')).toHaveAttribute('alt', /Hotel Golden Pagoda/);
   await page.locator('.hero-dots button').nth(1).click();
-  await expect(page.locator('.hero-slide.active img')).toHaveAttribute('alt', /King Large guest room/);
+  await expect(page.locator('.hero-slide.active img')).toHaveAttribute('alt', /Snow-capped Himalayan peaks/);
   await expect.poll(() => page.locator('.hero-slide.active img').evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
 });
 
