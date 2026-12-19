@@ -88,6 +88,26 @@ function useImageFallback() {
   }, []);
 }
 
+/* true while the Home hero is still covering the viewport */
+function useOnHero(active) {
+  const [onHero, setOnHero] = useState(active);
+  useEffect(() => {
+    if (!active) { setOnHero(false); return; }
+    const update = () => {
+      const hero = document.querySelector(".hero");
+      setOnHero(!!hero && hero.getBoundingClientRect().bottom > 120);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, [active]);
+  return onHero;
+}
+
 export default function Layout() {
   const { pathname } = useLocation();
   const section = sectionOf(pathname);
@@ -96,6 +116,7 @@ export default function Layout() {
   const scrolled = useScrolled(40);
   const showTop = useScrolled(700);
   const showMobileBook = useScrolled(500);
+  const hideWa = useOnHero(section === "home");
 
   useRevealOnScroll(pathname);
   useImageFallback();
@@ -194,7 +215,7 @@ export default function Layout() {
 
       <div className="fab">
         <button className={`top${showTop ? " show" : ""}`} aria-label="Back to top" onClick={() => scrollTo({ top: 0, behavior: "smooth" })}><Icon name="up" /></button>
-        <a className="wa" href={`https://wa.me/${C.whatsapp}?text=${encodeURIComponent("Hello Hotel Golden Pagoda, I'd like to enquire about a stay.")}`} target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><Icon name="whatsapp" /></a>
+        <a className={`wa${hideWa ? " hide" : ""}`} href={`https://wa.me/${C.whatsapp}?text=${encodeURIComponent("Hello Hotel Golden Pagoda, I'd like to enquire about a stay.")}`} target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" aria-hidden={hideWa || undefined} tabIndex={hideWa ? -1 : undefined}><Icon name="whatsapp" /></a>
       </div>
 
       <div className={`mobile-book${showMobileBook ? " show" : ""}`}>

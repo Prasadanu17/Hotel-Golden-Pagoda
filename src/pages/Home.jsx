@@ -8,7 +8,7 @@ import Testimonials from "../components/Testimonials";
 import { LocationSection } from "../components/LocationMap";
 import { BookingBar, BookLink } from "../components/Booking";
 import { RoomSlider, DistrictCards } from "../components/Cards";
-import { config as C, imageSet } from "../data/data";
+import { config as C, imageSet, photos } from "../data/data";
 import usePageMeta from "../hooks/usePageMeta";
 
 const OG_IMAGE = "/hotel/facade/IMG_6882-1920.webp";
@@ -69,10 +69,10 @@ export default function Home() {
       </BookingBar>
 
       {/* ===== INTRO ===== */}
-      <section className="section">
+      <section className="section home-intro">
         <div className="container split">
           <div className="collage reveal">
-            <div className="media main"><img {...imageSet("/hotel/king/IMG_7059.webp")} loading="lazy" decoding="async" sizes="(max-width: 600px) 85vw, 480px" alt="King guest room at Hotel Golden Pagoda" /></div>
+            <div className="media main"><img {...imageSet(photos.hotelExterior)} loading="lazy" decoding="async" sizes="(max-width: 600px) 85vw, 480px" alt="Exterior facade of Hotel Golden Pagoda on M.G. Marg, Gangtok" /></div>
             <div className="media sub"><img {...imageSet("/gangtok/mg-marg.webp")} loading="lazy" decoding="async" sizes="(max-width: 600px) 48vw, 280px" alt="M.G. Marg pedestrian promenade in Gangtok" /></div>
             <BadgeCircle text="ON M.G. MARG · GANGTOK · SIKKIM ·" />
           </div>
@@ -84,7 +84,7 @@ export default function Home() {
             <div className="stats">
               <div className="stat"><b>On</b><span>M.G. Marg itself</span></div>
               <div className="stat"><Count end={4} /><span>room categories</span></div>
-              <div className="stat"><b>Dining</b><span>rooftop &amp; all-day</span></div>
+              <div className="stat"><b>Dining</b><span>rooftop &amp; view</span></div>
             </div>
             <p style={{ marginTop: 30 }}><Link className="link-arrow" to="/about">Discover our story <ArrowFlat /></Link></p>
           </div>
