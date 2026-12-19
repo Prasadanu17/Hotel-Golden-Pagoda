@@ -1064,6 +1064,24 @@ body.menu-open {
   color: var(--gold)
 }
 
+@media (min-width:861px) {
+  .booking-note {
+    gap: 44px;
+    margin-top: 72px;
+    font-size: .95rem
+  }
+
+  .booking-note span {
+    gap: 10px
+  }
+
+  .booking-note svg {
+    width: 18px;
+    height: 18px;
+    flex: none
+  }
+}
+
 .booking-error {
   color: var(--maroon);
   font-size: .85rem;
@@ -4779,7 +4797,42 @@ mark {
   }
 
   .hero + .booking {
-    margin-top: -292px
+    margin-top: -289px
+  }
+
+  .hero + .booking .booking-card {
+    box-shadow: 0 22px 44px -18px rgba(24, 6, 9, .45)
+  }
+
+  .booking-error:empty {
+    display: none
+  }
+
+  .booking-error:not(:empty) {
+    margin: 10px 0 0;
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: rgba(248, 243, 236, .95);
+    line-height: 1.35
+  }
+
+  .booking-note {
+    position: relative;
+    z-index: 1;
+    margin-top: 40px;
+    padding: 0;
+    gap: 12px 24px
+  }
+
+  .booking-note span {
+    gap: 9px;
+    line-height: 1.4
+  }
+
+  .booking-note svg {
+    width: 16px;
+    height: 16px;
+    flex: none
   }
 
   .booking-card {
@@ -4808,7 +4861,7 @@ mark {
     align-items: center;
     text-align: center;
     padding-top: calc(var(--header-h) + 20px);
-    padding-bottom: 304px
+    padding-bottom: 316px
   }
 
   .hero-actions {
@@ -5201,6 +5254,52 @@ mark {
 
   .b-field {
     padding: 10px 14px
+  }
+
+  .b-field label {
+    white-space: nowrap;
+    letter-spacing: .14em;
+    gap: 6px
+  }
+
+  .hero + .booking {
+    margin-top: -281px
+  }
+
+  .booking-note {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    align-items: center;
+    row-gap: 10px;
+    column-gap: clamp(12px, 4vw, 24px);
+    margin-top: 24px;
+    padding: 32px 0 0;
+    font-size: clamp(.78rem, 3.65vw, .92rem);
+    background: transparent;
+    border: 0
+  }
+
+  .booking-note span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    white-space: nowrap
+  }
+
+  .booking-note span:first-child {
+    grid-column: 1 / -1
+  }
+
+  .booking-note svg {
+    width: 17px;
+    height: 17px;
+    flex: none
+  }
+
+  .home-intro {
+    padding-top: 32px
   }
 
   .hero-content .eyebrow {
