@@ -901,6 +901,10 @@ body.menu-open {
   margin-top: -110px
 }
 
+.hero + .booking {
+  margin-top: -174px
+}
+
 .booking-card {
   background: rgba(248, 243, 236, .97);
   backdrop-filter: blur(16px);
@@ -2570,6 +2574,11 @@ img.broken {
 .fab .wa {
   background: #25D366;
   color: #fff
+}
+
+.fab .wa.hide {
+  opacity: 0;
+  pointer-events: none
 }
 
 .fab .top {
@@ -4769,6 +4778,10 @@ mark {
     margin-top: -60px
   }
 
+  .hero + .booking {
+    margin-top: -292px
+  }
+
   .booking-card {
     grid-template-columns: 1fr 1fr;
     padding: 14px
@@ -4792,8 +4805,14 @@ mark {
   }
 
   .hero-content {
-    padding-top: calc(var(--header-h) + 32px);
-    padding-bottom: 125px
+    align-items: center;
+    text-align: center;
+    padding-top: calc(var(--header-h) + 20px);
+    padding-bottom: 304px
+  }
+
+  .hero-actions {
+    justify-content: center
   }
 
   .hero-dots {
@@ -4856,6 +4875,10 @@ mark {
 
   .collage {
     padding: 0 0 40px 30px
+  }
+
+  .home-intro {
+    padding-top: clamp(40px, 7vw, 60px)
   }
 
   .collage .badge-circle {
@@ -4993,6 +5016,37 @@ mark {
 
   .stat b {
     font-size: 2rem
+  }
+
+  .home-intro .stats {
+    gap: 0;
+    margin-top: 28px;
+    padding-top: 24px
+  }
+
+  .home-intro .stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 8px
+  }
+
+  .home-intro .stat + .stat {
+    border-left: 1px solid var(--line)
+  }
+
+  .home-intro .stat b {
+    font-size: 1.85rem;
+    line-height: 1.05;
+    margin-bottom: 8px
+  }
+
+  .home-intro .stat span {
+    display: block;
+    font-size: .68rem;
+    line-height: 1.35;
+    letter-spacing: .09em
   }
 
   .form {
