@@ -30,17 +30,6 @@ const JSON_LD = {
 };
 const OG = { title: "Hotel Golden Pagoda — On M.G. Marg, Gangtok", description: "Stay in the heart of Gangtok, steps from M.G. Marg.", image: OG_IMAGE };
 
-const AMENITIES = [
-  ["service", "Room Service", "Hot meals and Sikkimese tea brought straight to your door."],
-  ["dining", "All-Day Dining", "Indian, Sikkimese, Tibetan and continental favourites from breakfast to dinner."],
-  ["rooftop", "Rooftop Restaurant & Bar", "Sundowners and dinner with views over Gangtok's twinkling ridges."],
-  ["wifi", "Free Wi-Fi", "Complimentary high-speed internet in every room and public area."],
-  ["desk", "Travel Desk", "Permits, taxis and sightseeing for Tsomgo, Nathu La & North Sikkim."],
-  ["heater", "Heated Comfort", "Room heaters, thick duvets and hot water for cosy winter nights."],
-  ["power", "Power Backup", "Uninterrupted power so your stay never skips a beat."],
-  ["laundry", "Laundry & Porter", "Laundry and luggage help along the pedestrian promenade."],
-];
-
 const WHY_MG_MARG = [
   ["pin", "Prime location", "Right on the promenade — the most walkable address in Gangtok, close to the taxi stands and ropeway."],
   ["leaf", "Clean & green", "M.G. Marg is a litter-free, spit-free and smoke-free zone — a calm, pedestrian-friendly place to stay."],
@@ -99,21 +88,6 @@ export default function Home() {
           <div className="grid g4">
             {WHY_MG_MARG.map(([ic, h, p], i) => (
               <div className={`value reveal d${i + 1}`} key={h}><div className="ic"><Icon name={ic} /></div><h3>{h}</h3><p>{p}</p></div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ===== AMENITIES ===== */}
-      <section className="section" id="amenities">
-        <div className="container">
-          <div className="sec-head split">
-            <div><span className="eyebrow">Amenities</span><h2>Everything you need,<br /><em className="accent">nothing you don't.</em></h2></div>
-            <p className="lead">Thoughtful comforts designed for mountain travellers — from a hot cup of tea on arrival to a rooftop table at sunset.</p>
-          </div>
-          <div className="amenities reveal">
-            {AMENITIES.map(([ic, h, p]) => (
-              <div className="amenity" key={h}><div className="ic"><Icon name={ic} /></div><h3>{h}</h3><p>{p}</p></div>
             ))}
           </div>
         </div>
