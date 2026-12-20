@@ -5064,20 +5064,12 @@ mark {
 
   .stats {
     grid-template-columns: repeat(3, 1fr);
-    gap: 10px
-  }
-
-  .stat b {
-    font-size: 2rem
-  }
-
-  .home-intro .stats {
     gap: 0;
     margin-top: 28px;
     padding-top: 24px
   }
 
-  .home-intro .stat {
+  .stat {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -5085,17 +5077,17 @@ mark {
     padding: 0 8px
   }
 
-  .home-intro .stat + .stat {
+  .stat + .stat {
     border-left: 1px solid var(--line)
   }
 
-  .home-intro .stat b {
+  .stat b {
     font-size: 1.85rem;
     line-height: 1.05;
     margin-bottom: 8px
   }
 
-  .home-intro .stat span {
+  .stat span {
     display: block;
     font-size: .68rem;
     line-height: 1.35;
