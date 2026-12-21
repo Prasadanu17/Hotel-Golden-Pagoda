@@ -1261,22 +1261,48 @@ img.broken {
   display: grid;
   place-items: center;
   text-align: center;
-  box-shadow: var(--shadow);
-  animation: spin 30s linear infinite
+  box-shadow: var(--shadow)
 }
 
-.badge-circle svg {
+.badge-ring {
   position: absolute;
   inset: 0;
-  width: 100%;
-  height: 100%
+  border-radius: 50%;
+  animation: spin 30s linear infinite;
+  transform-origin: center;
+  will-change: transform;
+  backface-visibility: hidden
+}
+
+.badge-char {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  height: 50%;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 7.5%;
+  font-family: var(--f-body);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+  color: #F1E8DB;
+  transform-origin: 50% 100%;
+  user-select: none;
+  pointer-events: none
+}
+
+.badge-circle.is-long .badge-char {
+  font-size: 10px;
+  padding-top: 8%
 }
 
 .badge-circle b {
+  position: relative;
+  z-index: 1;
   font-family: var(--f-display);
   font-size: 2rem;
-  line-height: 1;
-  animation: spin 30s linear infinite reverse
+  line-height: 1
 }
 
 @keyframes spin {
@@ -4124,22 +4150,32 @@ mark {
   position: fixed;
   left: 50%;
   bottom: 30px;
-  transform: translate(-50%, 150%);
+  transform: translate(-50%, calc(100% + 48px));
   background: var(--ink);
   color: #fff;
   padding: 16px 24px;
   border-radius: 14px;
   box-shadow: var(--shadow-l);
   z-index: 200;
-  transition: transform .5s var(--ease);
+  transition: transform .5s var(--ease), opacity .35s var(--ease), visibility .35s;
   display: flex;
   gap: 12px;
   align-items: center;
-  max-width: calc(100% - 40px)
+  max-width: calc(100% - 40px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none
+}
+
+.toast:empty {
+  display: none
 }
 
 .toast.show {
-  transform: translate(-50%, 0)
+  transform: translate(-50%, 0);
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto
 }
 
 .toast svg {
@@ -4971,6 +5007,16 @@ mark {
     width: 100px;
     height: 100px;
     right: 0
+  }
+
+  .badge-char {
+    font-size: 8.5px;
+    padding-top: 7.5%
+  }
+
+  .badge-circle.is-long .badge-char {
+    font-size: 7.8px;
+    padding-top: 8%
   }
 
   .doc-table thead {
