@@ -79,7 +79,7 @@ function Room({ r }) {
             </ul>
             <h3>Good to know</h3>
             <ul className="policy-list">
-              <li><span>Check-in</span><b>From 12:00 noon</b></li>
+              <li><span>Check-in</span><b>From 2:00 pm</b></li>
               <li><span>Check-out</span><b>Until 11:00 am</b></li>
               <li><span>Maximum occupancy</span><b>{r.guests}</b></li>
               <li><span>Children</span><b>Welcome · extra bed on request</b></li>

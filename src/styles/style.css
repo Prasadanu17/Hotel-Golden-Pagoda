@@ -772,7 +772,7 @@ body.menu-open {
   flex-direction: column;
   justify-content: center;
   padding-top: calc(var(--header-h) + clamp(36px, 6vh, 72px));
-  padding-bottom: clamp(145px, 18vh, 190px)
+  padding-bottom: 190px
 }
 
 .hero-content .eyebrow {

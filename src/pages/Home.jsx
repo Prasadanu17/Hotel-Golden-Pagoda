@@ -24,7 +24,7 @@ const JSON_LD = {
   email: C.email,
   address: { "@type": "PostalAddress", streetAddress: "M.G. Marg", addressLocality: "Gangtok", addressRegion: "Sikkim", postalCode: "737101", addressCountry: "IN" },
   geo: { "@type": "GeoCoordinates", latitude: 27.3289, longitude: 88.6122 },
-  checkinTime: "12:00", checkoutTime: "11:00",
+  checkinTime: "14:00", checkoutTime: "11:00",
   amenityFeature: ["Free Wi-Fi", "Room service", "All-day dining restaurant", "Rooftop restaurant & bar", "Front desk"]
     .map(name => ({ "@type": "LocationFeatureSpecification", name, value: true })),
 };
@@ -69,7 +69,7 @@ export default function Home() {
             <span className="eyebrow">Our Story</span>
             <h2>The address everyone in Gangtok <em className="accent">already knows.</em></h2>
             <p className="lead">Hotel Golden Pagoda sits on M.G. Marg — Gangtok's beloved, pedestrian-only boulevard. Step out for coffee, souvenirs and evening strolls; step back in to calm rooms, unhurried service and the flavours of Sikkim.</p>
-            <p>We are a family-run hotel built on old-fashioned Himalayan hospitality: we remember your name, arrange your permits and point you to the momo stall the locals love.</p>
+            <p>We are a boutique hotel built on old-fashioned Himalayan hospitality: we remember your name, arrange your permits and point you to the momo stall the locals love.</p>
             <div className="stats">
               <div className="stat"><b>On</b><span>M.G. Marg itself</span></div>
               <div className="stat"><Count end={4} /><span>room categories</span></div>

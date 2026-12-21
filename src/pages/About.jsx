@@ -34,7 +34,7 @@ const PROMISE = [
 export default function About() {
   usePageMeta({
     title: "About Us | Hotel Golden Pagoda — Hotel on MG Marg, Gangtok",
-    description: "Discover Hotel Golden Pagoda — a family-run hotel in a prime location on M.G. Marg, Gangtok. Explore our story and our interactive location map of nearby attractions.",
+    description: "Discover Hotel Golden Pagoda — a boutique hotel in a prime location on M.G. Marg, Gangtok. Explore our story and our interactive location map of nearby attractions.",
     path: "/about",
     og: { image: "/hotel/facade/IMG_6854-1200.webp" },
     breadcrumbs: [{ name: "Home", path: "/" }, { name: "About Us" }],
@@ -46,7 +46,7 @@ export default function About() {
         alt="Hotel Golden Pagoda building on M.G. Marg, Gangtok"
         crumbs={[{ label: "About Us" }]}
         eyebrow="About Hotel Golden Pagoda"
-        lead="A family-run hotel where Sikkimese warmth meets the city's most loved address."
+        lead="A boutique hotel where Sikkimese warmth meets the city's most loved address."
       >Rooted in Gangtok, <em>right on M.G. Marg.</em></PageHero>
 
       <section className="section">
@@ -66,7 +66,7 @@ export default function About() {
           <div className="collage reveal d2">
             <div className="media main"><img {...imageSet("/hotel/facade/IMG_6863.webp")} loading="lazy" decoding="async" sizes="(max-width: 768px) 92vw, 560px" alt="Hotel Golden Pagoda facade on M.G. Marg, Gangtok" /></div>
             <div className="media sub"><img {...imageSet("/hotel/king/IMG_7078.webp")} loading="lazy" decoding="async" sizes="(max-width: 768px) 70vw, 320px" alt="Sunlit seating corner and tea station in a King room" /></div>
-            <BadgeCircle text="FAMILY RUN · SIKKIMESE HOSPITALITY ·" />
+            <BadgeCircle text="ON M.G. MARG · SIKKIMESE HOSPITALITY ·" />
           </div>
         </div>
       </section>
