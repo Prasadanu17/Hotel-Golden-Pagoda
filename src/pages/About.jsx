@@ -34,7 +34,7 @@ const PROMISE = [
 export default function About() {
   usePageMeta({
     title: "About Us | Hotel Golden Pagoda — Hotel on MG Marg, Gangtok",
-    description: "Discover Hotel Golden Pagoda — a boutique hotel in a prime location on M.G. Marg, Gangtok. Explore our story and our interactive location map of nearby attractions.",
+    description: "Discover Hotel Golden Pagoda — a heritage hotel in a prime location on M.G. Marg, Gangtok. Explore our story and our interactive location map of nearby attractions.",
     path: "/about",
     og: { image: "/hotel/facade/IMG_6854-1200.webp" },
     breadcrumbs: [{ name: "Home", path: "/" }, { name: "About Us" }],
@@ -46,7 +46,7 @@ export default function About() {
         alt="Hotel Golden Pagoda building on M.G. Marg, Gangtok"
         crumbs={[{ label: "About Us" }]}
         eyebrow="About Hotel Golden Pagoda"
-        lead="A boutique hotel where Sikkimese warmth meets the city's most loved address."
+        lead="A heritage hotel where Sikkimese warmth meets the city's most loved address."
       >Rooted in Gangtok, <em>right on M.G. Marg.</em></PageHero>
 
       <section className="section">
