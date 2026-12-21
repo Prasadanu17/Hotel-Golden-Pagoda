@@ -1349,6 +1349,10 @@ img.broken {
   border-left: 1px solid var(--line)
 }
 
+.amenities.amenities-3 {
+  grid-template-columns: repeat(3, 1fr)
+}
+
 .amenity {
   padding: 38px 30px;
   border-right: 1px solid var(--line);
@@ -1587,13 +1591,21 @@ img.broken {
 }
 
 /* Room showcase (rooms page) */
+.split>* {
+  min-width: 0
+}
+
 .room-show {
   display: grid;
-  grid-template-columns: 1.25fr 1fr;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
   gap: clamp(30px, 5vw, 70px);
   align-items: center;
   padding: clamp(40px, 6vw, 70px) 0;
   border-bottom: 1px solid var(--line)
+}
+
+.room-show>* {
+  min-width: 0
 }
 
 .room-show:last-child {
@@ -2923,9 +2935,13 @@ img.broken {
 /* ---------- Room detail ---------- */
 .room-detail {
   display: grid;
-  grid-template-columns: 1fr 380px;
+  grid-template-columns: minmax(0, 1fr) 380px;
   gap: clamp(30px, 5vw, 70px);
   align-items: start
+}
+
+.room-detail>* {
+  min-width: 0
 }
 
 .gallery-main {
@@ -3873,9 +3889,13 @@ mark {
   line-height: 1.2
 }
 
+.spot>* {
+  min-width: 0
+}
+
 .spot {
   display: grid;
-  grid-template-columns: 1.1fr 1fr;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   gap: clamp(30px, 5vw, 70px);
   align-items: center;
   margin-bottom: clamp(60px, 8vw, 100px)
@@ -4751,7 +4771,7 @@ mark {
   }
 
   .room-detail {
-    grid-template-columns: 1fr
+    grid-template-columns: minmax(0, 1fr)
   }
 
   .book-box {
@@ -4842,7 +4862,7 @@ mark {
   .split,
   .room-show,
   .spot {
-    grid-template-columns: 1fr
+    grid-template-columns: minmax(0, 1fr)
   }
 
   .feature-band::after {
@@ -5102,6 +5122,7 @@ mark {
   }
 
   .amenities,
+  .amenities.amenities-3,
   .g2,
   .g3,
   .g4,
