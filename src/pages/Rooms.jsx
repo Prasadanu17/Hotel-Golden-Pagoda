@@ -34,7 +34,6 @@ function RoomShowcase({ r, i }) {
 const STANDARD = [
   ["wifi", "Free Wi-Fi", "Fast, complimentary internet throughout."],
   ["heater", "Room Heater", "Cosy warmth on chilly Himalayan nights."],
-  ["tv", "Smart LED TV", "Satellite channels and streaming-ready."],
   ["service", "Room Service", "Hot meals and Sikkimese tea brought straight to your door."],
 ];
 
@@ -76,7 +75,7 @@ export default function Rooms() {
       <section className="section bg-sand">
         <div className="container">
           <div className="sec-head center"><span className="eyebrow">In every room</span><h2>Comforts as standard</h2></div>
-          <div className="amenities reveal">
+          <div className="amenities amenities-3 reveal">
             {STANDARD.map(([ic, h, p]) => <div className="amenity" key={h}><div className="ic"><Icon name={ic} /></div><h3>{h}</h3><p>{p}</p></div>)}
           </div>
         </div>

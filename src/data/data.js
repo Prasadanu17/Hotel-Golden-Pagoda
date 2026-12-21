@@ -197,7 +197,7 @@ export const rooms = [
     name: "King Large Room",
     tag: "Most Spacious",
     short: "Generously proportioned interiors with parquet floors, a lounge seating corner and wide curtained windows just above M.G. Marg.",
-    long: "Our King Large Rooms offer the most floor space in the house — pairing warm parquet wood flooring and handcrafted detailing with a dedicated seating corner, coffee table, tea kettle station and modern glass-enclosed shower bathroom. Ideal for couples and families wanting extra room to relax after exploring Sikkim.",
+    long: "Our King Large Rooms offer the most floor space in the house — pairing warm parquet wood flooring and handcrafted detailing with a dedicated seating corner, coffee table and modern glass-enclosed shower bathroom. Ideal for couples and families wanting extra room to relax after exploring Sikkim.",
     size: "Spacious", bed: "King Bed", guests: "2 Adults + 1 Child", view: "MG Marg View",
     photos: [
       "/hotel/king-large/IMG_4827.webp",
@@ -207,8 +207,8 @@ export const rooms = [
       "/hotel/king-large/IMG_7044.webp",
       "/hotel/king-large/IMG_7208.webp"
     ],
-    amenities: ["wifi", "tv", "kettle", "heater", "bath", "safe", "towel", "phone", "service", "sofa"],
-    facilities: ["Lounge seating corner", "Parquet wooden flooring", "Glass-enclosed hot-water shower", "Tea & coffee kettle station", "Daily housekeeping & room service", "Luggage rack & full wardrobe"]
+    amenities: ["wifi", "heater", "bath", "safe", "towel", "phone", "service", "sofa"],
+    facilities: ["Lounge seating corner", "Parquet wooden flooring", "Glass-enclosed hot-water shower", "Daily housekeeping & room service", "Luggage rack & full wardrobe"]
   },
   {
     slug: "king",
@@ -225,8 +225,8 @@ export const rooms = [
       "/hotel/king/IMG_6992.webp",
       "/hotel/king/IMG_6995.webp"
     ],
-    amenities: ["wifi", "tv", "kettle", "heater", "bath", "safe", "towel", "phone", "service"],
-    facilities: ["Window-side armchair & table", "Parquet wooden flooring", "Tea & coffee kettle station", "Glass-enclosed hot-water shower", "Daily housekeeping & room service", "Room heater in winter"]
+    amenities: ["wifi", "heater", "bath", "safe", "towel", "phone", "service"],
+    facilities: ["Window-side armchair & table", "Parquet wooden flooring", "Glass-enclosed hot-water shower", "Daily housekeeping & room service", "Room heater in winter"]
   },
   {
     slug: "queen",
@@ -242,8 +242,8 @@ export const rooms = [
       "/hotel/queen/IMG_7224.webp",
       "/hotel/queen/IMG_7208.webp"
     ],
-    amenities: ["wifi", "tv", "kettle", "heater", "shower", "safe", "towel", "phone", "service"],
-    facilities: ["Hillside & rooftop window views", "Window-side table & seating", "Tea & coffee kettle station", "Hot & cold running water", "Daily housekeeping & room service", "Room heater in winter"]
+    amenities: ["wifi", "heater", "shower", "safe", "towel", "phone", "service"],
+    facilities: ["Hillside & rooftop window views", "Window-side table & seating", "Hot & cold running water", "Daily housekeeping & room service", "Room heater in winter"]
   },
   {
     slug: "standard",
@@ -260,7 +260,7 @@ export const rooms = [
       "/hotel/standard/IMG_7158.webp",
       "/hotel/standard/IMG_7164.webp"
     ],
-    amenities: ["wifi", "tv", "kettle", "heater", "shower", "towel", "phone", "service"],
+    amenities: ["wifi", "heater", "shower", "towel", "phone", "service"],
     facilities: ["Timber-paneled headboard", "Dressing mirror & window table", "Glass-partition hot-water shower", "Daily housekeeping", "Room service", "Room heater in winter"]
   }
 ];
