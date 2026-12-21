@@ -207,7 +207,7 @@ export const rooms = [
       "/hotel/king-large/IMG_7044.webp",
       "/hotel/king-large/IMG_7208.webp"
     ],
-    amenities: ["wifi", "heater", "bath", "safe", "towel", "phone", "service", "sofa"],
+    amenities: ["wifi", "heater", "bath", "towel", "phone", "service", "sofa"],
     facilities: ["Lounge seating corner", "Parquet wooden flooring", "Glass-enclosed hot-water shower", "Daily housekeeping & room service", "Luggage rack & full wardrobe"]
   },
   {
@@ -225,7 +225,7 @@ export const rooms = [
       "/hotel/king/IMG_6992.webp",
       "/hotel/king/IMG_6995.webp"
     ],
-    amenities: ["wifi", "heater", "bath", "safe", "towel", "phone", "service"],
+    amenities: ["wifi", "heater", "bath", "towel", "phone", "service"],
     facilities: ["Window-side armchair & table", "Parquet wooden flooring", "Glass-enclosed hot-water shower", "Daily housekeeping & room service", "Room heater in winter"]
   },
   {
@@ -242,7 +242,7 @@ export const rooms = [
       "/hotel/queen/IMG_7224.webp",
       "/hotel/queen/IMG_7208.webp"
     ],
-    amenities: ["wifi", "heater", "shower", "safe", "towel", "phone", "service"],
+    amenities: ["wifi", "heater", "shower", "towel", "phone", "service"],
     facilities: ["Hillside & rooftop window views", "Window-side table & seating", "Hot & cold running water", "Daily housekeeping & room service", "Room heater in winter"]
   },
   {
