@@ -302,6 +302,11 @@ em.accent,
   margin: 0
 }
 
+.explore-head-btn {
+  margin-bottom: 18px;
+  align-self: flex-end
+}
+
 /* ---------- Buttons ---------- */
 .btn {
   --bg: var(--maroon);
@@ -2442,6 +2447,10 @@ img.broken {
   align-items: center;
   gap: 30px;
   flex-wrap: wrap
+}
+
+.cta-label-short {
+  display: none
 }
 
 /* ---------- Footer ---------- */
@@ -5538,5 +5547,68 @@ mark {
 
   .collage .badge-circle {
     display: none
+  }
+
+  .explore-head-btn {
+    align-self: flex-start;
+    padding: 11px 20px;
+    font-size: .74rem;
+    letter-spacing: .13em;
+    gap: 8px
+  }
+
+  .explore-head-btn svg {
+    width: 14px;
+    height: 14px
+  }
+
+  .home-cta {
+    padding: 30px 20px
+  }
+
+  .home-cta .row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px
+  }
+
+  .home-cta .eyebrow {
+    font-size: .7rem;
+    letter-spacing: .2em;
+    gap: 10px;
+    margin-bottom: 14px
+  }
+
+  .home-cta .eyebrow::before {
+    width: 24px
+  }
+
+  .home-cta h2 {
+    margin-bottom: 12px
+  }
+
+  .home-cta p {
+    margin-bottom: 0
+  }
+
+  .home-cta .actions {
+    width: 100%;
+    flex-wrap: nowrap;
+    gap: clamp(8px, 2.5vw, 10px)
+  }
+
+  .home-cta .actions .btn {
+    flex: 1 1 auto;
+    padding: 12px clamp(10px, 3vw, 14px);
+    font-size: clamp(.66rem, 2.9vw, .72rem);
+    letter-spacing: .08em
+  }
+
+  .home-cta .cta-label-full {
+    display: none
+  }
+
+  .home-cta .cta-label-short {
+    display: inline
   }
 }
