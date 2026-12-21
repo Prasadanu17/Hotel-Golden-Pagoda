@@ -84,7 +84,7 @@ function Policies() {
         <div className={`legal tab-panel${tab === "terms" ? " active" : ""}`} id="terms">
           <h3>Terms &amp; Conditions</h3>
           <ul>
-            <li>Check-in from 12:00 noon; check-out until 11:00 am. Early check-in / late check-out subject to availability.</li>
+            <li>Check-in from 2:00 pm; check-out until 11:00 am. Early check-in / late check-out subject to availability.</li>
             <li>A valid government photo ID is mandatory for all guests at check-in. Foreign nationals must present passport, visa and Sikkim RAP.</li>
             <li>Room rates, availability, payment and cancellation terms are as shown on the booking engine at the time of reservation.</li>
             <li>Smoking is not permitted in rooms or on M.G. Marg. Outside food may be restricted in public areas.</li>
