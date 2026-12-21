@@ -17,7 +17,7 @@ export function ToastProvider({ children }) {
   return (
     <ToastCtx.Provider value={toast}>
       {children}
-      <div className={`toast${show ? " show" : ""}`} role="status">
+      <div className={`toast${show ? " show" : ""}`} role="status" aria-hidden={!show || undefined}>
         {msg && <><Icon name="check" /><span>{msg}</span></>}
       </div>
     </ToastCtx.Provider>
