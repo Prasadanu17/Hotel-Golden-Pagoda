@@ -113,7 +113,7 @@ export default function Home() {
           <div className="sec-head split">
             <div><span className="eyebrow">Explore Sikkim</span><h2>Six districts.<br /><em className="accent">Endless stories.</em></h2></div>
             <div style={{ display: "flex", flexDirection: "column" }}>
-              <Link className="btn btn-ghost" to="/explore" style={{ marginBottom: 18, alignSelf: "flex-end" }}>Explore Sikkim <ArrowFlat /></Link>
+              <Link className="btn btn-ghost explore-head-btn" to="/explore">Explore Sikkim <ArrowFlat /></Link>
               <p className="lead">Monasteries, glacial lakes, tea gardens and the Old Silk Route — our guide to every corner of Sikkim begins at your hotel door.</p>
             </div>
           </div>
@@ -138,7 +138,7 @@ export default function Home() {
       {/* ===== LIVE CONDITIONS TEASER + CTA ===== */}
       <section className="section tight">
         <div className="container">
-          <div className="cta-band reveal">
+          <div className="cta-band home-cta reveal">
             <img {...imageSet("/gangtok/nathula-pass.webp")} loading="lazy" decoding="async" alt="" />
             <div className="row">
               <div>
@@ -146,7 +146,10 @@ export default function Home() {
                 <h2>Check live weather &amp; road conditions before you travel.</h2>
                 <p>Real-time forecasts for Gangtok, Tsomgo, Nathu La and North Sikkim — plus official disaster alerts and road updates.</p>
               </div>
-              <div className="actions"><Link className="btn btn-gold" to="/live-conditions">Live Conditions</Link><BookLink className="btn btn-light">Book Your Stay</BookLink></div>
+              <div className="actions">
+                <Link className="btn btn-gold" to="/live-conditions">Live Conditions</Link>
+                <BookLink className="btn btn-light"><span className="cta-label-full">Book Your Stay</span><span className="cta-label-short">Book Now</span></BookLink>
+              </div>
             </div>
           </div>
         </div>
