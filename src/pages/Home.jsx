@@ -69,7 +69,7 @@ export default function Home() {
             <span className="eyebrow">Our Story</span>
             <h2>The address everyone in Gangtok <em className="accent">already knows.</em></h2>
             <p className="lead">Hotel Golden Pagoda sits on M.G. Marg — Gangtok's beloved, pedestrian-only boulevard. Step out for coffee, souvenirs and evening strolls; step back in to calm rooms, unhurried service and the flavours of Sikkim.</p>
-            <p>We are a boutique hotel built on old-fashioned Himalayan hospitality: we remember your name, arrange your permits and point you to the momo stall the locals love.</p>
+            <p>We are a heritage hotel built on Himalayan hospitality: we remember your name, arrange your permits and point you to the momo stall the locals love.</p>
             <div className="stats">
               <div className="stat"><b>On</b><span>M.G. Marg itself</span></div>
               <div className="stat"><Count end={4} /><span>room categories</span></div>
